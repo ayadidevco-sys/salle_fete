@@ -120,8 +120,11 @@ export function LoginPage() {
       {/* Start Brand Panel (45% width on desktop, Obsidian Stone) */}
       <aside className="w-full lg:w-[45%] bg-sidebar text-on-sidebar relative overflow-hidden flex flex-col justify-between p-lg lg:p-xl min-h-[300px] lg:min-h-screen shrink-0">
         <img
-          src="/images/image_1.png"
+          src="/images/image_1.jpg"
           alt={t('brand.imageAlt')}
+          width={896}
+          height={1200}
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover opacity-35"
         />
         <div
