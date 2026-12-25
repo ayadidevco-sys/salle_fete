@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nouveau Client (Modale) — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased overflow-x-hidden">
+
+  <!-- Background Context: Dimmed Clients CRM Page -->
+  <div aria-hidden="true" class="min-h-[1024px] flex flex-col lg:flex-row pointer-events-none select-none" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="hidden lg:flex w-sidebar-width min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex-col justify-between border-e border-border-default" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+        <nav class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <div class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <i class="ph ph-squares-four text-[20px]"></i>
+              <span class="font-body text-body-md">Tableau de bord</span>
+            </div>
+            <div class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <i class="ph ph-calendar-blank text-[20px]"></i>
+              <span class="font-body text-body-md">Planning des Salles</span>
+            </div>
+            <div class="flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]"></i>
+                <span class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums">42</span>
+            </div>
+            <div class="relative flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm bg-surface text-text-primary">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold"></span>
+              <i class="ph-fill ph-users text-[20px] text-accent-gold"></i>
+              <span class="font-label text-label-sm">Clients CRM</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <span class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <div class="flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]"></i>
+                <span class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums">3</span>
+            </div>
+            <div class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <i class="ph ph-receipt text-[20px]"></i>
+              <span class="font-body text-body-md">Dépenses</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <span class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <div class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <i class="ph ph-buildings text-[20px]"></i>
+              <span class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </div>
+            <div class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default">
+              <i class="ph ph-gear text-[20px]"></i>
+              <span class="font-body text-body-md">Paramètres</span>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm">Admin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Background Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm">
+          <span class="font-headline text-headline-lg text-text-primary">Clients &amp; Contacts</span>
+          <span class="inline-flex items-center px-sm py-xs rounded-full bg-muted text-text-primary border border-border-default font-mono text-label-sm tabular-nums">64</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-sm">
+          <div class="w-56 h-10 rounded-sm border border-border-default bg-canvas"></div>
+          <div class="px-md h-10 rounded-full border border-border-default bg-surface flex items-center text-label-sm text-text-secondary">Solde impayé uniquement</div>
+          <div class="px-md h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center gap-xs text-label-sm">
+            <i class="ph ph-plus text-[16px]"></i>
+            <span>Nouveau Client</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 px-lg pt-lg pb-24 max-w-[1440px] w-full mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+          <div class="lg:col-span-8 bg-surface border border-border-default rounded-md overflow-hidden">
+            <div class="border-b border-border-default bg-muted px-md py-sm grid grid-cols-4 gap-md text-label-sm text-text-muted uppercase">
+              <span>Client</span>
+              <span>Téléphones</span>
+              <span>CIN</span>
+              <span class="text-end">Facturé</span>
+            </div>
+            <div class="divide-y divide-border-subtle">
+              <div class="px-md py-md grid grid-cols-4 gap-md items-center bg-accent-gold-soft/50">
+                <div>
+                  <p class="font-label text-body-md text-text-primary font-semibold">M. Amine Ben Salah</p>
+                  <p class="font-body text-label-sm text-text-muted">La Marsa, Tunis</p>
+                </div>
+                <span class="font-mono text-mono-md text-text-secondary">+216 98 123 456</span>
+                <span class="font-mono text-mono-md text-text-secondary">08412904</span>
+                <span class="font-mono text-mono-md text-text-primary text-end">8 500 TND</span>
+              </div>
+              <div class="px-md py-md grid grid-cols-4 gap-md items-center">
+                <div>
+                  <p class="font-label text-body-md text-text-primary font-semibold">Mme Sonia Trabelsi</p>
+                  <p class="font-body text-label-sm text-text-muted">Ennasr II, Ariana</p>
+                </div>
+                <span class="font-mono text-mono-md text-text-secondary">+216 55 410 882</span>
+                <span class="font-mono text-mono-md text-text-secondary">09154720</span>
+                <span class="font-mono text-mono-md text-text-primary text-end">12 400 TND</span>
+              </div>
+              <div class="px-md py-md grid grid-cols-4 gap-md items-center">
+                <div>
+                  <p class="font-label text-body-md text-text-primary font-semibold">M. Youssef Gharbi</p>
+                  <p class="font-body text-label-sm text-text-muted">Hammam-Lif, Ben Arous</p>
+                </div>
+                <span class="font-mono text-mono-md text-text-secondary">+216 22 790 114</span>
+                <span class="font-mono text-mono-md text-text-secondary">07381295</span>
+                <span class="font-mono text-mono-md text-text-primary text-end">5 200 TND</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-4 bg-surface border border-border-default rounded-md p-lg h-64"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Dimmed Overlay + Centered Dialog (Desktop 540px) / Bottom Sheet (Mobile) -->
+  <div class="fixed inset-0 z-50 bg-text-primary/45 backdrop-blur-[1px] flex items-end sm:items-center justify-center p-0 sm:p-md overflow-y-auto">
+    <section role="dialog" aria-modal="true" aria-labelledby="modal-client-title" class="w-full sm:max-w-[540px] bg-surface border border-border-default rounded-t-lg sm:rounded-lg shadow-xl overflow-hidden flex flex-col max-h-[962px]" data-stitch-vh="max-h-[962px]===max-h-[94vh]">
+      <!-- Mobile Bottom Sheet Handle -->
+      <div class="sm:hidden flex justify-center pt-sm pb-xs">
+        <span class="w-10 h-1 rounded-full bg-border-default" aria-hidden="true"></span>
+      </div>
+
+      <!-- 1. Modal Header -->
+      <header class="px-lg py-md border-b border-border-subtle flex items-start justify-between gap-md">
+        <div class="flex items-start gap-md min-w-0">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold-soft border border-accent-gold-border text-accent-gold flex items-center justify-center shrink-0 mt-xs">
+            <i id="header-icon" class="ph ph-user-plus text-[20px]" aria-hidden="true"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-sm">
+              <h1 id="modal-client-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">Nouveau Client</h1>
+              <!-- Subtle Mode Switcher: Création / Édition -->
+              <div role="group" aria-label="Mode de la fiche" class="inline-flex items-center p-0.5 rounded-sm bg-muted border border-border-default">
+                <button type="button" id="mode-create" onclick="setMode(&#39;create&#39;)" class="px-sm py-0.5 rounded-sm bg-surface text-text-primary shadow-xs font-label text-label-sm transition-colors duration-state-change">Création</button>
+                <button type="button" id="mode-edit" onclick="setMode(&#39;edit&#39;)" class="px-sm py-0.5 rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm transition-colors duration-state-change">Édition</button>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary mt-xs">Renseignez les coordonnées utilisées sur les contrats officiels</p>
+          </div>
+        </div>
+        <button type="button" onclick="handleClose()" aria-label="Fermer la fenêtre" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-text-secondary hover:bg-muted hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change shrink-0">
+          <i class="ph ph-x text-[20px]" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <!-- 2. Form Fields -->
+      <form id="client-form" onsubmit="handleSubmit(event)" class="px-lg py-lg flex flex-col gap-md overflow-y-auto">
+        <!-- Full-width: Nom & Prénom * -->
+        <div class="flex flex-col gap-xs">
+          <label for="client-name" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+            Nom &amp; Prénom <span class="text-danger">*</span>
+          </label>
+          <input id="client-name" name="clientName" type="text" required placeholder="ex: M. Amine Ben Salah" class="w-full px-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+        </div>
+
+        <!-- 2-column row: Téléphone Principal * + Téléphone Secondaire -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+          <div class="flex flex-col gap-xs">
+            <label for="phone-primary" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+              Téléphone Principal (Tunisie) <span class="text-danger">*</span>
+            </label>
+            <div class="relative">
+              <i class="ph ph-phone text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+              <input id="phone-primary" name="phonePrimary" type="tel" dir="ltr" required placeholder="+216 98 123 456" class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md tabular-nums placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <label for="phone-secondary" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+              Téléphone Secondaire
+            </label>
+            <div class="relative">
+              <i class="ph ph-phone text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+              <input id="phone-secondary" name="phoneSecondary" type="tel" dir="ltr" placeholder="+216 22 310 445" class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md tabular-nums placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+          </div>
+        </div>
+
+        <!-- 2-column row: N° CIN (8 chiffres) + Adresse Email -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+          <div class="flex flex-col gap-xs">
+            <label for="client-cin" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+              N° CIN (8 chiffres)
+            </label>
+            <div class="relative">
+              <i class="ph ph-identification-card text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+              <input id="client-cin" name="clientCin" type="text" dir="ltr" inputmode="numeric" maxlength="8" pattern="[0-9]{8}" placeholder="08412904" class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md tabular-nums placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <label for="client-email" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+              Adresse Email
+            </label>
+            <div class="relative">
+              <i class="ph ph-envelope-simple text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+              <input id="client-email" name="clientEmail" type="email" dir="ltr" placeholder="client@email.tn" class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-width: Adresse -->
+        <div class="flex flex-col gap-xs">
+          <label for="client-address" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+            Adresse
+          </label>
+          <div class="relative">
+            <i class="ph ph-map-pin text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+            <input id="client-address" name="clientAddress" type="text" placeholder="14 Avenue Habib Bourguiba, La Marsa, Tunis" class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+        </div>
+
+        <!-- Full-width: Notes internes -->
+        <div class="flex flex-col gap-xs">
+          <label for="client-notes" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+            Notes internes <span class="text-text-muted font-normal">(équipe uniquement)</span>
+          </label>
+          <textarea id="client-notes" name="clientNotes" rows="3" placeholder="Préférences d&#39;accueil, horaire d&#39;appel souhaité, remarques pour la réception..." class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md placeholder:text-text-muted focus:border-accent-gold focus:ring-1 focus:ring-accent-gold resize-none"></textarea>
+        </div>
+
+        <!-- Inline Status Feedback -->
+        <div id="form-feedback" hidden class="px-md py-sm rounded-sm bg-success-soft border border-success-border flex items-center gap-sm text-success">
+          <i class="ph ph-check-circle text-[18px] shrink-0" aria-hidden="true"></i>
+          <span id="form-feedback-text" class="font-label text-label-sm">Fiche client enregistrée avec succès.</span>
+        </div>
+      </form>
+
+      <!-- 3. Modal Footer -->
+      <footer class="px-lg py-md border-t border-border-subtle bg-muted/40 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-end gap-sm">
+        <button type="button" onclick="handleClose()" class="inline-flex items-center justify-center px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:bg-muted hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Annuler</span>
+        </button>
+        <button type="submit" form="client-form" class="inline-flex items-center justify-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change whitespace-nowrap">
+          <i class="ph ph-check text-[16px]" aria-hidden="true"></i>
+          <span id="submit-label" data-design-text-token="label-sm" class="font-label text-label-sm">Enregistrer le Client</span>
+        </button>
+      </footer>
+    </section>
+  </div>
+
+  <script>
+    function setMode(mode) {
+      const title = document.getElementById('modal-client-title');
+      const submitLabel = document.getElementById('submit-label');
+      const btnCreate = document.getElementById('mode-create');
+      const btnEdit = document.getElementById('mode-edit');
+      const nameInput = document.getElementById('client-name');
+      const phone1 = document.getElementById('phone-primary');
+      const phone2 = document.getElementById('phone-secondary');
+      const cin = document.getElementById('client-cin');
+      const email = document.getElementById('client-email');
+      const address = document.getElementById('client-address');
+      const notes = document.getElementById('client-notes');
+      const feedback = document.getElementById('form-feedback');
+
+      feedback.hidden = true;
+
+      if (mode === 'edit') {
+        title.textContent = 'Modifier la Fiche Client';
+        submitLabel.textContent = 'Mettre à jour la Fiche';
+        btnEdit.className = 'px-sm py-0.5 rounded-sm bg-surface text-text-primary shadow-xs font-label text-label-sm transition-colors duration-state-change';
+        btnCreate.className = 'px-sm py-0.5 rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm transition-colors duration-state-change';
+
+        nameInput.value = 'M. Amine Ben Salah';
+        phone1.value = '+216 98 123 456';
+        phone2.value = '+216 22 310 445';
+        cin.value = '08412904';
+        email.value = 'amine.bensalah@email.tn';
+        address.value = '14 Avenue Habib Bourguiba, La Marsa, Tunis';
+        notes.value = 'Préfère être contacté après 17h00. Mariage prévu en juillet (Salle El Medina).';
+      } else {
+        title.textContent = 'Nouveau Client';
+        submitLabel.textContent = 'Enregistrer le Client';
+        btnCreate.className = 'px-sm py-0.5 rounded-sm bg-surface text-text-primary shadow-xs font-label text-label-sm transition-colors duration-state-change';
+        btnEdit.className = 'px-sm py-0.5 rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm transition-colors duration-state-change';
+
+        nameInput.value = '';
+        phone1.value = '';
+        phone2.value = '';
+        cin.value = '';
+        email.value = '';
+        address.value = '';
+        notes.value = '';
+      }
+    }
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      const feedbackText = document.getElementById('form-feedback-text');
+      const nameVal = document.getElementById('client-name').value.trim();
+      feedbackText.textContent = nameVal
+        ? `Fiche de ${nameVal} enregistrée avec succès.`
+        : 'Fiche client enregistrée avec succès.';
+      feedback.hidden = false;
+    }
+
+    function handleClose() {
+      const feedback = document.getElementById('form-feedback');
+      feedback.hidden = true;
+    }
+  </script>
+
+
+</body></html>

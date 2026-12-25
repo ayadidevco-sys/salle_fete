@@ -1,0 +1,57 @@
+{
+  "title": "القاعات وجدول الأسعار",
+  "actions": {
+    "addHall": "إضافة قاعة",
+    "showArchived": "عرض المؤرشفة",
+    "edit": "تعديل القاعة",
+    "archive": "أرشفة القاعة",
+    "restore": "استعادة القاعة",
+    "addAmenity": "إضافة"
+  },
+  "status": {
+    "active": "نشطة",
+    "archived": "مؤرشفة"
+  },
+  "card": {
+    "guests": "{{count}} ضيف",
+    "rateHeader": "التعريفة",
+    "moreAmenities": "+{{count}} أخرى",
+    "emptyTitle": "لا توجد قاعات",
+    "emptyDescription": "أضف أول قاعة أو فعّل خيار عرض القاعات المؤرشفة."
+  },
+  "editor": {
+    "createTitle": "إضافة قاعة جديدة",
+    "editTitle": "تعديل القاعة",
+    "subtitle": "اضبط الهوية واللون في الجدول والأسعار 4×3 والتجهيزات المدمجة.",
+    "secIdentity": "هوية القاعة واللون",
+    "nameFr": "اسم القاعة (الفرنسية)",
+    "nameFrPlaceholder": "مثال: Grande Salle Impériale",
+    "nameAr": "اسم القاعة (العربية)",
+    "nameArPlaceholder": "مثال: القاعة الكبرى الإمبراطورية",
+    "capacity": "طاقة الاستيعاب القصوى",
+    "colorLabel": "لون القاعة في الجدول (8 ألوان)",
+    "descFr": "وصف مختصر (FR)",
+    "descAr": "وصف مختصر (AR)",
+    "secRates": "جدول الأسعار الكامل (4×3 د.ت)",
+    "ratesHint": "جميع الأسعار قابلة للتعديل بالدينار",
+    "tierCol": "الفئة / الفترة",
+    "secAmenities": "التجهيزات والخدمات المدمجة",
+    "selectedCount": "{{count}} محدد",
+    "customAmenityPlaceholder": "إضافة تجهيز مخصص...",
+    "save": "حفظ القاعة",
+    "saving": "جارٍ الحفظ..."
+  },
+  "validation": {
+    "nameRequired": "اسم القاعة (بالفرنسية) إجباري.",
+    "capacityPositive": "يجب أن تكون طاقة الاستيعاب ضيفاً واحداً على الأقل.",
+    "rateNonNegative": "يجب أن تكون الأسعار موجبة أو صفراً."
+  },
+  "toasts": {
+    "created": "تمت إضافة القاعة {{name}}.",
+    "updated": "تم تحديث القاعة {{name}}.",
+    "archived": "تمت أرشفة القاعة {{name}}.",
+    "restored": "تمت استعادة القاعة {{name}}.",
+    "amenityAdded": "تمت إضافة التجهيز.",
+    "saveFailed": "تعذر حفظ بيانات القاعة."
+  }
+}

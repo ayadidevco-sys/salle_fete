@@ -1,0 +1,34 @@
+{
+  "controlsAria": "عناصر التحكم في الرزنامة",
+  "viewModeAria": "طريقة العرض",
+  "views": {
+    "month": "شهري",
+    "timeline": "جدول القاعات"
+  },
+  "prevMonth": "الشهر السابق",
+  "nextMonth": "الشهر القادم",
+  "today": "اليوم",
+  "filterHallsAria": "تصفية حسب القاعة",
+  "legend": {
+    "day": "نهاري",
+    "night": "ليلي",
+    "fullDay": "يوم كامل",
+    "highSeason": "موسم الذروة",
+    "holiday": "عطلة رسمية"
+  },
+  "weekdaysShort": ["إثن", "ثلا", "أرب", "خمي", "جمع", "سبت", "أحد"],
+  "inspector": {
+    "aria": "معاينة توفر القاعات لليوم",
+    "label": "توفر القاعات ليوم",
+    "available": "متاح",
+    "reserve": "+ حجز",
+    "viewContract": "عرض العقد",
+    "guestsShort": "{{count}} ضيف",
+    "emptyHalls": "لا توجد قاعات نشطة حالياً."
+  },
+  "timeline": {
+    "hallColumn": "القاعة",
+    "noBookings": "متاح"
+  },
+  "loadError": "تعذر تحميل الرزنامة. يرجى التحقق من الاتصال."
+}

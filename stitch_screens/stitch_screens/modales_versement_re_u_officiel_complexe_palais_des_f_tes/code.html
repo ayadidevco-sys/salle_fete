@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modales Versement &amp; Reçu Officiel — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .font-amiri { font-family: "Amiri", "Cormorant Garamond", serif; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <!-- Dimmed Backdrop showcasing both Comptabilité modals side-by-side -->
+  <div class="min-h-[1024px] bg-text-primary/45 p-lg flex items-center justify-center" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full max-w-[1040px] flex flex-col xl:flex-row items-start justify-center gap-lg">
+
+      <!-- LEFT OVERLAY: Modal "Enregistrer un Versement / Remboursement" (520px wide) -->
+      <section role="dialog" aria-modal="true" aria-labelledby="modal-pay-title" class="w-full xl:w-[520px] shrink-0 bg-surface border border-border-default rounded-lg shadow-[0_12px_32px_rgba(12,10,9,0.18)] flex flex-col">
+        <!-- Modal Header -->
+        <header class="px-lg py-md border-b border-border-subtle flex items-center justify-between gap-sm">
+          <h1 id="modal-pay-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">
+            Enregistrer un Versement / Remboursement
+          </h1>
+          <button type="button" aria-label="Fermer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm text-text-muted hover:bg-muted hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold shrink-0">
+            <i class="ph ph-x text-[18px]" aria-hidden="true"></i>
+          </button>
+        </header>
+
+        <!-- Modal Body -->
+        <div class="p-lg flex flex-col gap-md">
+          <!-- Transaction Type Segmented Switch -->
+          <div role="group" aria-label="Type d&#39;opération" class="grid grid-cols-2 gap-xs p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="tx-versement" onclick="setTxType(&#39;versement&#39;)" class="px-sm py-xs min-h-10 rounded-sm bg-success text-on-success font-label text-label-sm whitespace-nowrap transition-colors">
+              Versement (Encaissement)
+            </button>
+            <button type="button" id="tx-remboursement" onclick="setTxType(&#39;remboursement&#39;)" class="px-sm py-xs min-h-10 rounded-sm text-text-secondary hover:text-danger hover:bg-surface font-label text-label-sm whitespace-nowrap transition-colors">
+              Remboursement
+            </button>
+          </div>
+
+          <!-- Searchable Contract Selector + Live Remaining Balance Pill -->
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center justify-between gap-sm">
+              <label for="pay-contract" class="font-label text-label-sm text-text-secondary">
+                <span data-design-text-token="label-sm">Contrat concerné *</span>
+              </label>
+              <span id="live-balance-pill" class="inline-flex items-center px-sm py-xs rounded-full bg-warning-soft text-warning border border-warning-border font-mono text-label-sm tabular-nums whitespace-nowrap">
+                Reste : 2 500 TND
+              </span>
+            </div>
+            <select id="pay-contract" onchange="syncContract(this)" class="w-full ps-3 pe-9 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              <option value="2500" selected>CTR-2026-014 — Amine Ben Salah • Reste : 2 500 TND</option>
+              <option value="1800">CTR-2026-011 — Mariem Khelifi • Reste : 1 800 TND</option>
+              <option value="4200">CTR-2026-019 — Yassine Gharbi • Reste : 4 200 TND</option>
+            </select>
+          </div>
+
+          <!-- 2-Column Row: Montant (TND) + Date de paiement -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+            <div>
+              <label for="pay-amount" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Montant (TND) *</span></label>
+              <input id="pay-amount" type="text" dir="ltr" value="2 500" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md font-semibold tabular-nums focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+            <div>
+              <label for="pay-date" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Date de paiement *</span></label>
+              <input id="pay-date" type="date" value="2026-05-12" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+          </div>
+
+          <!-- Mode de règlement Visual Pills -->
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Mode de règlement *</span>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-xs">
+              <button type="button" onclick="setPayMode(&#39;especes&#39;, this)" class="pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap">
+                <i class="ph ph-money text-[16px]" aria-hidden="true"></i>
+                <span>Espèces</span>
+              </button>
+              <button type="button" onclick="setPayMode(&#39;cheque&#39;, this)" class="pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-accent-gold-soft border border-accent-gold text-accent-gold font-label text-label-sm whitespace-nowrap">
+                <i class="ph ph-bank text-[16px]" aria-hidden="true"></i>
+                <span>Chèque</span>
+              </button>
+              <button type="button" onclick="setPayMode(&#39;virement&#39;, this)" class="pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap">
+                <i class="ph ph-bank text-[16px]" aria-hidden="true"></i>
+                <span>Virement</span>
+              </button>
+              <button type="button" onclick="setPayMode(&#39;carte&#39;, this)" class="pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap">
+                <i class="ph ph-credit-card text-[16px]" aria-hidden="true"></i>
+                <span>Carte TPE</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Conditional Soft Stone Détails Chèque Box -->
+          <div id="cheque-details" class="bg-muted border border-border-default rounded-md p-md flex flex-col gap-sm">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Détails du Chèque</span>
+              <span class="font-mono text-label-sm text-text-muted">Tunisie (TN)</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+              <div>
+                <label for="chq-num" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">N° Chèque *</span></label>
+                <input id="chq-num" type="text" dir="ltr" value="784920" class="w-full px-3 py-xs rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              </div>
+              <div>
+                <label for="chq-bank" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Banque *</span></label>
+                <select id="chq-bank" class="w-full ps-3 pe-9 py-xs rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                  <option value="BIAT" selected>BIAT</option>
+                  <option value="STB">STB</option>
+                  <option value="Amen Bank">Amen Bank</option>
+                  <option value="Attijari Bank">Attijari Bank</option>
+                  <option value="BNA">BNA</option>
+                </select>
+              </div>
+              <div>
+                <label for="chq-due" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Date d&#39;échéance *</span></label>
+                <input id="chq-due" type="date" value="2026-06-15" class="w-full px-3 py-xs rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              </div>
+              <div>
+                <label for="chq-status" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Statut</span></label>
+                <select id="chq-status" class="w-full ps-3 pe-9 py-xs rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                  <option value="En attente" selected>En attente</option>
+                  <option value="Encaissé">Encaissé</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Motif / Notes -->
+          <div>
+            <label for="pay-notes" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Motif / Notes</span></label>
+            <input id="pay-notes" type="text" value="Solde contrat mariage — Grande Salle Impériale" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <footer class="px-lg py-md border-t border-border-subtle flex items-center justify-end gap-sm">
+          <button type="button" class="px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:bg-muted font-label text-label-sm whitespace-nowrap">
+            Annuler
+          </button>
+          <button type="button" class="inline-flex items-center gap-xs px-lg py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm whitespace-nowrap">
+            <span>Valider &amp; Générer Reçu</span>
+          </button>
+        </footer>
+      </section>
+
+      <!-- RIGHT OVERLAY: Modal "Reçu de Caisse Officiel" (460px wide) -->
+      <section role="dialog" aria-modal="true" aria-labelledby="modal-rec-title" class="w-full xl:w-[460px] shrink-0 bg-surface border border-border-default rounded-lg shadow-[0_12px_32px_rgba(12,10,9,0.18)] flex flex-col">
+        <!-- Modal Top Bar -->
+        <header class="px-lg py-md border-b border-border-subtle flex flex-wrap items-center justify-between gap-sm">
+          <h2 id="modal-rec-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">
+            Reçu de Caisse Officiel
+          </h2>
+          <div class="flex items-center gap-xs">
+            <div role="group" aria-label="Langue d&#39;impression" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+              <button type="button" id="rec-fr" onclick="setReceiptLang(&#39;fr&#39;)" class="px-xs py-0.5 rounded-sm bg-surface text-text-primary font-label text-label-sm">Français</button>
+              <button type="button" id="rec-ar" onclick="setReceiptLang(&#39;ar&#39;)" class="px-xs py-0.5 rounded-sm text-text-secondary font-label text-label-sm">العربية</button>
+              <button type="button" id="rec-bi" onclick="setReceiptLang(&#39;bi&#39;)" class="px-xs py-0.5 rounded-sm text-text-secondary font-label text-label-sm">Bilingue</button>
+            </div>
+            <button type="button" aria-label="Fermer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm text-text-muted hover:bg-muted hover:text-text-primary">
+              <i class="ph ph-x text-[18px]" aria-hidden="true"></i>
+            </button>
+          </div>
+        </header>
+
+        <!-- Printable Receipt Sheet -->
+        <div class="p-lg">
+          <article id="receipt-sheet" dir="ltr" class="bg-surface border border-border-default rounded-sm p-lg flex flex-col gap-md">
+            <!-- Centered Venue Letterhead -->
+            <header class="text-center flex flex-col items-center gap-xs pb-sm border-b border-dashed border-border-default">
+              <h3 id="rec-venue" class="font-display text-headline-lg font-bold tracking-wide text-text-primary uppercase">
+                COMPLEXE PALAIS DES FÊTES
+              </h3>
+              <p id="rec-addr" data-design-text-token="label-sm" class="font-body text-label-sm text-text-secondary">
+                Route de Gammarth, Km 4 — 2070 La Marsa, Tunis
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-sm font-mono text-label-sm text-text-muted">
+                <span dir="ltr">+216 71 740 200</span>
+                <span>•</span>
+                <span dir="ltr">MF : 1234567/A/M/000</span>
+              </div>
+            </header>
+
+            <!-- Monospace Receipt Header -->
+            <div class="flex items-center justify-between gap-sm py-xs border-b border-dashed border-border-default font-mono text-label-sm text-text-primary tabular-nums">
+              <span dir="ltr">REÇU N° : REC-2026-041</span>
+              <span dir="ltr">DATE : 12/05/2026</span>
+            </div>
+
+            <!-- Structured Key-Value Table -->
+            <dl class="flex flex-col gap-xs text-body-md">
+              <div class="flex items-baseline justify-between gap-sm py-xs border-b border-border-subtle">
+                <dt class="font-label text-label-sm text-text-muted" data-rec="lbl_client">Client</dt>
+                <dd class="font-label text-label-sm text-text-primary text-end">Amine Ben Salah</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-sm py-xs border-b border-border-subtle">
+                <dt class="font-label text-label-sm text-text-muted" data-rec="lbl_tel">Téléphone</dt>
+                <dd dir="ltr" class="font-mono text-mono-md text-text-primary tabular-nums">+216 98 412 300</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-sm py-xs border-b border-border-subtle">
+                <dt class="font-label text-label-sm text-text-muted" data-rec="lbl_contract">Contrat &amp; Date fête</dt>
+                <dd dir="ltr" class="font-mono text-mono-md text-text-primary tabular-nums">CTR-2026-014 • 24/07/2026</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-sm py-xs border-b border-border-subtle">
+                <dt class="font-label text-label-sm text-text-muted" data-rec="lbl_hall">Salle</dt>
+                <dd class="font-label text-label-sm text-text-primary text-end">Salle El Amira</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-sm py-xs border-b border-border-subtle">
+                <dt class="font-label text-label-sm text-text-muted" data-rec="lbl_mode">Mode de paiement</dt>
+                <dd class="font-mono text-mono-md text-text-primary text-end">Chèque N° 784920 (BIAT)</dd>
+              </div>
+            </dl>
+
+            <!-- Prominent Bold MONTANT VERSÉ -->
+            <div class="bg-success-soft border border-success-border rounded-sm p-md flex items-center justify-between gap-sm">
+              <span class="font-label text-label-sm text-success uppercase tracking-wider" data-rec="lbl_paid">MONTANT VERSÉ</span>
+              <span dir="ltr" class="font-mono text-headline-md font-semibold text-success tabular-nums whitespace-nowrap inline-block">2 500,000 TND</span>
+            </div>
+
+            <!-- Summary Row -->
+            <div class="grid grid-cols-3 gap-xs pt-xs border-t border-dashed border-border-default text-center">
+              <div>
+                <p class="font-label text-label-sm text-text-muted" data-rec="lbl_net">Total net</p>
+                <p dir="ltr" class="font-mono text-mono-md text-text-primary tabular-nums">6 500 TND</p>
+              </div>
+              <div>
+                <p class="font-label text-label-sm text-text-muted" data-rec="lbl_settled">Total réglé</p>
+                <p dir="ltr" class="font-mono text-mono-md text-success tabular-nums">6 500 TND</p>
+              </div>
+              <div>
+                <p class="font-label text-label-sm text-text-muted" data-rec="lbl_rem">Reste à régler</p>
+                <p dir="ltr" class="font-mono text-mono-md text-text-primary tabular-nums">0 TND</p>
+              </div>
+            </div>
+
+            <!-- Bottom Signature & Cachet Box -->
+            <div class="border border-dashed border-border-default rounded-sm p-md flex flex-col justify-between min-h-[72px]">
+              <span class="font-label text-label-sm text-text-muted" data-rec="lbl_sig">Signature &amp; Cachet</span>
+              <span class="font-label text-label-sm text-text-muted text-end">Complexe Palais des Fêtes</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Modal Footer -->
+        <footer class="px-lg py-md border-t border-border-subtle flex items-center gap-sm">
+          <button type="button" class="flex-1 inline-flex items-center justify-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-printer text-[16px]" aria-hidden="true"></i>
+            <span>Imprimer le Reçu</span>
+          </button>
+          <button type="button" class="px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:bg-muted font-label text-label-sm whitespace-nowrap">
+            Fermer
+          </button>
+        </footer>
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+    function setTxType(type) {
+      const vBtn = document.getElementById('tx-versement');
+      const rBtn = document.getElementById('tx-remboursement');
+      if (type === 'versement') {
+        vBtn.className = 'px-sm py-xs min-h-10 rounded-sm bg-success text-on-success font-label text-label-sm whitespace-nowrap transition-colors';
+        rBtn.className = 'px-sm py-xs min-h-10 rounded-sm text-danger hover:bg-surface font-label text-label-sm whitespace-nowrap transition-colors';
+      } else {
+        vBtn.className = 'px-sm py-xs min-h-10 rounded-sm text-success hover:bg-surface font-label text-label-sm whitespace-nowrap transition-colors';
+        rBtn.className = 'px-sm py-xs min-h-10 rounded-sm bg-danger text-on-danger font-label text-label-sm whitespace-nowrap transition-colors';
+      }
+    }
+
+    function syncContract(sel) {
+      const val = Number(sel.value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+      document.getElementById('live-balance-pill').textContent = 'Reste : ' + val + ' TND';
+      document.getElementById('pay-amount').value = val;
+    }
+
+    function setPayMode(mode, btn) {
+      document.querySelectorAll('.pay-mode').forEach(b => {
+        b.className = 'pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap';
+      });
+      btn.className = 'pay-mode inline-flex items-center justify-center gap-xs px-sm py-sm min-h-10 rounded-sm bg-accent-gold-soft border border-accent-gold text-accent-gold font-label text-label-sm whitespace-nowrap';
+
+      const chqBox = document.getElementById('cheque-details');
+      if (mode === 'cheque') {
+        chqBox.removeAttribute('hidden');
+      } else {
+        chqBox.setAttribute('hidden', '');
+      }
+    }
+
+    const recI18n = {
+      fr: {
+        venue: 'COMPLEXE PALAIS DES FÊTES',
+        addr: 'Route de Gammarth, Km 4 — 2070 La Marsa, Tunis',
+        lbl_client: 'Client',
+        lbl_tel: 'Téléphone',
+        lbl_contract: 'Contrat & Date fête',
+        lbl_hall: 'Salle',
+        lbl_mode: 'Mode de paiement',
+        lbl_paid: 'MONTANT VERSÉ',
+        lbl_net: 'Total net',
+        lbl_settled: 'Total réglé',
+        lbl_rem: 'Reste à régler',
+        lbl_sig: 'Signature & Cachet'
+      },
+      ar: {
+        venue: 'مركب قصر الأفراح',
+        addr: 'طريق قمرت، كلم 4 — 2070 المرسى، تونس',
+        lbl_client: 'الحريف',
+        lbl_tel: 'الهاتف',
+        lbl_contract: 'العقد وتاريخ الحفل',
+        lbl_hall: 'القاعة',
+        lbl_mode: 'طريقة الدفع',
+        lbl_paid: 'المبلغ المدفوع',
+        lbl_net: 'المبلغ الصافي',
+        lbl_settled: 'المدفوع',
+        lbl_rem: 'الباقي',
+        lbl_sig: 'الإمضاء والختم'
+      },
+      bi: {
+        venue: 'COMPLEXE PALAIS DES FÊTES — مركب قصر الأفراح',
+        addr: 'Route de Gammarth, Km 4 — 2070 La Marsa, Tunis',
+        lbl_client: 'Client / الحريف',
+        lbl_tel: 'Téléphone / الهاتف',
+        lbl_contract: 'Contrat / العقد',
+        lbl_hall: 'Salle / القاعة',
+        lbl_mode: 'Paiement / الدفع',
+        lbl_paid: 'MONTANT VERSÉ / المبلغ المدفوع',
+        lbl_net: 'Total net / الصافي',
+        lbl_settled: 'Réglé / المدفوع',
+        lbl_rem: 'Reste / الباقي',
+        lbl_sig: 'Signature & Cachet / الإمضاء والختم'
+      }
+    };
+
+    function setReceiptLang(lang) {
+      ['fr', 'ar', 'bi'].forEach(l => {
+        document.getElementById('rec-' + l).className = l === lang
+          ? 'px-xs py-0.5 rounded-sm bg-surface text-text-primary font-label text-label-sm'
+          : 'px-xs py-0.5 rounded-sm text-text-secondary font-label text-label-sm';
+      });
+      const sheet = document.getElementById('receipt-sheet');
+      sheet.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      const dict = recI18n[lang];
+      document.getElementById('rec-venue').textContent = dict.venue;
+      document.getElementById('rec-addr').textContent = dict.addr;
+      document.querySelectorAll('[data-rec]').forEach(el => {
+        const key = el.getAttribute('data-rec');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+  </script>
+
+
+</body></html>

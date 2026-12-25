@@ -1,0 +1,52 @@
+{
+  "title": "لوحة القيادة",
+  "newContract": "عقد جديد",
+  "monthLabel": "الشهر",
+  "kpi": {
+    "revenue": "رقم معاملات العقود",
+    "revenueCount": "{{count}} عقد نشط",
+    "collected": "المقبوضات والتسبقات",
+    "collectedPct": "{{pct}}% مقبوض",
+    "balanceDue": "الرصيد المتبقي للتحصيل",
+    "unpaidCount": "{{count}} عقد غير خالص",
+    "occupancy": "نسبة إشغال الفترات",
+    "occupancySlots": "{{used}} / {{total}} فترة محجوزة",
+    "expensesLabel": "مصاريف الشهر"
+  },
+  "charts": {
+    "cashflowTitle": "المداخيل والمقبوضات والمصاريف (6 أشهر)",
+    "cashflowSubtitle": "متابعة شهرية موحدة بالدينار التونسي",
+    "seriesRevenue": "مداخيل العقود",
+    "seriesCollected": "المقبوضات",
+    "seriesExpenses": "المصاريف",
+    "hallsTitle": "التوزيع حسب القاعة",
+    "hallsSubtitle": "حصة كل قاعة من مداخيل الفترة",
+    "noData": "لا توجد بيانات لهذه الفترة.",
+    "noCashflowData": "لا توجد حركات مالية خلال هذه الأشهر الستة.",
+    "netCashflow": "صافي السيولة",
+    "totalLabel": "إجمالي المداخيل",
+    "toggleSeriesHint": "انقر لتصفية السلاسل"
+  },
+  "upcoming": {
+    "title": "الحفلات القادمة والأرصدة",
+    "subtitle": "المناسبات المقبلة وحالة الدفع",
+    "viewAll": "عرض الكل",
+    "colDate": "التاريخ والفترة",
+    "colClientHall": "الحريف والقاعة",
+    "colType": "المناسبة",
+    "colAmounts": "الإجمالي / الباقي",
+    "colStatus": "الحالة",
+    "remainingPrefix": "الباقي:",
+    "settled": "خالص",
+    "empty": "لا توجد حفلات مبرمجة قريباً."
+  },
+  "alerts": {
+    "title": "تنبيهات الخزينة والشيكات",
+    "subtitle": "شيكات قريبة الاستحقاق (7 أيام)، مرفوضة وأرصدة غير خالصة",
+    "viewCheques": "عرض الشيكات",
+    "bouncedLabel": "شيك مرفوض",
+    "dueSoonLabel": "استحقاق قريب",
+    "unpaidBooking": "رصيد مستحق",
+    "allClear": "لا توجد تنبيهات حرجة حالياً."
+  }
+}

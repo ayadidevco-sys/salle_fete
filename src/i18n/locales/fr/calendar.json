@@ -1,0 +1,34 @@
+{
+  "controlsAria": "Contrôles du planning",
+  "viewModeAria": "Mode d'affichage",
+  "views": {
+    "month": "Mois",
+    "timeline": "Timeline Salles"
+  },
+  "prevMonth": "Mois précédent",
+  "nextMonth": "Mois suivant",
+  "today": "Aujourd'hui",
+  "filterHallsAria": "Filtrer par salle",
+  "legend": {
+    "day": "Jour",
+    "night": "Nuit",
+    "fullDay": "Journée Complète",
+    "highSeason": "Haute Saison",
+    "holiday": "Jour Férié"
+  },
+  "weekdaysShort": ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"],
+  "inspector": {
+    "aria": "Inspecteur de disponibilité du jour",
+    "label": "Disponibilités du jour",
+    "available": "Disponible",
+    "reserve": "+ Réserver",
+    "viewContract": "Voir contrat",
+    "guestsShort": "{{count}} pers.",
+    "emptyHalls": "Aucune salle active configurée."
+  },
+  "timeline": {
+    "hallColumn": "Salle",
+    "noBookings": "Libre"
+  },
+  "loadError": "Impossible de charger le planning. Vérifiez votre connexion."
+}

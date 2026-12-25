@@ -1,0 +1,717 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clients &amp; Contacts — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="../planning-des-salles/PlanningDesSalles.html" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="../reservations-et-contrats/ReservationsEtContrats.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="#clients" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-users text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="#comptabilite" class="flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="#salles" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </a>
+            <a href="#parametres" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-gear text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm">
+          <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap" data-i18n="page_title">Clients &amp; Contacts</h1>
+          <span class="inline-flex items-center px-sm py-xs rounded-full bg-muted text-text-primary border border-border-default font-mono text-label-sm tabular-nums whitespace-nowrap" data-design-text-token="label-sm">64</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Search Bar -->
+          <div class="relative w-60">
+            <i class="ph ph-magnifying-glass text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+            <input id="crm-search" type="text" oninput="filterClients()" placeholder="Nom, +216, CIN, email..." class="w-full ps-9 pe-3 py-xs min-h-10 rounded-sm border border-border-default bg-canvas text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+
+          <!-- Filter Chip: Solde impayé uniquement -->
+          <button type="button" id="btn-unpaid-filter" aria-pressed="false" onclick="toggleUnpaidFilter()" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-surface text-text-secondary border border-border-default hover:bg-muted transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-funnel text-[15px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="filter_unpaid">Solde impayé uniquement</span>
+          </button>
+
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+
+          <!-- Primary CTA: + Nouveau Client -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showToast(&#39;new_client&#39;)" class="inline-flex items-center justify-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="cta_new_client">Nouveau Client</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Master-Detail Workspace (65% / 35% -> 8 cols / 4 cols) -->
+      <main class="flex-1 px-lg pt-lg pb-24 max-w-[1440px] w-full mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+
+          <!-- Left (65% -> 8 cols): Clients Table -->
+          <section aria-label="Liste des clients" class="lg:col-span-8 bg-surface border border-border-default rounded-md overflow-hidden shadow-[0_1px_2px_rgba(12,10,9,0.04)]">
+            <div class="overflow-x-auto">
+              <table class="w-full text-start border-collapse">
+                <thead>
+                  <tr class="border-b border-border-default bg-muted">
+                    <th class="py-sm px-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_client">Client</span>
+                    </th>
+                    <th class="py-sm px-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_phones">Téléphones</span>
+                    </th>
+                    <th class="py-sm px-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_cin">CIN</span>
+                    </th>
+                    <th class="py-sm px-xs text-center">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_events">Fêtes</span>
+                    </th>
+                    <th class="py-sm px-sm text-end">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_ltv">Facturé</span>
+                    </th>
+                    <th class="py-sm px-sm text-end">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_due">Reste Dû</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="clients-tbody" class="divide-y divide-border-subtle">
+                  <!-- Rows rendered dynamically or hydrated via JS -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Right (35% -> 4 cols): Selected Client Profile Panel -->
+          <aside class="lg:col-span-4 bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+            <!-- Profile Header -->
+            <div class="flex items-start justify-between gap-sm pb-md border-b border-border-subtle">
+              <div class="flex items-center gap-sm min-w-0">
+                <div id="det-avatar" class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md">SB</span>
+                </div>
+                <div class="min-w-0">
+                  <h2 id="det-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary truncate">Sami Bouazizi</h2>
+                  <span id="det-tag" class="inline-flex items-center px-sm py-xs rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Client Fidèle</span>
+                  </span>
+                </div>
+              </div>
+              <button type="button" onclick="showToast(&#39;edit_client&#39;)" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-surface border border-border-default text-text-primary hover:bg-muted transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <i class="ph ph-pencil-simple text-[15px]" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="btn_edit">Modifier</span>
+              </button>
+            </div>
+
+            <!-- 3 Mini KPI Tiles -->
+            <div class="grid grid-cols-3 gap-xs">
+              <div class="px-xs py-sm rounded-sm bg-canvas border border-border-subtle text-center">
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-muted" data-i18n="kpi_contracts">Contrats</span>
+                <span id="det-kpi-count" dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums">3</span>
+              </div>
+              <div class="px-xs py-sm rounded-sm bg-canvas border border-border-subtle text-center">
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-muted" data-i18n="kpi_billed">Facturé</span>
+                <span id="det-kpi-total" dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">19 400 TND</span>
+              </div>
+              <div class="px-xs py-sm rounded-sm bg-canvas border border-border-subtle text-center">
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-muted" data-i18n="kpi_due">Reste Dû</span>
+                <span id="det-kpi-due" dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-warning inline-block tabular-nums whitespace-nowrap">2 500 TND</span>
+              </div>
+            </div>
+
+            <!-- Structured Details -->
+            <div class="flex flex-col gap-sm pb-md border-b border-border-subtle">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted" data-i18n="det_cin">N° CIN</span>
+                <span id="det-cin" dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums">06982311</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted" data-i18n="det_phone1">Tél. principal</span>
+                <span id="det-phone1" dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums">+216 99 104 552</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted" data-i18n="det_phone2">Tél. secondaire</span>
+                <span id="det-phone2" dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary inline-block tabular-nums">+216 54 820 119</span>
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted" data-i18n="det_addr">Adresse</span>
+                <span id="det-addr" data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Rue du Lac Victoria, Les Berges du Lac 1, Tunis</span>
+              </div>
+              <div class="flex flex-col gap-xs p-sm rounded-sm bg-canvas border border-border-subtle">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted" data-i18n="det_notes">Notes internes</span>
+                <span id="det-notes" data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Client fidèle (3 événements familiaux). Préfère les créneaux Journée Complète au Palais Les Carthage.</span>
+              </div>
+            </div>
+
+            <!-- Chronological Booking History -->
+            <div class="flex flex-col gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary" data-i18n="det_history">Historique des réservations</span>
+              <div id="det-history-list" class="flex flex-col gap-xs">
+                <!-- History cards injected by JS -->
+              </div>
+            </div>
+
+            <!-- Full-Width CTA -->
+            <a href="../nouveau-contrat/NouveauContrat.html" class="w-full inline-flex items-center justify-center gap-xs px-md py-sm min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change whitespace-nowrap">
+              <i class="ph ph-plus text-[16px] shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm truncate" data-i18n="cta_book_client">Nouvelle Réservation pour ce client</span>
+            </a>
+          </aside>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- Feedback Toast -->
+    <div id="toast-banner" hidden class="fixed bottom-6 end-6 z-30 bg-primary text-on-primary px-md py-sm rounded-sm shadow-lg flex items-center gap-sm">
+      <i class="ph-fill ph-check-circle text-[18px] text-accent-gold" aria-hidden="true"></i>
+      <span id="toast-text" data-design-text-token="body-md" class="font-body text-body-md">Action effectuée.</span>
+    </div>
+
+  </div>
+
+  <script>
+    const clients = [
+      {
+        id: 'sami',
+        initials: 'SB',
+        name: 'Sami Bouazizi',
+        email: 's.bouazizi@tunet.tn',
+        phone1: '+216 99 104 552',
+        phone2: '+216 54 820 119',
+        cin: '06982311',
+        events: 3,
+        total: 19400,
+        due: 2500,
+        tag: 'Client Fidèle',
+        addr: 'Rue du Lac Victoria, Les Berges du Lac 1, Tunis',
+        notes: 'Client fidèle (3 événements familiaux). Préfère les créneaux Journée Complète au Palais Les Carthage.',
+        history: [
+          { ref: 'CTR-2026-017', date: '25/07/2026', hall: 'Palais Les Carthage', dot: 'bg-hall-navy', type: 'Mariage', amount: '8 900 TND', status: 'Confirmé', statusType: 'success' },
+          { ref: 'CTR-2025-094', date: '18/08/2025', hall: 'Grande Salle Impériale', dot: 'bg-hall-brass', type: 'Outia', amount: '6 200 TND', status: 'Soldé', statusType: 'success' },
+          { ref: 'CTR-2024-051', date: '12/06/2024', hall: 'Espace Elyssa', dot: 'bg-hall-emerald', type: 'Fiançailles', amount: '4 300 TND', status: 'Soldé', statusType: 'success' }
+        ]
+      },
+      {
+        id: 'amine',
+        initials: 'AB',
+        name: 'Amine Ben Salah',
+        email: 'amine.bensalah@gnet.tn',
+        phone1: '+216 98 412 309',
+        phone2: '+216 22 310 445',
+        cin: '08412904',
+        events: 2,
+        total: 10900,
+        due: 0,
+        tag: 'Client Régulier',
+        addr: '14 Avenue Habib Bourguiba, 2070 La Marsa, Tunis',
+        notes: 'Paiement intégral effectué par chèque certifié BIAT et espèces.',
+        history: [
+          { ref: 'CTR-2026-014', date: '11/07/2026', hall: 'Grande Salle Impériale', dot: 'bg-hall-brass', type: 'Mariage', amount: '6 500 TND', status: 'Confirmé', statusType: 'success' },
+          { ref: 'CTR-2025-032', date: '04/05/2025', hall: 'Espace Elyssa', dot: 'bg-hall-emerald', type: 'Fiançailles', amount: '4 400 TND', status: 'Soldé', statusType: 'success' }
+        ]
+      },
+      {
+        id: 'salma',
+        initials: 'ST',
+        name: 'Salma Trabelsi',
+        email: 'salma.trabelsi@topnet.tn',
+        phone1: '+216 22 718 940',
+        phone2: '+216 98 110 205',
+        cin: '09145210',
+        events: 1,
+        total: 4200,
+        due: 1400,
+        tag: 'Nouveau Client',
+        addr: '8 Rue Ibn Khaldoun, El Menzah 6, Ariana',
+        notes: 'Chèque d’acompte encaissé. Solde prévu le 09/07/2026.',
+        history: [
+          { ref: 'CTR-2026-015', date: '12/07/2026', hall: 'Palais Les Carthage', dot: 'bg-hall-navy', type: 'Outia', amount: '4 200 TND', status: 'Confirmé', statusType: 'success' }
+        ]
+      },
+      {
+        id: 'youssef',
+        initials: 'YG',
+        name: 'Youssef Gharbi',
+        email: 'y.gharbi@planet.tn',
+        phone1: '+216 55 309 112',
+        phone2: '+216 29 441 800',
+        cin: '07731845',
+        events: 2,
+        total: 6900,
+        due: 2600,
+        tag: 'Client Régulier',
+        addr: '22 Avenue de la Liberté, Tunis',
+        notes: 'En attente de confirmation finale du nombre de tables traiteur.',
+        history: [
+          { ref: 'CTR-2026-016', date: '14/07/2026', hall: 'Espace Elyssa', dot: 'bg-hall-emerald', type: 'Fiançailles', amount: '3 800 TND', status: 'En attente', statusType: 'warning' },
+          { ref: 'CTR-2024-112', date: '19/09/2024', hall: 'Salon Royal', dot: 'bg-hall-burgundy', type: 'Réception', amount: '3 100 TND', status: 'Soldé', statusType: 'success' }
+        ]
+      },
+      {
+        id: 'nadia',
+        initials: 'NK',
+        name: 'Nadia Khelifi',
+        email: 'nadia.khelifi@gmail.com',
+        phone1: '+216 20 841 607',
+        phone2: '+216 52 190 334',
+        cin: '08114920',
+        events: 1,
+        total: 2900,
+        due: 2900,
+        tag: 'Devis en cours',
+        addr: 'Résidence Jasmin, Ennasr 2, Ariana',
+        notes: 'Option posée sur le Salon Royal pour le 29 Juillet 2026.',
+        history: [
+          { ref: 'CTR-2026-018', date: '29/07/2026', hall: 'Salon Royal', dot: 'bg-hall-burgundy', type: 'Circoncision', amount: '2 900 TND', status: 'Brouillon', statusType: 'muted' }
+        ]
+      },
+      {
+        id: 'hichem',
+        initials: 'HD',
+        name: 'Hichem Dridi',
+        email: 'hichem.dridi@hexabyte.tn',
+        phone1: '+216 92 615 004',
+        phone2: '+216 21 884 712',
+        cin: '05490122',
+        events: 3,
+        total: 15800,
+        due: 0,
+        tag: 'Client Fidèle',
+        addr: '5 Impasse des Oliviers, Sidi Bou Saïd',
+        notes: 'Entreprise événementielle partenaire.',
+        history: [
+          { ref: 'CTR-2025-078', date: '02/08/2025', hall: 'Grande Salle Impériale', dot: 'bg-hall-brass', type: 'Réception', amount: '7 200 TND', status: 'Soldé', statusType: 'success' },
+          { ref: 'CTR-2024-022', date: '15/04/2024', hall: 'Palais Les Carthage', dot: 'bg-hall-navy', type: 'Mariage', amount: '8 600 TND', status: 'Soldé', statusType: 'success' }
+        ]
+      }
+    ];
+
+    let selectedId = 'sami';
+    let unpaidOnly = false;
+
+    function formatTND(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' TND';
+    }
+
+    function renderClients() {
+      const q = (document.getElementById('crm-search').value || '').toLowerCase().trim();
+      const tbody = document.getElementById('clients-tbody');
+      tbody.innerHTML = '';
+
+      const filtered = clients.filter(c => {
+        if (unpaidOnly && c.due <= 0) return false;
+        if (!q) return true;
+        return (
+          c.name.toLowerCase().includes(q) ||
+          c.email.toLowerCase().includes(q) ||
+          c.phone1.toLowerCase().includes(q) ||
+          c.cin.includes(q)
+        );
+      });
+
+      filtered.forEach(c => {
+        const isSel = c.id === selectedId;
+        const tr = document.createElement('tr');
+        tr.className = isSel
+          ? 'bg-accent-gold-soft cursor-pointer transition-colors duration-state-change'
+          : 'hover:bg-canvas cursor-pointer transition-colors duration-state-change';
+        tr.onclick = () => selectClient(c.id);
+
+        const dueHtml = c.due > 0
+          ? `<span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-warning inline-block tabular-nums whitespace-nowrap">${formatTND(c.due)}</span>`
+          : `<span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-success inline-block tabular-nums whitespace-nowrap">0 TND</span>`;
+
+        tr.innerHTML = `
+          <td class="py-sm px-sm">
+            <div class="flex items-center gap-sm">
+              <div class="w-8 h-8 rounded-full ${isSel ? 'bg-accent-gold text-on-accent-gold' : 'bg-muted text-text-primary border border-border-default'} flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">${c.initials}</span>
+              </div>
+              <div class="min-w-0">
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary truncate">${c.name}</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted truncate max-w-[140px]">${c.email}</p>
+              </div>
+            </div>
+          </td>
+          <td class="py-sm px-sm">
+            <div class="flex flex-col">
+              <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">${c.phone1}</span>
+              <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums whitespace-nowrap">${c.phone2}</span>
+            </div>
+          </td>
+          <td class="py-sm px-xs">
+            <span dir="ltr" data-design-text-token="label-sm" class="px-xs py-xs rounded-sm bg-muted border border-border-subtle font-mono text-label-sm text-text-secondary inline-block tabular-nums whitespace-nowrap">${c.cin}</span>
+          </td>
+          <td class="py-sm px-xs text-center">
+            <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums">${c.events}</span>
+          </td>
+          <td class="py-sm px-sm text-end">
+            <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">${formatTND(c.total)}</span>
+          </td>
+          <td class="py-sm px-sm text-end">${dueHtml}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function selectClient(id) {
+      selectedId = id;
+      const c = clients.find(x => x.id === id) || clients[0];
+
+      document.getElementById('det-avatar').querySelector('span').textContent = c.initials;
+      document.getElementById('det-name').textContent = c.name;
+      document.getElementById('det-tag').querySelector('span').textContent = c.tag;
+      document.getElementById('det-kpi-count').textContent = c.events;
+      document.getElementById('det-kpi-total').textContent = formatTND(c.total);
+      const dueEl = document.getElementById('det-kpi-due');
+      dueEl.textContent = formatTND(c.due);
+      dueEl.className = c.due > 0
+        ? 'font-mono text-label-sm text-warning inline-block tabular-nums whitespace-nowrap'
+        : 'font-mono text-label-sm text-success inline-block tabular-nums whitespace-nowrap';
+
+      document.getElementById('det-cin').textContent = c.cin;
+      document.getElementById('det-phone1').textContent = c.phone1;
+      document.getElementById('det-phone2').textContent = c.phone2;
+      document.getElementById('det-addr').textContent = c.addr;
+      document.getElementById('det-notes').textContent = c.notes;
+
+      const list = document.getElementById('det-history-list');
+      list.innerHTML = '';
+      c.history.forEach(h => {
+        const badgeCls = h.statusType === 'success'
+          ? 'bg-success-soft text-success border-success-border'
+          : h.statusType === 'warning'
+            ? 'bg-warning-soft text-warning border-warning-border'
+            : 'bg-muted text-text-secondary border-border-default';
+
+        const card = document.createElement('a');
+        card.href = '../detail-contrat/DetailContrat.html';
+        card.className = 'block p-sm rounded-sm bg-canvas border border-border-subtle hover:border-accent-gold transition-colors duration-state-change';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-sm mb-xs">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums">${h.ref}</span>
+            <span class="inline-flex items-center px-sm py-xs rounded-full border ${badgeCls} whitespace-nowrap">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">${h.status}</span>
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-sm">
+            <span class="inline-flex items-center gap-xs text-text-secondary">
+              <span class="w-2.5 h-2.5 rounded-full ${h.dot} shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">${h.hall} • ${h.date}</span>
+            </span>
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">${h.amount}</span>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      renderClients();
+    }
+
+    function toggleUnpaidFilter() {
+      unpaidOnly = !unpaidOnly;
+      const btn = document.getElementById('btn-unpaid-filter');
+      btn.setAttribute('aria-pressed', unpaidOnly ? 'true' : 'false');
+      btn.className = unpaidOnly
+        ? 'inline-flex items-center gap-xs px-md py-xs min-h-[38px] rounded-full bg-warning-soft text-warning border border-warning-border transition-colors duration-state-change whitespace-nowrap'
+        : 'inline-flex items-center gap-xs px-md py-xs min-h-[38px] rounded-full bg-surface text-text-secondary border border-border-default hover:bg-muted transition-colors duration-state-change whitespace-nowrap';
+      renderClients();
+    }
+
+    function filterClients() {
+      renderClients();
+    }
+
+    function showToast(kind) {
+      const toast = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-text');
+      text.textContent = kind === 'new_client'
+        ? 'Ouverture de la fiche nouveau client...'
+        : 'Modification du profil client...';
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+
+    const i18n = {
+      fr: {
+        page_title: 'Clients & Contacts',
+        filter_unpaid: 'Solde impayé uniquement',
+        cta_new_client: 'Nouveau Client',
+        col_client: 'Client',
+        col_phones: 'Téléphones',
+        col_cin: 'CIN',
+        col_events: 'Fêtes',
+        col_ltv: 'Total Facturé',
+        col_due: 'Reste Dû',
+        btn_edit: 'Modifier',
+        kpi_contracts: 'Contrats',
+        kpi_billed: 'Facturé',
+        kpi_due: 'Reste Dû',
+        det_cin: 'N° CIN',
+        det_phone1: 'Tél. principal',
+        det_phone2: 'Tél. secondaire',
+        det_addr: 'Adresse',
+        det_notes: 'Notes internes',
+        det_history: 'Historique des réservations',
+        cta_book_client: '+ Nouvelle Réservation pour ce client'
+      },
+      ar: {
+        page_title: 'الحرفاء وجهات الاتصال',
+        filter_unpaid: 'الرصيد غير المدفوع فقط',
+        cta_new_client: 'حريف جديد',
+        col_client: 'الحريف',
+        col_phones: 'الهواتف',
+        col_cin: 'ب.ت.و',
+        col_events: 'المناسبات',
+        col_ltv: 'إجمالي الفواتير',
+        col_due: 'الباقي للدفع',
+        btn_edit: 'تعديل',
+        kpi_contracts: 'العقود',
+        kpi_billed: 'الفواتير',
+        kpi_due: 'الباقي للدفع',
+        det_cin: 'رقم ب.ت.و',
+        det_phone1: 'الهاتف الرئيسي',
+        det_phone2: 'الهاتف الثانوي',
+        det_addr: 'العنوان',
+        det_notes: 'ملاحظات داخلية',
+        det_history: 'سجل الحجوزات',
+        cta_book_client: '+ حجز جديد لهذا الحريف'
+      }
+    };
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.getElementById('lang-fr').className = lang === 'fr'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      document.getElementById('lang-ar').className = lang === 'ar'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+    }
+
+    // Initialize table and selected client panel
+    selectClient('sami');
+  </script>
+
+
+</body></html>

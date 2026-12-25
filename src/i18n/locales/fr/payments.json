@@ -1,0 +1,109 @@
+{
+  "title": "Comptabilité, Caisse & Chèques",
+  "actions": {
+    "recordPayment": "Enregistrer Paiement",
+    "exportCsv": "Exporter CSV",
+    "viewReceipt": "Reçu",
+    "markCleared": "Marquer encaissé",
+    "markBounced": "Marquer impayé",
+    "markPending": "Remettre en attente"
+  },
+  "periods": {
+    "all": "Toutes les périodes",
+    "monthLabel": "Période"
+  },
+  "kpi": {
+    "netCollected": "Trésorerie Nette Encaissée",
+    "netSubtitle": "Hors impayés & remboursements",
+    "cash": "Espèces (Cash)",
+    "cashCount_one": "{{count}} versement validé",
+    "cashCount_other": "{{count}} versements validés",
+    "cheques": "Chèques Bancaires",
+    "chequesPending": "{{count}} en attente",
+    "chequesDueSoon": "{{amount}} à échéance ce mois",
+    "chequesBouncedNote": "{{count}} impayé(s)",
+    "transfers": "Virements & TPE",
+    "transfersCount_one": "{{count}} opération confirmée",
+    "transfersCount_other": "{{count}} opérations confirmées"
+  },
+  "tabs": {
+    "journal": "Journal des Encaissements",
+    "cheques": "Échéancier des Chèques",
+    "refunds": "Remboursements"
+  },
+  "filters": {
+    "searchPlaceholder": "Client, REC-, CTR-, N° chèque, banque...",
+    "allMethods": "Tous les modes",
+    "allChequeStatuses": "Tous statuts chèque",
+    "methodAria": "Mode de paiement",
+    "chequeStatusAria": "Statut chèque"
+  },
+  "table": {
+    "receipt": "Reçu N°",
+    "date": "Date",
+    "clientContract": "Client & Contrat",
+    "type": "Type",
+    "method": "Mode",
+    "chequeStatus": "Chèque & Statut",
+    "dueDate": "Échéance",
+    "bankRef": "Banque & N° Chèque",
+    "amount": "Montant",
+    "actions": "Actions",
+    "txPayment": "Encaissement",
+    "txRefund": "Remboursement",
+    "validated": "Validé",
+    "duePrefix": "Éch.",
+    "emptyTitle": "Aucune opération trouvée",
+    "emptyDescription": "Aucun paiement ou chèque ne correspond à vos filtres actuels.",
+    "emptyChequesTitle": "Aucun chèque enregistré",
+    "emptyChequesDescription": "Les chèques bancaires et leurs échéances apparaîtront ici.",
+    "emptyRefundsTitle": "Aucun remboursement",
+    "emptyRefundsDescription": "Aucun remboursement enregistré sur cette période."
+  },
+  "modal": {
+    "title": "Enregistrer un Versement / Remboursement",
+    "txTypeAria": "Type d'opération",
+    "txPayment": "Versement (Encaissement)",
+    "txRefund": "Remboursement",
+    "contractLabel": "Contrat concerné",
+    "contractPlaceholder": "Sélectionner un contrat...",
+    "remainingPill": "Reste :",
+    "refundablePill": "Max remboursable :",
+    "amountLabel": "Montant (TND)",
+    "amountPlaceholder": "ex. 2500 ou 2500,500",
+    "dateLabel": "Date de paiement",
+    "methodLabel": "Mode de règlement",
+    "chequeBoxTitle": "Détails du Chèque",
+    "chequeRegion": "Tunisie (TN)",
+    "checkNumberLabel": "N° Chèque",
+    "checkNumberPlaceholder": "ex. 784920",
+    "bankLabel": "Banque",
+    "bankPlaceholder": "Choisir une banque...",
+    "dueDateLabel": "Date d'échéance",
+    "checkStatusLabel": "Statut initial",
+    "notesLabel": "Motif / Notes",
+    "notesPlaceholder": "ex. Acompte mariage, solde contrat...",
+    "submit": "Valider & Générer Reçu",
+    "submitting": "Enregistrement..."
+  },
+  "validation": {
+    "contractRequired": "Veuillez sélectionner un contrat.",
+    "amountPositive": "Le montant doit être supérieur à 0 TND.",
+    "dateRequired": "La date de paiement est obligatoire.",
+    "checkNumberRequired": "Le numéro de chèque est obligatoire.",
+    "bankRequired": "La banque est obligatoire.",
+    "dueDateRequired": "La date d'échéance est obligatoire."
+  },
+  "errors": {
+    "refundExceedsPaid": "Impossible d'enregistrer ce remboursement : il dépasse le montant net déjà encaissé sur ce contrat.",
+    "saveFailed": "Échec de l'enregistrement du paiement."
+  },
+  "toasts": {
+    "created": "Opération {{ref}} enregistrée.",
+    "chequeUpdated": "Statut du chèque {{ref}} mis à jour.",
+    "csvExported": "Export CSV téléchargé."
+  },
+  "csv": {
+    "filename": "comptabilite-paiements"
+  }
+}

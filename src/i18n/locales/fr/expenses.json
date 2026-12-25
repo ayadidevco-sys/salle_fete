@@ -1,0 +1,100 @@
+{
+  "title": "Dépenses & Charges",
+  "actions": {
+    "add": "Ajouter une Dépense",
+    "exportCsv": "Exporter CSV",
+    "downloadReceipt": "Télécharger justificatif"
+  },
+  "periods": {
+    "all": "Toutes les périodes",
+    "monthLabel": "Période"
+  },
+  "categories": {
+    "STAFF": "Personnel",
+    "SECURITY": "Sécurité",
+    "CLEANING": "Nettoyage",
+    "UTILITIES": "Électricité / Eau",
+    "MAINTENANCE": "Maintenance",
+    "CATERING": "Traiteur",
+    "DECOR": "Décoration",
+    "OTHER": "Autre"
+  },
+  "kpi": {
+    "total": "Total Dépenses",
+    "totalShare": "{{pct}}% du CA mensuel",
+    "staffSecurity": "Personnel & Sécurité",
+    "cleanMaintenance": "Nettoyage & Maintenance",
+    "utilitiesOther": "Énergie & Autres",
+    "shareOfExpenses": "{{pct}}% des charges"
+  },
+  "filters": {
+    "searchPlaceholder": "Rechercher libellé, notes, contrat...",
+    "allCategories": "Toutes catégories",
+    "allHalls": "Toutes les salles",
+    "generalComplex": "Général Complexe"
+  },
+  "table": {
+    "title": "Registre des Dépenses & Charges",
+    "subtitle": "Imputation analytique par salle ou contrat.",
+    "count": "{{count}} écriture(s)",
+    "date": "Date",
+    "category": "Catégorie",
+    "label": "Libellé & Notes",
+    "allocation": "Salle / Contrat lié",
+    "method": "Mode",
+    "amount": "Montant",
+    "actions": "Actions",
+    "emptyTitle": "Aucune dépense trouvée",
+    "emptyDescription": "Aucune charge ne correspond à vos filtres actuels."
+  },
+  "modal": {
+    "createTitle": "Ajouter une Dépense",
+    "editTitle": "Modifier la Dépense",
+    "subtitle": "Enregistrez une charge générale du complexe ou liée à un événement.",
+    "category": "Catégorie de dépense",
+    "amount": "Montant (TND)",
+    "amountPlaceholder": "ex. 1250,000",
+    "date": "Date de la dépense",
+    "label": "Libellé / Fournisseur",
+    "labelPlaceholder": "ex. Équipe agents de sécurité — Soirée Mariage",
+    "allocationTitle": "Imputation analytique (optionnel)",
+    "hall": "Salle concernée",
+    "contract": "Contrat lié (optionnel)",
+    "noContract": "Aucun",
+    "method": "Mode de règlement",
+    "receipt": "Justificatif / Facture (privé)",
+    "receiptHint": "PDF, JPG, PNG ou WEBP — images compressées automatiquement (max 5 Mo)",
+    "receiptCompressing": "Compression de l'image en cours...",
+    "receiptSelected": "Fichier prêt :",
+    "receiptExisting": "Justificatif joint existant",
+    "receiptView": "Voir / Ouvrir le justificatif",
+    "receiptLoading": "Chargement du justificatif...",
+    "notes": "Notes (optionnel)",
+    "notesPlaceholder": "Référence bon de commande, remarques comptables...",
+    "saveCreate": "Enregistrer la Dépense",
+    "saveEdit": "Mettre à jour la Dépense",
+    "saving": "Enregistrement..."
+  },
+  "deleteDialog": {
+    "title": "Supprimer la dépense",
+    "description": "Voulez-vous vraiment supprimer « {{label}} » ? Cette action est irréversible."
+  },
+  "validation": {
+    "labelRequired": "Le libellé est obligatoire.",
+    "amountPositive": "Le montant doit être supérieur à 0 TND.",
+    "dateRequired": "La date est obligatoire.",
+    "fileTooLarge": "Fichier trop volumineux (max 5 Mo).",
+    "fileTypeInvalid": "Format non supporté (PDF, JPG, PNG, WEBP)."
+  },
+  "toasts": {
+    "created": "Dépense enregistrée.",
+    "updated": "Dépense mise à jour.",
+    "deleted": "Dépense supprimée.",
+    "csvExported": "Export CSV téléchargé.",
+    "saveFailed": "Échec de l'enregistrement de la dépense.",
+    "receiptError": "Impossible d'ouvrir le justificatif."
+  },
+  "csv": {
+    "filename": "depenses-charges"
+  }
+}

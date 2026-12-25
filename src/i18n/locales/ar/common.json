@@ -1,0 +1,101 @@
+{
+  "app": {
+    "name": "دار الحفلات",
+    "subtitle": "إدارة قاعات الأفراح والمناسبات",
+    "switchToArabic": "العربية",
+    "switchToFrench": "FR"
+  },
+  "actions": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "exportCsv": "تصدير CSV",
+    "print": "طباعة",
+    "add": "إضافة",
+    "back": "رجوع",
+    "retry": "إعادة المحاولة",
+    "loading": "جاري التحميل..."
+  },
+  "nav": {
+    "operations": "العمليات",
+    "finances": "المالية",
+    "configuration": "الإعدادات",
+    "dashboard": "لوحة التحكم",
+    "calendar": "رزنامة القاعات",
+    "bookings": "الحجوزات والعقود",
+    "clients": "الحرفاء",
+    "payments": "المحاسبة والشيكات",
+    "expenses": "المصاريف",
+    "halls": "القاعات والتعريفات",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "roles": {
+    "admin": "مدير",
+    "reception": "استقبال",
+    "accountant": "محاسب"
+  },
+  "timeSlots": {
+    "DAY": "نهاري",
+    "NIGHT": "ليلي",
+    "FULL_DAY": "يوم كامل"
+  },
+  "rateTiers": {
+    "NORMAL": "أيام الأسبوع",
+    "WEEKEND": "نهاية الأسبوع",
+    "HIGH_SEASON": "موسم الذروة",
+    "HOLIDAY": "عطلة رسمية"
+  },
+  "eventTypes": {
+    "WEDDING": "زفاف",
+    "OUTIA": "وطية / حنة",
+    "ENGAGEMENT": "خطوبة",
+    "BIRTHDAY": "عيد ميلاد",
+    "SEMINAR": "ندوة",
+    "GALA": "حفل رسمي",
+    "OTHER": "أخرى"
+  },
+  "bookingStatuses": {
+    "DRAFT": "مسودة",
+    "PENDING": "قيد الانتظار",
+    "CONFIRMED": "مؤكد",
+    "COMPLETED": "مكتمل",
+    "CANCELLED": "ملغى"
+  },
+  "paymentMethods": {
+    "CASH": "نقداً",
+    "CHECK": "شيك",
+    "TRANSFER": "تحويل بنكي",
+    "CARD": "بطاقة بنكية"
+  },
+  "checkStatuses": {
+    "PENDING": "قيد الانتظار",
+    "CLEARED": "مصروف",
+    "BOUNCED": "مرفوض"
+  },
+  "errors": {
+    "generic": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "unauthorized": "ليس لديك الصلاحية لتنفيذ هذا الإجراء.",
+    "slotConflict": "هذه القاعة محجوزة بالفعل في حصة متداخلة في هذا التاريخ.",
+    "refundExceedsPaid": "مبلغ الاسترجاع يتجاوز صافي المبلغ المقبوض.",
+    "fkRestricted": "لا يمكن حذف هذا العنصر لارتباطه بملفات موجودة. يرجى أرشفته."
+  },
+  "empty": {
+    "title": "لا توجد بيانات",
+    "description": "لا يوجد أي عنصر يطابق معايير البحث الحالية."
+  },
+  "commandSearch": {
+    "title": "بحث سريع",
+    "placeholder": "حريف، CTR-، +216، ب.ت.و أو قاعة...",
+    "emptyPrompt": "اكتب اسماً أو هاتف +216 أو رقم ب.ت.و أو مرجع CTR- أو قاعة.",
+    "noResults": "لم يتم العثور على نتائج.",
+    "groupClients": "الحرفاء",
+    "groupContracts": "العقود",
+    "groupHalls": "القاعات"
+  }
+}

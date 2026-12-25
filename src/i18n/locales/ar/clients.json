@@ -1,0 +1,74 @@
+{
+  "title": "الحرفاء وجهات الاتصال",
+  "actions": {
+    "newClient": "حريف جديد",
+    "edit": "تعديل",
+    "newBookingForClient": "حجز جديد لهذا الحريف"
+  },
+  "filters": {
+    "searchPlaceholder": "الاسم، +216، ب.ت.و، البريد...",
+    "unpaidOnly": "الرصيد غير المدفوع فقط"
+  },
+  "table": {
+    "client": "الحريف",
+    "phones": "الهواتف",
+    "cin": "ب.ت.و",
+    "events": "المناسبات",
+    "totalBilled": "الفواتير",
+    "balanceDue": "الباقي للدفع",
+    "emptyTitle": "لا يوجد حرفاء",
+    "emptyDescription": "لا يوجد حريف مطابق لبحثك أو الفلتر الحالي."
+  },
+  "profile": {
+    "selectPromptTitle": "اختر حريفاً",
+    "selectPromptDesc": "اضغط على أحد السطور لعرض الملف وسجل الحجوزات.",
+    "tagLoyal": "حريف وفيّ",
+    "tagRegular": "حريف منتظم",
+    "tagNew": "حريف جديد",
+    "kpiContracts": "العقود",
+    "kpiBilled": "الفواتير",
+    "kpiDue": "الباقي للدفع",
+    "cin": "رقم ب.ت.و",
+    "phonePrimary": "الهاتف الرئيسي",
+    "phoneSecondary": "الهاتف الثانوي",
+    "email": "البريد الإلكتروني",
+    "address": "العنوان",
+    "notes": "ملاحظات داخلية",
+    "historyTitle": "سجل الحجوزات",
+    "noHistory": "لا توجد حجوزات مسجلة لهذا الحريف.",
+    "settled": "خالص"
+  },
+  "modal": {
+    "createTitle": "حريف جديد",
+    "editTitle": "تعديل بيانات الحريف",
+    "subtitle": "أدخل البيانات المعتمدة في العقود الرسمية.",
+    "fullName": "الاسم واللقب",
+    "fullNamePlaceholder": "مثال: السيد أمين بن صالح",
+    "phone": "الهاتف الرئيسي (تونس)",
+    "phonePlaceholder": "+216 98 123 456",
+    "secondaryPhone": "الهاتف الثانوي",
+    "secondaryPhonePlaceholder": "+216 22 310 445",
+    "cin": "رقم ب.ت.و (8 أرقام)",
+    "cinPlaceholder": "08412904",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "client@email.tn",
+    "address": "العنوان",
+    "addressPlaceholder": "14 شارع الحبيب بورقيبة، المرسى، تونس",
+    "notes": "ملاحظات داخلية (للفريق فقط)",
+    "notesPlaceholder": "تفضيلات الاستقبال، أوقات الاتصال المناسبة...",
+    "submitCreate": "حفظ الحريف",
+    "submitEdit": "تحديث البيانات",
+    "saving": "جارٍ الحفظ..."
+  },
+  "validation": {
+    "nameRequired": "الاسم الكامل إجباري (حرفان على الأقل).",
+    "phoneRequired": "رقم الهاتف الرئيسي إجباري.",
+    "cinDigits": "يجب أن يتكون رقم ب.ت.و من 8 أرقام بالضبط.",
+    "emailInvalid": "عنوان البريد الإلكتروني غير صالح."
+  },
+  "toasts": {
+    "created": "تمت إضافة الحريف {{name}} بنجاح.",
+    "updated": "تم تحديث بيانات {{name}}.",
+    "saveFailed": "تعذر حفظ بيانات الحريف."
+  }
+}

@@ -1,0 +1,563 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haute Saison &amp; Jours Fériés (TN) — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+    .font-amiri { font-family: "Amiri", "Cormorant Garamond", serif; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="../planning-des-salles/PlanningDesSalles.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="../reservations-et-contrats/ReservationsEtContrats.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="../clients-crm/ClientsCRM.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="../comptabilite-cheques/ComptabiliteCheques.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="../salles-et-tarifs/SallesEtTarifs.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </a>
+            <a href="../parametres/Parametres.html" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-gear text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap">Paramètres &amp; Administration</h1>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Secondary Button: Charger calendrier officiel TN -->
+          <button type="button" onclick="resetOfficialCalendar()" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-arrow-counter-clockwise text-[16px] text-text-muted" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Charger calendrier officiel TN</span>
+          </button>
+
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-lg max-w-[1440px] w-full mx-auto flex flex-col gap-lg">
+
+        <!-- Horizontal Tab Navigation (matching Parametres.html) -->
+        <nav aria-label="Sections paramètres" class="flex flex-wrap items-center gap-xs border-b border-border-default pb-md" role="tablist">
+          <a href="../parametres/Parametres.html" role="tab" aria-selected="false" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-surface text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-buildings text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm">Établissement &amp; Impression</span>
+          </a>
+          <a href="#sec-seasons" role="tab" aria-selected="true" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-primary text-on-primary font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-calendar-star text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm">Haute Saison &amp; Jours Fériés (TN)</span>
+          </a>
+          <a href="../parametres/Parametres.html" role="tab" aria-selected="false" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-surface text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-shield-check text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm">Équipe &amp; Rôles</span>
+          </a>
+        </nav>
+
+        <!-- Two-Column Split Workspace (5 cols + 7 cols) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+
+          <!-- Left Column (5 cols): Périodes Haute Saison -->
+          <section aria-labelledby="sec-seasons" class="lg:col-span-5 bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+            <header class="flex items-center justify-between gap-sm pb-sm border-b border-border-subtle">
+              <div class="flex items-center gap-sm">
+                <i class="ph ph-sun text-[18px] text-accent-gold" aria-hidden="true"></i>
+                <h2 id="sec-seasons" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">
+                  Périodes de Haute Saison
+                </h2>
+              </div>
+              <button type="button" onclick="document.getElementById(&#39;season-name-fr&#39;).focus()" class="inline-flex items-center gap-xs px-sm py-xs min-h-9 rounded-sm bg-surface border border-border-default text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+                <i class="ph ph-plus text-[14px]" aria-hidden="true"></i>
+                <span>Ajouter période</span>
+              </button>
+            </header>
+
+            <!-- Configured Seasonal Windows List -->
+            <div id="seasons-list" class="flex flex-col gap-sm">
+              <!-- Season Card 1 (Active ON) -->
+              <article class="p-md rounded-md border border-border-default bg-canvas flex items-start justify-between gap-sm">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <div class="flex items-center gap-sm flex-wrap">
+                    <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Haute Saison Estivale</h3>
+                    <span class="inline-flex items-center px-sm py-0.5 rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap">Active</span>
+                  </div>
+                  <p dir="rtl" class="font-amiri text-body-md text-text-muted text-start">الموسم الصيفي المرتفع</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary tabular-nums">01 Juin → 31 Août</p>
+                </div>
+
+                <div class="flex items-center gap-xs shrink-0">
+                  <button type="button" aria-label="Modifier Haute Saison Estivale" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted hover:text-text-primary">
+                    <i class="ph ph-pencil-simple text-[15px]" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" aria-label="Supprimer Haute Saison Estivale" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-danger hover:bg-muted">
+                    <i class="ph ph-trash text-[15px]" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Season Card 2 (Active OFF) -->
+              <article class="p-md rounded-md border border-border-default bg-surface flex items-start justify-between gap-sm">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <div class="flex items-center gap-sm flex-wrap">
+                    <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Saison Printemps &amp; Aïd</h3>
+                    <span class="inline-flex items-center px-sm py-0.5 rounded-full bg-muted text-text-muted border border-border-default font-label text-label-sm whitespace-nowrap">Inactive</span>
+                  </div>
+                  <p dir="rtl" class="font-amiri text-body-md text-text-muted text-start">موسم الربيع والعيد</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary tabular-nums">15 Avril → 10 Mai</p>
+                </div>
+
+                <div class="flex items-center gap-xs shrink-0">
+                  <button type="button" aria-label="Modifier Saison Printemps &amp; Aïd" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted hover:text-text-primary">
+                    <i class="ph ph-pencil-simple text-[15px]" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" aria-label="Supprimer Saison Printemps &amp; Aïd" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-danger hover:bg-muted">
+                    <i class="ph ph-trash text-[15px]" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compact Inline Seasonal Window Form -->
+            <form onsubmit="addSeason(event)" class="p-md rounded-md bg-muted border border-border-subtle flex flex-col gap-sm">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Nouvelle / Modifier période</p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+                <div class="flex flex-col gap-xs">
+                  <label for="season-name-fr" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Nom (FR)</label>
+                  <input id="season-name-fr" type="text" placeholder="ex: Fin d&#39;année" class="w-full min-h-9 px-3 py-xs rounded-sm border border-border-default bg-surface font-body text-body-md text-text-primary focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <label for="season-name-ar" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">الاسم (AR)</label>
+                  <input id="season-name-ar" type="text" dir="rtl" placeholder="نهاية السنة" class="w-full min-h-9 px-3 py-xs rounded-sm border border-border-default bg-surface font-body text-body-md text-text-primary text-end focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="flex flex-col gap-xs">
+                  <label for="season-start" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Début (Jour / Mois)</label>
+                  <input id="season-start" type="text" value="01 Juin" class="w-full min-h-9 px-3 py-xs rounded-sm border border-border-default bg-surface font-mono text-label-sm text-text-primary focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <label for="season-end" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Fin (Jour / Mois)</label>
+                  <input id="season-end" type="text" value="31 Août" class="w-full min-h-9 px-3 py-xs rounded-sm border border-border-default bg-surface font-mono text-label-sm text-text-primary focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-sm pt-xs">
+                <label class="inline-flex items-center gap-xs cursor-pointer">
+                  <input id="season-active" type="checkbox" checked class="rounded-xs border-border-default text-accent-gold focus:ring-accent-gold">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Période active</span>
+                </label>
+                <button type="submit" class="px-md py-xs min-h-9 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm transition-colors">
+                  Enregistrer
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Right Column (7 cols): Jours Fériés en Tunisie -->
+          <section aria-labelledby="sec-holidays" class="lg:col-span-7 bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+            <header class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-subtle">
+              <div class="flex items-center gap-sm">
+                <i class="ph ph-calendar-check text-[18px] text-accent-gold" aria-hidden="true"></i>
+                <h2 id="sec-holidays" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">
+                  Jours Fériés &amp; Fêtes Nationales/Religieuses
+                </h2>
+              </div>
+              <button type="button" onclick="toggleHolidayForm(true)" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm whitespace-nowrap transition-colors">
+                <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+                <span>Ajouter Jour Férié</span>
+              </button>
+            </header>
+
+            <!-- Expanded Inline Add-Holiday Panel -->
+            <form id="add-holiday-panel" onsubmit="addHoliday(event)" class="p-md rounded-md bg-muted border border-border-default flex flex-col gap-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+                <div class="flex flex-col gap-xs">
+                  <label for="hol-name-fr" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Nom (FR) *</label>
+                  <input id="hol-name-fr" type="text" placeholder="ex: Aïd El Fitr" required class="w-full min-h-10 px-3 py-xs rounded-sm border border-border-default bg-surface font-body text-body-md text-text-primary focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <label for="hol-name-ar" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">الاسم (AR)</label>
+                  <input id="hol-name-ar" type="text" dir="rtl" placeholder="عيد الفطر" class="w-full min-h-10 px-3 py-xs rounded-sm border border-border-default bg-surface font-body text-body-md text-text-primary text-end focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-sm items-end">
+                <div class="sm:col-span-5 flex flex-col gap-xs">
+                  <label for="hol-date" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Date *</label>
+                  <input id="hol-date" type="date" dir="ltr" value="2026-03-20" required class="w-full min-h-10 px-3 py-xs rounded-sm border border-border-default bg-surface font-mono text-mono-md text-text-primary focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+                </div>
+
+                <div class="sm:col-span-7 flex flex-col gap-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Calendrier</span>
+                  <div role="group" aria-label="Type de calendrier" class="inline-flex items-center p-xs rounded-sm bg-surface border border-border-default w-fit">
+                    <button type="button" id="cal-greg" onclick="setCalType(&#39;greg&#39;)" class="px-sm py-xs rounded-sm bg-muted text-text-primary font-label text-label-sm">Grégorien</button>
+                    <button type="button" id="cal-hijri" onclick="setCalType(&#39;hijri&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm">Hégirien</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-sm pt-xs border-t border-border-subtle">
+                <label class="inline-flex items-center gap-xs cursor-pointer">
+                  <input id="hol-recurring" type="checkbox" checked class="rounded-xs border-border-default text-accent-gold focus:ring-accent-gold">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Récurrent chaque année, ex: 20 Mars</span>
+                </label>
+
+                <div class="flex items-center gap-sm">
+                  <button type="button" onclick="toggleHolidayForm(false)" class="px-md py-xs min-h-9 rounded-sm bg-surface border border-border-default text-text-primary hover:bg-canvas font-label text-label-sm">
+                    Annuler
+                  </button>
+                  <button type="submit" class="px-md py-xs min-h-9 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm">
+                    Ajouter
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Holidays Data Table -->
+            <div class="border border-border-default rounded-md overflow-x-auto">
+              <table class="w-full text-start border-collapse">
+                <thead>
+                  <tr class="bg-muted border-b border-border-default">
+                    <th scope="col" class="py-sm px-md text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted uppercase tracking-wider">Fête / Événement</span>
+                    </th>
+                    <th scope="col" class="py-sm px-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted uppercase tracking-wider">Date</span>
+                    </th>
+                    <th scope="col" class="py-sm px-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted uppercase tracking-wider">Type</span>
+                    </th>
+                    <th scope="col" class="py-sm px-md text-end">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted uppercase tracking-wider">Actions</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="holidays-tbody" class="divide-y divide-border-subtle">
+                  <!-- Populated via JS -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    let calType = 'greg';
+    const holidays = [
+      { nameFr: 'Nouvel An', nameAr: 'رأس السنة الميلادية', date: '01-01', type: 'greg' },
+      { nameFr: 'Révolution 14 Jan', nameAr: 'عيد الثورة والشباب', date: '01-14', type: 'greg' },
+      { nameFr: 'Indépendance 20 Mars', nameAr: 'عيد الاستقلال', date: '03-20', type: 'greg' },
+      { nameFr: 'Martyrs 9 Avr', nameAr: 'عيد الشهداء', date: '04-09', type: 'greg' },
+      { nameFr: 'Travail 1 Mai', nameAr: 'عيد الشغل', date: '05-01', type: 'greg' },
+      { nameFr: 'République 25 Juil', nameAr: 'عيد الجمهورية', date: '07-25', type: 'greg' },
+      { nameFr: 'Femme 13 Août', nameAr: 'عيد المرأة', date: '08-13', type: 'greg' },
+      { nameFr: 'Évacuation 15 Oct', nameAr: 'عيد الجلاء', date: '10-15', type: 'greg' },
+      { nameFr: 'Aïd El Fitr', nameAr: 'عيد الفطر المبارك', date: '2026-03-20', type: 'hijri' },
+      { nameFr: 'Aïd El Idha', nameAr: 'عيد الأضحى المبارك', date: '2026-05-27', type: 'hijri' }
+    ];
+
+    function renderHolidays() {
+      const tbody = document.getElementById('holidays-tbody');
+      tbody.innerHTML = '';
+      holidays.forEach((h, idx) => {
+        const badge = h.type === 'greg'
+          ? '<span class="inline-flex items-center px-sm py-0.5 rounded-full bg-success-soft text-success border border-success-border font-label text-label-sm whitespace-nowrap">Annuel Récurrent</span>'
+          : '<span class="inline-flex items-center px-sm py-0.5 rounded-full bg-warning-soft text-warning border border-warning-border font-label text-label-sm whitespace-nowrap">Hégirien / Ponctuel</span>';
+
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-muted transition-colors';
+        tr.innerHTML = `
+          <td class="py-sm px-md">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">${h.nameFr}</span>
+              <span dir="rtl" class="font-amiri text-label-sm text-text-muted text-start">${h.nameAr}</span>
+            </div>
+          </td>
+          <td class="py-sm px-sm">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">${h.date}</span>
+          </td>
+          <td class="py-sm px-sm">${badge}</td>
+          <td class="py-sm px-md text-end">
+            <div class="inline-flex items-center gap-xs">
+              <button type="button" aria-label="Modifier ${h.nameFr}" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted hover:text-text-primary">
+                <i class="ph ph-pencil-simple text-[15px]" aria-hidden="true"></i>
+              </button>
+              <button type="button" onclick="deleteHoliday(${idx})" aria-label="Supprimer ${h.nameFr}" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-border-default bg-surface text-danger hover:bg-muted">
+                <i class="ph ph-trash text-[15px]" aria-hidden="true"></i>
+              </button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function deleteHoliday(idx) {
+      holidays.splice(idx, 1);
+      renderHolidays();
+    }
+
+    function setCalType(t) {
+      calType = t;
+      document.getElementById('cal-greg').className = t === 'greg'
+        ? 'px-sm py-xs rounded-sm bg-muted text-text-primary font-label text-label-sm'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm';
+      document.getElementById('cal-hijri').className = t === 'hijri'
+        ? 'px-sm py-xs rounded-sm bg-muted text-text-primary font-label text-label-sm'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm';
+    }
+
+    function toggleHolidayForm(show) {
+      const panel = document.getElementById('add-holiday-panel');
+      if (show) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    }
+
+    function addHoliday(e) {
+      e.preventDefault();
+      const nameFr = document.getElementById('hol-name-fr').value.trim();
+      const nameAr = document.getElementById('hol-name-ar').value.trim() || 'يوم عطلة';
+      const dateVal = document.getElementById('hol-date').value;
+      const recurring = document.getElementById('hol-recurring').checked;
+      if (!nameFr || !dateVal) return;
+      const displayDate = recurring ? dateVal.slice(5) : dateVal;
+      holidays.push({ nameFr, nameAr, date: displayDate, type: calType });
+      renderHolidays();
+      e.target.reset();
+    }
+
+    function addSeason(e) {
+      e.preventDefault();
+    }
+
+    function resetOfficialCalendar() {
+      renderHolidays();
+    }
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-fr').className = lang === 'fr'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      document.getElementById('lang-ar').className = lang === 'ar'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+    }
+
+    renderHolidays();
+  </script>
+
+
+</body></html>

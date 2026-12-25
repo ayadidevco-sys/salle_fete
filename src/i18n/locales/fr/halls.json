@@ -1,0 +1,57 @@
+{
+  "title": "Salles & Grille Tarifaire",
+  "actions": {
+    "addHall": "Ajouter une Salle",
+    "showArchived": "Afficher archivées",
+    "edit": "Modifier la salle",
+    "archive": "Archiver la salle",
+    "restore": "Restaurer la salle",
+    "addAmenity": "Ajouter"
+  },
+  "status": {
+    "active": "Active",
+    "archived": "Archivée"
+  },
+  "card": {
+    "guests": "{{count}} invités",
+    "rateHeader": "Tarif",
+    "moreAmenities": "+{{count}} autres",
+    "emptyTitle": "Aucune salle trouvée",
+    "emptyDescription": "Ajoutez votre première salle ou affichez les salles archivées."
+  },
+  "editor": {
+    "createTitle": "Ajouter une Nouvelle Salle",
+    "editTitle": "Modifier la Salle",
+    "subtitle": "Configurez l'identité, la couleur calendrier, les tarifs 4×3 et les équipements.",
+    "secIdentity": "Identité & Couleur de la Salle",
+    "nameFr": "Nom de la Salle (Français)",
+    "nameFrPlaceholder": "ex. Grande Salle Impériale",
+    "nameAr": "اسم القاعة (العربية)",
+    "nameArPlaceholder": "مثال: القاعة الكبرى الإمبراطورية",
+    "capacity": "Capacité max invités",
+    "colorLabel": "Couleur calendrier (8 nuances)",
+    "descFr": "Description courte (FR)",
+    "descAr": "Description courte (AR)",
+    "secRates": "Grille Tarifaire Complète (4×3 TND)",
+    "ratesHint": "Tous les tarifs éditables en TND",
+    "tierCol": "Palier / Période",
+    "secAmenities": "Équipements & Prestations Incluses",
+    "selectedCount": "{{count}} sélectionné(s)",
+    "customAmenityPlaceholder": "Ajouter un équipement personnalisé...",
+    "save": "Enregistrer la Salle",
+    "saving": "Enregistrement..."
+  },
+  "validation": {
+    "nameRequired": "Le nom de la salle (FR) est obligatoire.",
+    "capacityPositive": "La capacité doit être d'au moins 1 invité.",
+    "rateNonNegative": "Les tarifs doivent être positifs ou nuls."
+  },
+  "toasts": {
+    "created": "Salle {{name}} créée.",
+    "updated": "Salle {{name}} mise à jour.",
+    "archived": "Salle {{name}} archivée.",
+    "restored": "Salle {{name}} restaurée.",
+    "amenityAdded": "Équipement ajouté.",
+    "saveFailed": "Échec de l'enregistrement de la salle."
+  }
+}

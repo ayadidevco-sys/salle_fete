@@ -1,0 +1,100 @@
+{
+  "title": "المصاريف والتكاليف",
+  "actions": {
+    "add": "إضافة مصروف",
+    "exportCsv": "تصدير CSV",
+    "downloadReceipt": "تنزيل الفاتورة"
+  },
+  "periods": {
+    "all": "جميع الفترات",
+    "monthLabel": "الفترة"
+  },
+  "categories": {
+    "STAFF": "الموظفون",
+    "SECURITY": "الأمن",
+    "CLEANING": "التنظيف",
+    "UTILITIES": "الكهرباء / الماء",
+    "MAINTENANCE": "الصيانة",
+    "CATERING": "الضيافة / التجهيز",
+    "DECOR": "الديكور",
+    "OTHER": "أخرى"
+  },
+  "kpi": {
+    "total": "إجمالي المصاريف",
+    "totalShare": "{{pct}}% من مداخيل الشهر",
+    "staffSecurity": "الموظفون والأمن",
+    "cleanMaintenance": "التنظيف والصيانة",
+    "utilitiesOther": "الطاقة وأخرى",
+    "shareOfExpenses": "{{pct}}% من المصاريف"
+  },
+  "filters": {
+    "searchPlaceholder": "البحث في الوصف، الملاحظات، العقد...",
+    "allCategories": "جميع الفئات",
+    "allHalls": "جميع القاعات",
+    "generalComplex": "عام للمركّب"
+  },
+  "table": {
+    "title": "سجل المصاريف والتكاليف",
+    "subtitle": "توزيع تحليلي حسب القاعة أو العقد.",
+    "count": "{{count}} قيد",
+    "date": "التاريخ",
+    "category": "الفئة",
+    "label": "البيان والملاحظات",
+    "allocation": "القاعة / العقد المرتبط",
+    "method": "الطريقة",
+    "amount": "المبلغ",
+    "actions": "إجراءات",
+    "emptyTitle": "لا توجد مصاريف",
+    "emptyDescription": "لا توجد مصاريف مطابقة للفلاتر الحالية."
+  },
+  "modal": {
+    "createTitle": "إضافة مصروف",
+    "editTitle": "تعديل المصروف",
+    "subtitle": "سجّل مصروفاً عاماً للمركّب أو مرتبطاً بمناسبة محددة.",
+    "category": "فئة المصروف",
+    "amount": "المبلغ (د.ت)",
+    "amountPlaceholder": "مثال: 1250,000",
+    "date": "تاريخ المصروف",
+    "label": "البيان / المورّد",
+    "labelPlaceholder": "مثال: فريق أعوان الأمن — سهرة زواج",
+    "allocationTitle": "التوزيع التحليلي (اختياري)",
+    "hall": "القاعة المعنية",
+    "contract": "العقد المرتبط (اختياري)",
+    "noContract": "لا يوجد",
+    "method": "طريقة الدفع",
+    "receipt": "وصل / فاتورة (خاص)",
+    "receiptHint": "PDF أو JPG أو PNG أو WEBP — يتم ضغط الصور تلقائياً (حد أقصى 5 ميجابايت)",
+    "receiptCompressing": "جارٍ ضغط الصورة...",
+    "receiptSelected": "ملف جاهز:",
+    "receiptExisting": "يوجد مرفق محفوظ مسبقاً",
+    "receiptView": "عرض / فتح الفاتورة",
+    "receiptLoading": "جارٍ تحميل الفاتورة...",
+    "notes": "ملاحظات (اختياري)",
+    "notesPlaceholder": "مرجع الطلبية أو ملاحظات محاسبية...",
+    "saveCreate": "حفظ المصروف",
+    "saveEdit": "تحديث المصروف",
+    "saving": "جارٍ الحفظ..."
+  },
+  "deleteDialog": {
+    "title": "حذف المصروف",
+    "description": "هل تريد حقاً حذف «{{label}}»؟ لا يمكن التراجع عن هذا الإجراء."
+  },
+  "validation": {
+    "labelRequired": "البيان إجباري.",
+    "amountPositive": "يجب أن يكون المبلغ أكبر من 0 د.ت.",
+    "dateRequired": "التاريخ إجباري.",
+    "fileTooLarge": "حجم الملف كبير جداً (الحد الأقصى 5 ميجابايت).",
+    "fileTypeInvalid": "صيغة غير مدعومة (PDF, JPG, PNG, WEBP)."
+  },
+  "toasts": {
+    "created": "تم تسجيل المصروف.",
+    "updated": "تم تحديث المصروف.",
+    "deleted": "تم حذف المصروف.",
+    "csvExported": "تم تنزيل ملف CSV.",
+    "saveFailed": "تعذر حفظ المصروف.",
+    "receiptError": "تعذر فتح الفاتورة المرفقة."
+  },
+  "csv": {
+    "filename": "depenses-charges"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Clients & Contacts",
+  "actions": {
+    "newClient": "Nouveau Client",
+    "edit": "Modifier",
+    "newBookingForClient": "Nouvelle Réservation pour ce client"
+  },
+  "filters": {
+    "searchPlaceholder": "Nom, +216, CIN, email...",
+    "unpaidOnly": "Solde impayé uniquement"
+  },
+  "table": {
+    "client": "Client",
+    "phones": "Téléphones",
+    "cin": "CIN",
+    "events": "Fêtes",
+    "totalBilled": "Facturé",
+    "balanceDue": "Reste Dû",
+    "emptyTitle": "Aucun client trouvé",
+    "emptyDescription": "Aucun client ne correspond à votre recherche ou filtre actuel."
+  },
+  "profile": {
+    "selectPromptTitle": "Sélectionnez un client",
+    "selectPromptDesc": "Cliquez sur une ligne pour consulter son profil et son historique.",
+    "tagLoyal": "Client Fidèle",
+    "tagRegular": "Client Régulier",
+    "tagNew": "Nouveau Client",
+    "kpiContracts": "Contrats",
+    "kpiBilled": "Facturé",
+    "kpiDue": "Reste Dû",
+    "cin": "N° CIN",
+    "phonePrimary": "Tél. principal",
+    "phoneSecondary": "Tél. secondaire",
+    "email": "Email",
+    "address": "Adresse",
+    "notes": "Notes internes",
+    "historyTitle": "Historique des réservations",
+    "noHistory": "Aucune réservation enregistrée pour ce client.",
+    "settled": "Soldé"
+  },
+  "modal": {
+    "createTitle": "Nouveau Client",
+    "editTitle": "Modifier la Fiche Client",
+    "subtitle": "Renseignez les coordonnées utilisées sur les contrats officiels.",
+    "fullName": "Nom & Prénom",
+    "fullNamePlaceholder": "ex. M. Amine Ben Salah",
+    "phone": "Téléphone Principal (Tunisie)",
+    "phonePlaceholder": "+216 98 123 456",
+    "secondaryPhone": "Téléphone Secondaire",
+    "secondaryPhonePlaceholder": "+216 22 310 445",
+    "cin": "N° CIN (8 chiffres)",
+    "cinPlaceholder": "08412904",
+    "email": "Adresse Email",
+    "emailPlaceholder": "client@email.tn",
+    "address": "Adresse",
+    "addressPlaceholder": "14 Avenue Habib Bourguiba, La Marsa, Tunis",
+    "notes": "Notes internes (équipe uniquement)",
+    "notesPlaceholder": "Préférences d'accueil, horaire d'appel souhaité...",
+    "submitCreate": "Enregistrer le Client",
+    "submitEdit": "Mettre à jour la Fiche",
+    "saving": "Enregistrement..."
+  },
+  "validation": {
+    "nameRequired": "Le nom complet est obligatoire (min. 2 caractères).",
+    "phoneRequired": "Le numéro de téléphone principal est obligatoire.",
+    "cinDigits": "Le N° CIN doit contenir exactement 8 chiffres.",
+    "emailInvalid": "Adresse email invalide."
+  },
+  "toasts": {
+    "created": "Client {{name}} ajouté avec succès.",
+    "updated": "Fiche de {{name}} mise à jour.",
+    "saveFailed": "Échec de l'enregistrement du client."
+  }
+}

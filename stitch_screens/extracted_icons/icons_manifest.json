@@ -1,0 +1,1154 @@
+{
+  "total_screens_scanned": 19,
+  "total_phosphor_icon_variants": 102,
+  "total_unique_phosphor_icons": 86,
+  "total_material_symbols": 0,
+  "total_custom_svgs": 5,
+  "failed_downloads": [],
+  "phosphor_react_imports": [
+    "Archive",
+    "Armchair",
+    "ArrowCounterClockwise",
+    "ArrowLeft",
+    "ArrowRight",
+    "ArrowUUpLeft",
+    "ArrowsClockwise",
+    "ArrowsLeftRight",
+    "Bank",
+    "Broom",
+    "Building",
+    "Buildings",
+    "Calendar",
+    "CalendarBlank",
+    "CalendarCheck",
+    "CalendarStar",
+    "Car",
+    "CaretDown",
+    "CaretLeft",
+    "CaretRight",
+    "Check",
+    "CheckCircle",
+    "CheckSquare",
+    "CheckSquareOffset",
+    "Clock",
+    "Coins",
+    "CreditCard",
+    "Crown",
+    "CurrencyDollar",
+    "DotsThreeVertical",
+    "DownloadSimple",
+    "EnvelopeSimple",
+    "Eye",
+    "FileDashed",
+    "FileText",
+    "Flame",
+    "FloppyDisk",
+    "ForkKnife",
+    "Funnel",
+    "Gear",
+    "GearSix",
+    "Globe",
+    "HandCoins",
+    "HourglassMedium",
+    "IdentificationCard",
+    "Invoice",
+    "Lightbulb",
+    "Lightning",
+    "Lock",
+    "LockSimple",
+    "MagnifyingGlass",
+    "MapPin",
+    "Minus",
+    "Money",
+    "Moon",
+    "Palette",
+    "Paperclip",
+    "PencilSimple",
+    "Percent",
+    "Phone",
+    "Plus",
+    "Printer",
+    "ProjectorScreen",
+    "Receipt",
+    "ShieldCheck",
+    "SignOut",
+    "Snowflake",
+    "Sparkle",
+    "SpeakerHigh",
+    "SquaresFour",
+    "Star",
+    "Sun",
+    "SunDim",
+    "SunHorizon",
+    "Tag",
+    "Trash",
+    "TrendUp",
+    "UserPlus",
+    "Users",
+    "UsersThree",
+    "Vault",
+    "Warning",
+    "WarningCircle",
+    "Wrench",
+    "X",
+    "XCircle"
+  ],
+  "phosphor_by_icon": {
+    "bold:check": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:bank": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "fill:buildings": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:calendar-blank": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:check-circle": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:clock": [
+      "code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:file-text": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:gear": [
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:gear-six": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "fill:receipt": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "fill:sparkle": [
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:squares-four": [
+      "code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:tag": [
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:users": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:warning-circle": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "fill:x-circle": [
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:archive": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:armchair": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:arrow-counter-clockwise": [
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:arrow-left": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:arrow-right": [
+      "connexion_dar_el_f_te/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:arrow-u-up-left": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:arrows-clockwise": [
+      "param_tres_administration_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:arrows-left-right": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:bank": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:broom": [
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:building": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:buildings": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:calendar": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:calendar-blank": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:calendar-check": [
+      "code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:calendar-star": [
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:car": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:caret-down": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:caret-left": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:caret-right": [
+      "code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:check": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:check-circle": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:check-square": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:check-square-offset": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:clock": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:coins": [
+      "code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:credit-card": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:crown": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:currency-dollar": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:dots-three-vertical": [
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:download-simple": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:envelope-simple": [
+      "connexion_dar_el_f_te/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:eye": [
+      "connexion_dar_el_f_te/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:file-dashed": [
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:file-text": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:flame": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:floppy-disk": [
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:fork-knife": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:funnel": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:gear": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:gear-six": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:globe": [
+      "connexion_dar_el_f_te/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:hand-coins": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:hourglass-medium": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:identification-card": [
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:invoice": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:lightbulb": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:lightning": [
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:lock": [
+      "connexion_dar_el_f_te/code.html"
+    ],
+    "regular:lock-simple": [
+      "connexion_dar_el_f_te/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:magnifying-glass": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:map-pin": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:minus": [
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:money": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:moon": [
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:palette": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:paperclip": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:pencil-simple": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:percent": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:phone": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:plus": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:printer": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:projector-screen": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:receipt": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:shield-check": [
+      "connexion_dar_el_f_te/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:sign-out": [
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:snowflake": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:sparkle": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:speaker-high": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:squares-four": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "clients_contacts_complexe_palais_des_f_tes/code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:star": [
+      "planning_des_salles_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:sun": [
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:sun-dim": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:sun-horizon": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:tag": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:trash": [
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:trend-up": [
+      "code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:user-plus": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "nouveau_contrat_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:users": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "param_tres_administration_complexe_palais_des_f_tes/code.html",
+      "planning_des_salles_complexe_palais_des_f_tes/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html",
+      "r_servations_contrats_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:users-three": [
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "quipe_r_les_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:vault": [
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:warning": [
+      "code.html",
+      "tableau_de_bord_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:warning-circle": [
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:wrench": [
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ],
+    "regular:x": [
+      "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html",
+      "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html",
+      "d_penses_charges_complexe_palais_des_f_tes/code.html",
+      "diteur_de_salle_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html",
+      "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html",
+      "nouveau_client_modale_complexe_palais_des_f_tes/code.html",
+      "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html"
+    ],
+    "regular:x-circle": [
+      "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html",
+      "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html"
+    ]
+  },
+  "by_screen": {
+    "ajouter_une_d_pense_modale_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt_fill",
+        "ph_buildings",
+        "ph_gear",
+        "ph_plus",
+        "ph_receipt",
+        "ph_x",
+        "ph_building",
+        "ph_check-circle",
+        "ph_check"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "clients_contacts_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users_fill",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_magnifying-glass",
+        "ph_funnel",
+        "ph_plus",
+        "ph_pencil-simple",
+        "ph_check-circle_fill"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "code.html": {
+      "phosphor": [
+        "ph_squares-four_fill",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_magnifying-glass",
+        "ph_calendar",
+        "ph_caret-down",
+        "ph_plus",
+        "ph_coins",
+        "ph_trend-up",
+        "ph_hand-coins",
+        "ph_hourglass-medium",
+        "ph_clock_fill",
+        "ph_calendar-check",
+        "ph_caret-right",
+        "ph_check-circle_fill",
+        "ph_warning-circle_fill",
+        "ph_warning",
+        "ph_check-square-offset"
+      ],
+      "material_symbols": [],
+      "custom_svgs": [
+        "ic_custom_01_0fe37c14.svg",
+        "ic_custom_02_54942c82.svg"
+      ]
+    },
+    "comptabilit_caisse_ch_ques_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank_fill",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_download-simple",
+        "ph_plus",
+        "ph_vault",
+        "ph_money",
+        "ph_credit-card",
+        "ph_magnifying-glass",
+        "ph_x",
+        "ph_printer"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "connexion_dar_el_f_te/code.html": {
+      "phosphor": [
+        "ph_shield-check",
+        "ph_globe",
+        "ph_envelope-simple",
+        "ph_lock-simple",
+        "ph_eye",
+        "ph_arrow-right",
+        "ph_lock"
+      ],
+      "material_symbols": [],
+      "custom_svgs": [
+        "ic_custom_03_509639bc.svg"
+      ]
+    },
+    "d_penses_charges_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt_fill",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_download-simple",
+        "ph_plus",
+        "ph_receipt",
+        "ph_users-three",
+        "ph_broom",
+        "ph_lightning",
+        "ph_magnifying-glass",
+        "ph_wrench",
+        "ph_pencil-simple",
+        "ph_trash",
+        "ph_x",
+        "ph_check"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "d_tail_contrat_ctr_2026_014_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_check-circle_fill",
+        "ph_pencil-simple",
+        "ph_coins",
+        "ph_printer",
+        "ph_dots-three-vertical",
+        "ph_x-circle",
+        "ph_moon",
+        "ph_identification-card",
+        "ph_plus",
+        "ph_receipt"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "diteur_de_salle_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings_fill",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_plus",
+        "ph_x",
+        "ph_building",
+        "ph_palette",
+        "ph_check_bold",
+        "ph_currency-dollar",
+        "ph_sun",
+        "ph_moon",
+        "ph_sparkle",
+        "ph_check-square",
+        "ph_check"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "haute_saison_jours_f_ri_s_tn_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear_fill",
+        "ph_sign-out",
+        "ph_arrow-counter-clockwise",
+        "ph_calendar-star",
+        "ph_shield-check",
+        "ph_sun",
+        "ph_plus",
+        "ph_pencil-simple",
+        "ph_trash",
+        "ph_calendar-check"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "iconographie_biblioth_que_d_ic_nes_dar_el_f_te/code.html": {
+      "phosphor": [
+        "ph_magnifying-glass",
+        "ph_tag",
+        "ph_squares-four",
+        "ph_buildings",
+        "ph_squares-four_fill",
+        "ph_globe",
+        "ph_caret-left",
+        "ph_caret-right",
+        "ph_arrow-left",
+        "ph_arrow-right",
+        "ph_sign-out",
+        "ph_check-circle",
+        "ph_calendar-blank",
+        "ph_calendar-blank_fill",
+        "ph_file-text",
+        "ph_file-text_fill",
+        "ph_users",
+        "ph_users_fill",
+        "ph_bank",
+        "ph_bank_fill",
+        "ph_receipt",
+        "ph_receipt_fill",
+        "ph_buildings_fill",
+        "ph_gear-six",
+        "ph_gear-six_fill",
+        "ph_sun",
+        "ph_moon",
+        "ph_sun-horizon",
+        "ph_flame",
+        "ph_sun-dim",
+        "ph_sparkle",
+        "ph_calendar-check",
+        "ph_clock",
+        "ph_user-plus",
+        "ph_phone",
+        "ph_identification-card",
+        "ph_envelope-simple",
+        "ph_map-pin",
+        "ph_users-three",
+        "ph_printer",
+        "ph_download-simple",
+        "ph_paperclip",
+        "ph_percent",
+        "ph_money",
+        "ph_invoice",
+        "ph_credit-card",
+        "ph_arrows-left-right",
+        "ph_arrow-u-up-left",
+        "ph_trend-up",
+        "ph_shield-check",
+        "ph_broom",
+        "ph_lightning",
+        "ph_wrench",
+        "ph_building",
+        "ph_palette",
+        "ph_snowflake",
+        "ph_lightbulb",
+        "ph_speaker-high",
+        "ph_fork-knife",
+        "ph_crown",
+        "ph_car",
+        "ph_projector-screen",
+        "ph_armchair",
+        "ph_warning-circle",
+        "ph_x-circle",
+        "ph_plus",
+        "ph_pencil-simple",
+        "ph_eye",
+        "ph_archive",
+        "ph_trash",
+        "ph_x",
+        "ph_funnel",
+        "ph_lock-simple"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "modales_versement_re_u_officiel_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_x",
+        "ph_money",
+        "ph_bank",
+        "ph_credit-card",
+        "ph_printer"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "nouveau_client_modale_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users_fill",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_plus",
+        "ph_user-plus",
+        "ph_x",
+        "ph_phone",
+        "ph_identification-card",
+        "ph_envelope-simple",
+        "ph_map-pin",
+        "ph_check-circle",
+        "ph_check"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "nouveau_contrat_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_arrow-left",
+        "ph_floppy-disk",
+        "ph_check-circle",
+        "ph_user-plus",
+        "ph_magnifying-glass",
+        "ph_sparkle_fill",
+        "ph_check-circle_fill",
+        "ph_sun",
+        "ph_moon",
+        "ph_sun-horizon",
+        "ph_caret-left",
+        "ph_caret-right",
+        "ph_plus",
+        "ph_trash",
+        "ph_tag_fill",
+        "ph_clock_fill"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "param_tres_administration_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear_fill",
+        "ph_sign-out",
+        "ph_check-circle_fill",
+        "ph_calendar-star",
+        "ph_shield-check",
+        "ph_floppy-disk",
+        "ph_plus",
+        "ph_trash",
+        "ph_arrows-clockwise",
+        "ph_eye",
+        "ph_minus"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "planning_des_salles_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank_fill",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_magnifying-glass",
+        "ph_plus",
+        "ph_caret-left",
+        "ph_caret-right",
+        "ph_sun",
+        "ph_moon",
+        "ph_calendar-check",
+        "ph_star"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "quipe_r_les_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear_fill",
+        "ph_sign-out",
+        "ph_user-plus",
+        "ph_calendar-star",
+        "ph_shield-check",
+        "ph_lock-simple",
+        "ph_users-three",
+        "ph_check",
+        "ph_minus"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "r_servations_contrats_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text_fill",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_download-simple",
+        "ph_plus",
+        "ph_magnifying-glass",
+        "ph_check-circle_fill",
+        "ph_eye",
+        "ph_pencil-simple",
+        "ph_printer",
+        "ph_clock_fill",
+        "ph_file-dashed",
+        "ph_x-circle_fill",
+        "ph_caret-left",
+        "ph_caret-right"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "salles_grille_tarifaire_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings_fill",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_plus",
+        "ph_x",
+        "ph_pencil-simple",
+        "ph_archive"
+      ],
+      "material_symbols": [],
+      "custom_svgs": []
+    },
+    "tableau_de_bord_complexe_palais_des_f_tes/code.html": {
+      "phosphor": [
+        "ph_squares-four_fill",
+        "ph_calendar-blank",
+        "ph_file-text",
+        "ph_users",
+        "ph_bank",
+        "ph_receipt",
+        "ph_buildings",
+        "ph_gear",
+        "ph_sign-out",
+        "ph_magnifying-glass",
+        "ph_calendar",
+        "ph_caret-down",
+        "ph_plus",
+        "ph_coins",
+        "ph_trend-up",
+        "ph_hand-coins",
+        "ph_hourglass-medium",
+        "ph_clock_fill",
+        "ph_calendar-check",
+        "ph_caret-right",
+        "ph_check-circle_fill",
+        "ph_warning-circle_fill",
+        "ph_warning",
+        "ph_check-square-offset"
+      ],
+      "material_symbols": [],
+      "custom_svgs": [
+        "ic_custom_04_e8b1d685.svg",
+        "ic_custom_05_46b283fd.svg"
+      ]
+    }
+  }
+}

@@ -1,0 +1,818 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم — دار الحفلات</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+      line-height: 1.65;
+    }
+    html[lang="fr"] body {
+      font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Right-Anchored Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">ق أ</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">مجمع قصر الأفراح</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">الإدارة والخزينة</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="القائمة الرئيسية" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default tracking-wider">العمليات</span>
+            <a href="#dashboard" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-squares-four text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">لوحة التحكم</span>
+            </a>
+            <a href="#planning" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">رزنامة القاعات</span>
+            </a>
+            <a href="#reservations" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">الحجوزات والعقود</span>
+              </span>
+              <span dir="ltr" class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums inline-block" data-design-text-token="label-sm">18</span>
+            </a>
+            <a href="#clients" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">الحرفاء</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default tracking-wider">المالية</span>
+            <a href="#accounting" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">المحاسبة والشيكات</span>
+              </span>
+              <span dir="ltr" class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums inline-block" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#expenses" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">المصاريف</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default tracking-wider">التهيئة</span>
+            <a href="#halls" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">القاعات والتعريفات</span>
+            </a>
+            <a href="#settings" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-gear text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">الإعدادات</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">ك م</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">كريم منصوري</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">مدير</span>
+            </div>
+          </div>
+          <button type="button" aria-label="تسجيل الخروج" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px, RTL flow) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-md">
+        <div class="flex items-center gap-md">
+          <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap">لوحة التحكم</h1>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Global Search Input -->
+          <label class="relative flex items-center w-64 sm:w-72">
+            <span class="sr-only">ابحث بالاسم، رقم العقد، الهاتف</span>
+            <span aria-hidden="true" class="absolute start-md text-text-muted pointer-events-none flex items-center">
+              <i class="ph ph-magnifying-glass text-[16px]"></i>
+            </span>
+            <input type="search" placeholder="ابحث بالاسم، رقم العقد، الهاتف..." class="w-full min-h-10 ps-10 pe-md py-xs rounded-sm bg-canvas text-text-primary placeholder:text-text-muted border border-border-default hover:bg-muted focus:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus:border-accent-gold font-body text-body-md transition-colors duration-state-change ease-state-change">
+          </label>
+
+          <!-- Month Selector -->
+          <button type="button" class="inline-flex items-center gap-sm px-md py-xs min-h-10 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <i class="ph ph-calendar text-[16px] text-text-muted" aria-hidden="true"></i>
+            <span id="month-label" data-design-text-token="label-sm" class="font-label text-label-sm">جويلية 2026</span>
+            <i class="ph ph-caret-down text-[16px] text-text-muted" aria-hidden="true"></i>
+          </button>
+
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="لغة الواجهة" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+          </div>
+
+          <!-- Primary CTA -->
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-sm px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+            <span id="cta-new-contract" data-design-text-token="label-sm" class="font-label text-label-sm">عقد جديد</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-lg lg:p-xl flex flex-col gap-lg max-w-[1440px] w-full mx-auto">
+
+        <!-- KPI Summary Row (4 RTL Cards) -->
+        <section aria-label="مؤشرات الأداء الرئيسية" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md items-stretch">
+          <!-- KPI 1 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">رقم المعاملات (العقود)</h2>
+              <i class="ph ph-coins text-[20px] text-accent-gold shrink-0" aria-hidden="true"></i>
+            </header>
+            <div class="flex items-baseline justify-between gap-sm flex-wrap">
+              <p dir="ltr" data-design-text-token="headline-lg" class="font-mono text-headline-lg text-text-primary inline-block tabular-nums whitespace-nowrap">48 500 د.ت</p>
+              <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                <i class="ph ph-trend-up text-[16px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+                <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm tabular-nums">+14%</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">
+              <span dir="ltr" class="font-mono inline-block tabular-nums">18</span> عقداً — جويلية <span dir="ltr" class="font-mono inline-block tabular-nums">2026</span>
+            </p>
+          </article>
+
+          <!-- KPI 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">المبالغ والتسبيقات المقبوضة</h2>
+              <i class="ph ph-hand-coins text-[20px] text-success shrink-0" aria-hidden="true"></i>
+            </header>
+            <div>
+              <p dir="ltr" data-design-text-token="headline-lg" class="font-mono text-headline-lg text-success inline-block tabular-nums whitespace-nowrap">36 200 د.ت</p>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <div class="w-full h-2 rounded-full bg-muted overflow-hidden" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="نسبة المقبوضات">
+                <div class="h-full w-3/4 rounded-full bg-success"></div>
+              </div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">
+                <span dir="ltr" class="font-mono inline-block tabular-nums">75%</span> مقبوض
+              </p>
+            </div>
+          </article>
+
+          <!-- KPI 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">المبلغ المتبقي للخلاص</h2>
+              <i class="ph ph-hourglass-medium text-[20px] text-warning shrink-0" aria-hidden="true"></i>
+            </header>
+            <div>
+              <p dir="ltr" data-design-text-token="headline-lg" class="font-mono text-headline-lg text-warning inline-block tabular-nums whitespace-nowrap">12 300 د.ت</p>
+            </div>
+            <div class="flex items-center gap-xs">
+              <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-soft text-warning border border-warning-border whitespace-nowrap">
+                <i class="ph-fill ph-clock text-[16px]" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">4 عقود قبل الحفل</span>
+              </span>
+            </div>
+          </article>
+
+          <!-- KPI 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">نسبة إشغال القاعات</h2>
+              <i class="ph ph-calendar-check text-[20px] text-accent-navy shrink-0" aria-hidden="true"></i>
+            </header>
+            <div class="flex items-baseline justify-between gap-sm">
+              <p dir="ltr" data-design-text-token="headline-lg" class="font-mono text-headline-lg text-text-primary inline-block tabular-nums whitespace-nowrap">64%</p>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border whitespace-nowrap">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موسم الذروة</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">
+              <span dir="ltr" class="font-mono text-mono-md text-text-primary inline-block tabular-nums">18 / 28</span> حصة محجوزة
+            </p>
+          </article>
+        </section>
+
+        <!-- Analytics Row (Mirrored 8+4 grid) -->
+        <section aria-label="التحليلات المالية والإشغال" class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-stretch">
+
+          <!-- Start (8 cols): Grouped Bar Chart -->
+          <article class="lg:col-span-8 bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header class="flex flex-wrap items-center justify-between gap-md">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">المداخيل والمصاريف</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">المتابعة الشهرية الموحدة بالدينار التونسي (6 أشهر)</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-md">
+                <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                  <span class="w-3 h-3 rounded-sm bg-accent-navy" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">مداخيل العقود</span>
+                </span>
+                <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                  <span class="w-3 h-3 rounded-sm bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">المقبوضات</span>
+                </span>
+                <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                  <span class="w-3 h-3 rounded-sm bg-border-default" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">المصاريف</span>
+                </span>
+              </div>
+            </header>
+
+            <!-- Mirrored RTL Swiss SVG Grouped Bar Chart -->
+            <div class="w-full overflow-x-auto">
+              <svg viewBox="0 0 680 240" class="w-full min-w-[520px] h-auto" role="img" aria-label="رسم بياني للمداخيل والمقبوضات والمصاريف خلال 6 أشهر">
+                <!-- Horizontal Gridlines (Y-axis on the right for RTL) -->
+                <line x1="20" y1="24" x2="624" y2="24" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="632" y="28" text-anchor="start" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11" direction="ltr">60k</text>
+
+                <line x1="20" y1="74" x2="624" y2="74" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="632" y="78" text-anchor="start" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11" direction="ltr">45k</text>
+
+                <line x1="20" y1="124" x2="624" y2="124" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="632" y="128" text-anchor="start" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11" direction="ltr">30k</text>
+
+                <line x1="20" y1="174" x2="624" y2="174" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="632" y="178" text-anchor="start" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11" direction="ltr">15k</text>
+
+                <line x1="20" y1="208" x2="624" y2="208" stroke="#D6D3D1" stroke-width="1"></line>
+
+                <!-- جويلية (Active Month on far left in RTL chronological flow) -->
+                <g transform="translate(50,0)">
+                  <rect x="40" y="42" width="16" height="166" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="84" width="16" height="124" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="148" width="16" height="60" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#0C0A09" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="700">جويلية</text>
+                </g>
+
+                <!-- جوان -->
+                <g transform="translate(148,0)">
+                  <rect x="40" y="58" width="16" height="150" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="84" width="16" height="124" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="152" width="16" height="56" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="500">جوان</text>
+                </g>
+
+                <!-- ماي -->
+                <g transform="translate(246,0)">
+                  <rect x="40" y="72" width="16" height="136" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="96" width="16" height="112" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="158" width="16" height="50" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="500">ماي</text>
+                </g>
+
+                <!-- أفريل -->
+                <g transform="translate(344,0)">
+                  <rect x="40" y="88" width="16" height="120" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="108" width="16" height="100" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="164" width="16" height="44" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="500">أفريل</text>
+                </g>
+
+                <!-- مارس -->
+                <g transform="translate(442,0)">
+                  <rect x="40" y="100" width="16" height="108" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="118" width="16" height="90" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="168" width="16" height="40" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="500">مارس</text>
+                </g>
+
+                <!-- فيفري -->
+                <g transform="translate(540,0)">
+                  <rect x="40" y="114" width="16" height="94" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="132" width="16" height="76" rx="3" fill="#15803D"></rect>
+                  <rect x="0" y="172" width="16" height="36" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12" font-weight="500">فيفري</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- End (4 cols): Donut Chart "توزيع الحجوزات حسب القاعة" -->
+          <article class="lg:col-span-4 bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-md">
+            <header>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">توزيع الحجوزات حسب القاعة</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">حصة رقم المعاملات (جويلية <span dir="ltr" class="font-mono inline-block tabular-nums">2026</span>)</p>
+            </header>
+
+            <!-- Donut SVG -->
+            <div class="flex items-center justify-center py-xs">
+              <div class="relative w-44 h-44 flex items-center justify-center">
+                <svg viewBox="0 0 120 120" class="w-full h-full -rotate-90" role="img" aria-label="توزيع رقم المعاملات بين القاعات الأربع">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#F5F5F4" stroke-width="16"></circle>
+                  <!-- القاعة الكبرى الإمبريالية: 38% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#A16207" stroke-width="16" stroke-dasharray="109.8 289.03" stroke-dashoffset="0"></circle>
+                  <!-- قصر قرطاج: 28% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#1E3A8A" stroke-width="16" stroke-dasharray="80.9 289.03" stroke-dashoffset="-109.8"></circle>
+                  <!-- فضاء عليسة وياسمين: 20% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#0F766E" stroke-width="16" stroke-dasharray="57.8 289.03" stroke-dashoffset="-190.7"></circle>
+                  <!-- الصالون الملكي الحمامات: 14% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#9F1239" stroke-width="16" stroke-dasharray="40.5 289.03" stroke-dashoffset="-248.5"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                  <span dir="ltr" data-design-text-token="headline-md" class="font-mono text-headline-md text-text-primary tabular-nums">48 500</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">د.ت</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Aligned Tabular Legend Rows -->
+            <ul class="flex flex-col gap-sm border-t border-border-subtle pt-md">
+              <li class="flex items-center justify-between gap-xs">
+                <span class="flex items-center gap-xs min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-hall-brass shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">القاعة الكبرى الإمبريالية</span>
+                </span>
+                <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary tabular-nums whitespace-nowrap shrink-0">38% · 18 430</span>
+              </li>
+              <li class="flex items-center justify-between gap-xs">
+                <span class="flex items-center gap-xs min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-hall-navy shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">قصر قرطاج</span>
+                </span>
+                <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary tabular-nums whitespace-nowrap shrink-0">28% · 13 580</span>
+              </li>
+              <li class="flex items-center justify-between gap-xs">
+                <span class="flex items-center gap-xs min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-hall-emerald shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">فضاء عليسة وياسمين</span>
+                </span>
+                <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary tabular-nums whitespace-nowrap shrink-0">20% · 9 700</span>
+              </li>
+              <li class="flex items-center justify-between gap-xs">
+                <span class="flex items-center gap-xs min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-hall-burgundy shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">الصالون الملكي الحمامات</span>
+                </span>
+                <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary tabular-nums whitespace-nowrap shrink-0">14% · 6 790</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Operations Row (Mirrored 8+4 grid) -->
+        <section aria-label="الحفلات القادمة وتنبيهات الخزينة" class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-stretch">
+
+          <!-- Start (8 cols): "الحفلات القادمة والمتبقي" Table -->
+          <article class="lg:col-span-8 bg-surface border border-border-default rounded-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col overflow-hidden">
+            <header class="px-lg py-md border-b border-border-subtle flex items-center justify-between gap-md">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">الحفلات القادمة والمتبقي</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">حفلات الأيام العشرة القادمة وحالة الاستخلاص</p>
+              </div>
+              <a href="#reservations" class="inline-flex items-center gap-xs text-accent-gold hover:text-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-sm px-xs py-xs whitespace-nowrap">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">عرض الكل</span>
+                <i class="ph ph-caret-right text-[16px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+              </a>
+            </header>
+
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto flex-1">
+              <table class="w-full border-collapse text-start">
+                <thead class="bg-muted border-b border-border-default">
+                  <tr>
+                    <th scope="col" class="px-sm py-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">التاريخ والحصة</span>
+                    </th>
+                    <th scope="col" class="px-sm py-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">الحريف والقاعة</span>
+                    </th>
+                    <th scope="col" class="px-sm py-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">المناسبة</span>
+                    </th>
+                    <th scope="col" class="px-sm py-sm text-end">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">المجموع / المتبقي</span>
+                    </th>
+                    <th scope="col" class="px-sm py-sm text-start">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">الحالة</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border-subtle">
+                  <tr class="hover:bg-muted transition-colors duration-state-change ease-state-change">
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">11/07/2026</span>
+                        <span data-design-text-token="label-sm" class="inline-flex w-fit items-center px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">
+                          مساءً · <span dir="ltr" class="font-mono inline-block ms-1">19:00–01:00</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <div class="flex items-center gap-sm flex-wrap">
+                          <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">أمين بن صالح</span>
+                          <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums whitespace-nowrap">+216 98 123 456</span>
+                        </div>
+                        <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                          <span class="w-2.5 h-2.5 rounded-full bg-hall-brass shrink-0" aria-hidden="true"></span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">القاعة الكبرى الإمبريالية</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary whitespace-nowrap">حفل زفاف</span>
+                    </td>
+                    <td class="px-sm py-md text-end">
+                      <div class="flex flex-col items-end gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">5 000 د.ت</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-success inline-block tabular-nums whitespace-nowrap">0 د.ت</span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                        <i class="ph-fill ph-check-circle text-[16px]" aria-hidden="true"></i>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">خالص</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-muted transition-colors duration-state-change ease-state-change">
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">12/07/2026</span>
+                        <span data-design-text-token="label-sm" class="inline-flex w-fit items-center px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">
+                          بعد الظهر · <span dir="ltr" class="font-mono inline-block ms-1">14:00–18:00</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <div class="flex items-center gap-sm flex-wrap">
+                          <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">سلمى الطرابلسي</span>
+                          <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums whitespace-nowrap">+216 22 451 890</span>
+                        </div>
+                        <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                          <span class="w-2.5 h-2.5 rounded-full bg-hall-navy shrink-0" aria-hidden="true"></span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">قصر قرطاج</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary whitespace-nowrap">وطية</span>
+                    </td>
+                    <td class="px-sm py-md text-end">
+                      <div class="flex flex-col items-end gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">4 200 د.ت</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-warning inline-block tabular-nums whitespace-nowrap">1 400 د.ت</span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-soft text-warning border border-warning-border whitespace-nowrap">
+                        <i class="ph-fill ph-clock text-[16px]" aria-hidden="true"></i>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">تسبقة <span dir="ltr" class="font-mono inline-block">67%</span></span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-muted transition-colors duration-state-change ease-state-change">
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">14/07/2026</span>
+                        <span data-design-text-token="label-sm" class="inline-flex w-fit items-center px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">
+                          مساءً · <span dir="ltr" class="font-mono inline-block ms-1">19:00–01:00</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <div class="flex items-center gap-sm flex-wrap">
+                          <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">يوسف الغربي</span>
+                          <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums whitespace-nowrap">+216 55 310 772</span>
+                        </div>
+                        <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                          <span class="w-2.5 h-2.5 rounded-full bg-hall-emerald shrink-0" aria-hidden="true"></span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">فضاء عليسة وياسمين</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary whitespace-nowrap">خطوبة</span>
+                    </td>
+                    <td class="px-sm py-md text-end">
+                      <div class="flex flex-col items-end gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">3 800 د.ت</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-danger inline-block tabular-nums whitespace-nowrap">2 600 د.ت</span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface text-danger border border-danger-border whitespace-nowrap">
+                        <i class="ph-fill ph-warning-circle text-[16px]" aria-hidden="true"></i>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">متبقي عاجل</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-muted transition-colors duration-state-change ease-state-change">
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">16/07/2026</span>
+                        <span data-design-text-token="label-sm" class="inline-flex w-fit items-center px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">
+                          مساءً · <span dir="ltr" class="font-mono inline-block ms-1">19:00–01:00</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <div class="flex flex-col gap-xs">
+                        <div class="flex items-center gap-sm flex-wrap">
+                          <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">نادية الخليفي</span>
+                          <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums whitespace-nowrap">+216 92 640 118</span>
+                        </div>
+                        <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                          <span class="w-2.5 h-2.5 rounded-full bg-hall-burgundy shrink-0" aria-hidden="true"></span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">الصالون الملكي الحمامات</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary whitespace-nowrap">ختان</span>
+                    </td>
+                    <td class="px-sm py-md text-end">
+                      <div class="flex flex-col items-end gap-xs">
+                        <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">2 900 د.ت</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-success inline-block tabular-nums whitespace-nowrap">0 د.ت</span>
+                      </div>
+                    </td>
+                    <td class="px-sm py-md">
+                      <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                        <i class="ph-fill ph-check-circle text-[16px]" aria-hidden="true"></i>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">خالص</span>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- End (4 cols): "تنبيهات الخزينة والشيكات" Card -->
+          <article class="lg:col-span-4 bg-surface border border-border-default rounded-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between">
+            <header class="px-lg py-md border-b border-border-subtle flex items-center justify-between gap-sm">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">تنبيهات الخزينة والشيكات</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">استحقاقات خلال 7 أيام ومتأخرات</p>
+              </div>
+              <span dir="ltr" class="inline-flex items-center justify-center min-w-6 h-6 px-xs rounded-full bg-surface text-danger border border-danger-border font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">4</span>
+            </header>
+
+            <ul class="divide-y divide-border-subtle flex-1">
+              <!-- Cheque 1 -->
+              <li class="p-md flex items-start justify-between gap-sm hover:bg-muted transition-colors duration-state-change ease-state-change">
+                <div class="flex items-start gap-sm min-w-0">
+                  <span class="w-8 h-8 rounded-sm bg-accent-gold-soft text-accent-gold border border-accent-gold-border flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ph ph-bank text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <div class="min-w-0">
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">شيك BIAT · <span dir="ltr" class="font-mono inline-block">449102</span></p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted"><span dir="ltr" class="font-mono inline-block tabular-nums">13/07/2026</span> · أ. بن صالح</p>
+                  </div>
+                </div>
+                <div class="flex flex-col items-end gap-xs shrink-0">
+                  <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">2 200 د.ت</span>
+                  <span class="inline-flex items-center px-xs py-0.5 rounded-full bg-warning-soft text-warning border border-warning-border font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">بعد يومين</span>
+                </div>
+              </li>
+
+              <!-- Cheque 2 -->
+              <li class="p-md flex items-start justify-between gap-sm hover:bg-muted transition-colors duration-state-change ease-state-change">
+                <div class="flex items-start gap-sm min-w-0">
+                  <span class="w-8 h-8 rounded-sm bg-accent-gold-soft text-accent-gold border border-accent-gold-border flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ph ph-bank text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <div class="min-w-0">
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">شيك التجاري · <span dir="ltr" class="font-mono inline-block">882315</span></p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted"><span dir="ltr" class="font-mono inline-block tabular-nums">15/07/2026</span> · س. الطرابلسي</p>
+                  </div>
+                </div>
+                <div class="flex flex-col items-end gap-xs shrink-0">
+                  <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">1 400 د.ت</span>
+                  <span class="inline-flex items-center px-xs py-0.5 rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">بعد 4 أيام</span>
+                </div>
+              </li>
+
+              <!-- Cheque 3 -->
+              <li class="p-md flex items-start justify-between gap-sm hover:bg-muted transition-colors duration-state-change ease-state-change">
+                <div class="flex items-start gap-sm min-w-0">
+                  <span class="w-8 h-8 rounded-sm bg-accent-gold-soft text-accent-gold border border-accent-gold-border flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ph ph-bank text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <div class="min-w-0">
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">شيك الأمان · <span dir="ltr" class="font-mono inline-block">193044</span></p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted"><span dir="ltr" class="font-mono inline-block tabular-nums">17/07/2026</span> · م. العياري</p>
+                  </div>
+                </div>
+                <div class="flex flex-col items-end gap-xs shrink-0">
+                  <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">1 850 د.ت</span>
+                  <span class="inline-flex items-center px-xs py-0.5 rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">بعد 6 أيام</span>
+                </div>
+              </li>
+
+              <!-- Unpaid Contract Alert -->
+              <li class="p-md flex items-start justify-between gap-sm hover:bg-muted transition-colors duration-state-change ease-state-change">
+                <div class="flex items-start gap-sm min-w-0">
+                  <span class="w-8 h-8 rounded-sm bg-surface text-danger border border-danger-border flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ph ph-warning text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <div class="min-w-0">
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">رصيد · <span dir="ltr" class="font-mono inline-block">CTR-2026-0045</span></p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">ي. الغربي · الحفل بعد 3 أيام</p>
+                  </div>
+                </div>
+                <div class="flex flex-col items-end gap-xs shrink-0">
+                  <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-danger inline-block tabular-nums whitespace-nowrap">2 600 د.ت</span>
+                  <span class="inline-flex items-center px-xs py-0.5 rounded-full bg-surface text-danger border border-danger-border font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">تذكير</span>
+                </div>
+              </li>
+            </ul>
+
+            <footer class="p-md border-t border-border-subtle">
+              <button type="button" class="w-full inline-flex items-center justify-center gap-sm px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+                <i class="ph ph-check-square-offset text-[16px]" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">فتح سجل الشيكات</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const html = document.documentElement;
+      const frBtn = document.getElementById('lang-fr');
+      const arBtn = document.getElementById('lang-ar');
+      const title = document.getElementById('page-title');
+      const cta = document.getElementById('cta-new-contract');
+      const monthLabel = document.getElementById('month-label');
+
+      if (lang === 'ar') {
+        html.setAttribute('lang', 'ar');
+        html.setAttribute('dir', 'rtl');
+        arBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        frBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        if (title) title.textContent = 'لوحة التحكم';
+        if (cta) cta.textContent = 'عقد جديد';
+        if (monthLabel) monthLabel.textContent = 'جويلية 2026';
+      } else {
+        html.setAttribute('lang', 'fr');
+        html.setAttribute('dir', 'ltr');
+        frBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        arBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        if (title) title.textContent = 'Tableau de bord';
+        if (cta) cta.textContent = 'Nouveau Contrat';
+        if (monthLabel) monthLabel.textContent = 'Juillet 2026';
+      }
+    }
+  </script>
+
+
+</body></html>

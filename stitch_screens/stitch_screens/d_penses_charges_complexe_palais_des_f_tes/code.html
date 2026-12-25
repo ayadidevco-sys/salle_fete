@@ -1,0 +1,780 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dépenses &amp; Charges — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+    .font-amiri { font-family: "Amiri", "Cormorant Garamond", serif; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="../planning-des-salles/PlanningDesSalles.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="../reservations-et-contrats/ReservationsEtContrats.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="../clients-crm/ClientsCRM.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="../comptabilite-cheques/ComptabiliteCheques.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-receipt text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="../salles-et-tarifs/SallesEtTarifs.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </a>
+            <a href="../parametres/Parametres.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-gear text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap" data-i18n="page_title">Dépenses &amp; Charges</h1>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Month / Period Select -->
+          <select aria-label="Période" class="ps-3 pe-9 py-xs min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-label text-label-sm focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            <option value="2026-07" selected>Juillet 2026</option>
+            <option value="2026-06">Juin 2026</option>
+            <option value="2026-q3">T3 2026</option>
+          </select>
+
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+
+          <!-- Secondary Button: Exporter CSV -->
+          <button type="button" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-download-simple text-[16px] text-text-muted" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="btn_export">Exporter CSV</span>
+          </button>
+
+          <!-- Primary CTA: + Ajouter une Dépense -->
+          <button type="button" onclick="openExpenseModal()" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="btn_add">+ Ajouter une Dépense</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-lg max-w-[1440px] w-full mx-auto flex flex-col gap-lg">
+
+        <!-- KPI Summary Row (4 Cards) -->
+        <section aria-label="Synthèse des dépenses" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md items-stretch">
+          <!-- Card 1: Dark Obsidian Highlight Card -->
+          <div class="bg-sidebar text-on-sidebar border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.06)] flex flex-col justify-between gap-sm h-full">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-border-default" data-i18n="kpi_total">Total Dépenses (Juillet)</span>
+              <i class="ph ph-receipt text-[18px] text-accent-gold" aria-hidden="true"></i>
+            </div>
+            <p dir="ltr" class="font-mono text-headline-lg text-on-sidebar font-semibold tabular-nums whitespace-nowrap inline-block" data-design-text-token="headline-lg">
+              <span id="kpi-total-val">8 450</span> TND
+            </p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent-gold-border" data-i18n="kpi_total_sub">18% du CA mensuel</p>
+          </div>
+
+          <!-- Card 2: Personnel & Sécurité -->
+          <div class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-sm h-full">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary" data-i18n="kpi_staff">Personnel &amp; Sécurité</span>
+              <i class="ph ph-users-three text-[18px] text-accent-gold" aria-hidden="true"></i>
+            </div>
+            <p dir="ltr" class="font-mono text-headline-lg text-text-primary font-semibold tabular-nums whitespace-nowrap inline-block" data-design-text-token="headline-lg">3 900 TND</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">46,2% des charges</p>
+          </div>
+
+          <!-- Card 3: Nettoyage & Entretien -->
+          <div class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-sm h-full">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary" data-i18n="kpi_clean">Nettoyage &amp; Entretien</span>
+              <i class="ph ph-broom text-[18px] text-hall-emerald" aria-hidden="true"></i>
+            </div>
+            <p dir="ltr" class="font-mono text-headline-lg text-text-primary font-semibold tabular-nums whitespace-nowrap inline-block" data-design-text-token="headline-lg">2 150 TND</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">25,4% des charges</p>
+          </div>
+
+          <!-- Card 4: Électricité, Eau & Sous-traitance -->
+          <div class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col justify-between gap-sm h-full">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary" data-i18n="kpi_utils">Électricité, Eau &amp; Sous-traitance</span>
+              <i class="ph ph-lightning text-[18px] text-accent-navy" aria-hidden="true"></i>
+            </div>
+            <p dir="ltr" class="font-mono text-headline-lg text-text-primary font-semibold tabular-nums whitespace-nowrap inline-block" data-design-text-token="headline-lg">2 400 TND</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">28,4% des charges</p>
+          </div>
+        </section>
+
+        <!-- Filter Strip -->
+        <section aria-label="Filtres des dépenses" class="bg-surface border border-border-default rounded-md p-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-wrap items-center gap-md">
+          <div class="relative flex-1 min-w-[240px]">
+            <i class="ph ph-magnifying-glass text-[16px] text-text-muted absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+            <input id="filter-search" type="search" oninput="applyFilters()" placeholder="Rechercher libellé, fournisseur, contrat..." class="w-full ps-9 pe-3 py-sm min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+
+          <select id="filter-category" aria-label="Filtrer par catégorie" onchange="applyFilters()" class="ps-3 pe-9 py-sm min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-label text-label-sm focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            <option value>Toutes catégories</option>
+            <option value="Personnel">Personnel</option>
+            <option value="Sécurité">Sécurité</option>
+            <option value="Nettoyage">Nettoyage</option>
+            <option value="Électricité/Eau">Électricité/Eau</option>
+            <option value="Maintenance">Maintenance</option>
+            <option value="Décoration/Traiteur">Décoration/Traiteur</option>
+            <option value="Autre">Autre</option>
+          </select>
+
+          <select id="filter-hall" aria-label="Filtrer par salle" onchange="applyFilters()" class="ps-3 pe-9 py-sm min-h-10 rounded-sm border border-border-default bg-surface text-text-primary font-label text-label-sm focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            <option value>Toutes les salles</option>
+            <option value="Général Complexe">Général Complexe</option>
+            <option value="Salle El Amira">Salle El Amira</option>
+            <option value="Salle Yasmin">Salle Yasmin</option>
+            <option value="Salle Carthage">Salle Carthage</option>
+            <option value="Salle Palmeraie">Salle Palmeraie</option>
+          </select>
+        </section>
+
+        <!-- Expenses Table Card -->
+        <section aria-labelledby="sec-expenses" class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+          <header class="flex flex-wrap items-center justify-between gap-sm pb-md border-b border-border-subtle">
+            <div class="flex items-center gap-sm">
+              <i class="ph ph-wrench text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <div>
+                <h2 id="sec-expenses" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary" data-i18n="table_title">Registre des Dépenses &amp; Charges</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary" data-i18n="table_sub">Imputation analytique par salle ou contrat pour le calcul de la marge nette.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-sm py-xs rounded-full bg-muted border border-border-default font-mono text-label-sm text-text-secondary tabular-nums">
+              <span id="visible-count">6</span><span>écritures</span>
+            </span>
+          </header>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-start border-collapse">
+              <thead>
+                <tr class="bg-muted border-b border-border-default">
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted">Date</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted">Catégorie</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted">Libellé &amp; Notes</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted">Salle / Contrat lié</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted">Enregistré par</th>
+                  <th class="py-sm px-md text-end font-label text-label-sm uppercase tracking-wider text-text-muted">Montant</th>
+                  <th class="py-sm px-md text-end font-label text-label-sm uppercase tracking-wider text-text-muted">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="expenses-tbody" class="divide-y divide-border-subtle">
+                <!-- Row 1 -->
+                <tr data-cat="Personnel" data-hall="Salle El Amira" data-amount="2400">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">24/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border font-label text-label-sm whitespace-nowrap">Personnel</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Équipe serveurs &amp; accueil (6 agents)</p>
+                    <p class="font-body text-body-md text-text-muted">Extra soirée mariage Ben Ammar</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <div class="flex flex-wrap items-center gap-xs">
+                      <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-primary whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-brass shrink-0" aria-hidden="true"></span>
+                        <span>Salle El Amira</span>
+                      </span>
+                      <a href="../detail-contrat/DetailContrat.html" class="inline-flex items-center px-xs py-0.5 rounded-sm bg-muted border border-border-default hover:border-accent-gold font-mono text-label-sm text-accent-gold whitespace-nowrap">CTR-2026-014</a>
+                    </div>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Mourad Chaabane</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">2 400 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 2 -->
+                <tr data-cat="Sécurité" data-hall="Général Complexe" data-amount="1500">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">21/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border font-label text-label-sm whitespace-nowrap">Sécurité</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Gardiennage &amp; sécurité parking (4 agents)</p>
+                    <p class="font-body text-body-md text-text-muted">Société Atlas Sécurité — Quinzaine 2</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-secondary whitespace-nowrap">
+                      <span class="w-2.5 h-2.5 rounded-full bg-text-muted shrink-0" aria-hidden="true"></span>
+                      <span>Général Complexe</span>
+                    </span>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Karim Mansouri</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">1 500 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 3 -->
+                <tr data-cat="Nettoyage" data-hall="Salle Yasmin" data-amount="1250">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">18/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-success-soft text-hall-emerald border border-success-border font-label text-label-sm whitespace-nowrap">Nettoyage</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Nettoyage complet post-cérémonie &amp; lustres</p>
+                    <p class="font-body text-body-md text-text-muted">Produits marbre &amp; équipe de nuit</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <div class="flex flex-wrap items-center gap-xs">
+                      <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-primary whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-navy shrink-0" aria-hidden="true"></span>
+                        <span>Salle Yasmin</span>
+                      </span>
+                      <a href="../detail-contrat/DetailContrat.html" class="inline-flex items-center px-xs py-0.5 rounded-sm bg-muted border border-border-default hover:border-accent-gold font-mono text-label-sm text-accent-gold whitespace-nowrap">CTR-2026-011</a>
+                    </div>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Ines Jebali</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">1 250 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 4 -->
+                <tr data-cat="Électricité/Eau" data-hall="Général Complexe" data-amount="1450">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">14/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap">Électricité/Eau</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Facture STEG &amp; SONEDE (Juillet 2026)</p>
+                    <p class="font-body text-body-md text-text-muted">Prélèvement automatique — Réf. 884120</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-secondary whitespace-nowrap">
+                      <span class="w-2.5 h-2.5 rounded-full bg-text-muted shrink-0" aria-hidden="true"></span>
+                      <span>Général Complexe</span>
+                    </span>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Mourad Chaabane</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">1 450 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 5 -->
+                <tr data-cat="Décoration/Traiteur" data-hall="Salle Carthage" data-amount="950">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">10/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap">Décoration/Traiteur</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Composition florale scène &amp; arche d&#39;entrée</p>
+                    <p class="font-body text-body-md text-text-muted">Sous-traitance Maison Jasmin</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <div class="flex flex-wrap items-center gap-xs">
+                      <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-primary whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-emerald shrink-0" aria-hidden="true"></span>
+                        <span>Salle Carthage</span>
+                      </span>
+                      <a href="../detail-contrat/DetailContrat.html" class="inline-flex items-center px-xs py-0.5 rounded-sm bg-muted border border-border-default hover:border-accent-gold font-mono text-label-sm text-accent-gold whitespace-nowrap">CTR-2026-019</a>
+                    </div>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Salma Trabelsi</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">950 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 6 -->
+                <tr data-cat="Maintenance" data-hall="Général Complexe" data-amount="900">
+                  <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">05/07/2026</td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-full bg-success-soft text-hall-emerald border border-success-border font-label text-label-sm whitespace-nowrap">Maintenance</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <p class="font-label text-label-sm text-text-primary">Entretien climatisation centrale &amp; groupes</p>
+                    <p class="font-body text-body-md text-text-muted">Révision préventive haute saison</p>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-secondary whitespace-nowrap">
+                      <span class="w-2.5 h-2.5 rounded-full bg-text-muted shrink-0" aria-hidden="true"></span>
+                      <span>Général Complexe</span>
+                    </span>
+                  </td>
+                  <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Karim Mansouri</td>
+                  <td class="py-md px-md text-end">
+                    <span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">900 TND</span>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+                      <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal: Nouvelle Dépense -->
+  <div id="expense-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-exp-title" class="fixed inset-0 z-50 bg-text-primary/45 flex items-center justify-center p-md">
+    <div class="bg-surface border border-border-default rounded-md shadow-[0_8px_24px_rgba(12,10,9,0.14)] w-full max-w-lg flex flex-col">
+      <header class="px-lg py-md border-b border-border-subtle flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm">
+          <i class="ph ph-receipt text-[20px] text-accent-gold" aria-hidden="true"></i>
+          <h2 id="modal-exp-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">Nouvelle Dépense</h2>
+        </div>
+        <button type="button" onclick="closeExpenseModal()" aria-label="Fermer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm text-text-muted hover:bg-muted hover:text-text-primary">
+          <i class="ph ph-x text-[18px]" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <form onsubmit="submitExpense(event)" class="p-lg flex flex-col gap-md">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+          <div>
+            <label for="exp-cat" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Catégorie *</span></label>
+            <select id="exp-cat" required class="w-full ps-3 pe-9 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              <option value="Personnel">Personnel</option>
+              <option value="Sécurité">Sécurité</option>
+              <option value="Nettoyage">Nettoyage</option>
+              <option value="Électricité/Eau">Électricité/Eau</option>
+              <option value="Maintenance">Maintenance</option>
+              <option value="Décoration/Traiteur">Décoration/Traiteur</option>
+              <option value="Autre">Autre</option>
+            </select>
+          </div>
+          <div>
+            <label for="exp-amount" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Montant (TND) *</span></label>
+            <input id="exp-amount" type="number" min="1" step="1" required placeholder="450" dir="ltr" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md tabular-nums focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+          <div>
+            <label for="exp-date" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Date *</span></label>
+            <input id="exp-date" type="date" value="2026-07-25" required class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+          <div>
+            <label for="exp-hall" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Salle concernée (optionnel)</span></label>
+            <select id="exp-hall" class="w-full ps-3 pe-9 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              <option value="Général Complexe">Général Complexe</option>
+              <option value="Salle El Amira">Salle El Amira</option>
+              <option value="Salle Yasmin">Salle Yasmin</option>
+              <option value="Salle Carthage">Salle Carthage</option>
+              <option value="Salle Palmeraie">Salle Palmeraie</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="exp-contract" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Contrat lié (optionnel)</span></label>
+          <input id="exp-contract" type="text" dir="ltr" placeholder="ex: CTR-2026-014" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+        </div>
+
+        <div>
+          <label for="exp-notes" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Justification / Notes *</span></label>
+          <textarea id="exp-notes" rows="2" required placeholder="Libellé de la dépense, fournisseur ou numéro de facture..." class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold"></textarea>
+        </div>
+
+        <footer class="pt-sm border-t border-border-subtle flex items-center justify-end gap-sm">
+          <button type="button" onclick="closeExpenseModal()" class="px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:bg-muted font-label text-label-sm">Annuler</button>
+          <button type="submit" class="inline-flex items-center gap-xs px-lg py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm">
+            <i class="ph ph-check text-[16px]" aria-hidden="true"></i>
+            <span>Enregistrer la dépense</span>
+          </button>
+        </footer>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openExpenseModal() {
+      document.getElementById('expense-modal').removeAttribute('hidden');
+    }
+
+    function closeExpenseModal() {
+      document.getElementById('expense-modal').setAttribute('hidden', '');
+    }
+
+    function formatTND(num) {
+      return Number(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' TND';
+    }
+
+    function recalcTotal() {
+      let sum = 0;
+      let visible = 0;
+      document.querySelectorAll('#expenses-tbody tr').forEach(tr => {
+        if (!tr.hasAttribute('hidden')) {
+          visible++;
+          sum += Number(tr.getAttribute('data-amount') || 0);
+        }
+      });
+      document.getElementById('visible-count').textContent = visible;
+      document.getElementById('kpi-total-val').textContent = sum.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('filter-search').value.trim().toLowerCase();
+      const cat = document.getElementById('filter-category').value;
+      const hall = document.getElementById('filter-hall').value;
+
+      document.querySelectorAll('#expenses-tbody tr').forEach(tr => {
+        const text = tr.textContent.toLowerCase();
+        const rCat = tr.getAttribute('data-cat');
+        const rHall = tr.getAttribute('data-hall');
+        const matchQ = !q || text.includes(q);
+        const matchC = !cat || rCat === cat;
+        const matchH = !hall || rHall === hall;
+        if (matchQ && matchC && matchH) {
+          tr.removeAttribute('hidden');
+        } else {
+          tr.setAttribute('hidden', '');
+        }
+      });
+      recalcTotal();
+    }
+
+    function deleteExpenseRow(btn) {
+      const tr = btn.closest('tr');
+      if (tr) tr.remove();
+      recalcTotal();
+    }
+
+    function submitExpense(e) {
+      e.preventDefault();
+      const cat = document.getElementById('exp-cat').value;
+      const amount = Number(document.getElementById('exp-amount').value || 0);
+      const dateRaw = document.getElementById('exp-date').value;
+      const hall = document.getElementById('exp-hall').value;
+      const contract = document.getElementById('exp-contract').value.trim();
+      const notes = document.getElementById('exp-notes').value.trim();
+      if (!amount || !notes) return;
+
+      const parts = dateRaw.split('-');
+      const dateFmt = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : dateRaw;
+
+      const dotColor = hall === 'Salle El Amira'
+        ? 'bg-hall-brass'
+        : hall === 'Salle Yasmin'
+          ? 'bg-hall-navy'
+          : hall === 'Salle Carthage'
+            ? 'bg-hall-emerald'
+            : hall === 'Salle Palmeraie'
+              ? 'bg-hall-burgundy'
+              : 'bg-text-muted';
+
+      const contractHtml = contract
+        ? `<a href="../detail-contrat/DetailContrat.html" class="inline-flex items-center px-xs py-0.5 rounded-sm bg-muted border border-border-default hover:border-accent-gold font-mono text-label-sm text-accent-gold whitespace-nowrap">${contract}</a>`
+        : '';
+
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-cat', cat);
+      tr.setAttribute('data-hall', hall);
+      tr.setAttribute('data-amount', amount);
+      tr.innerHTML = `
+        <td class="py-md px-md font-mono text-mono-md text-text-secondary tabular-nums whitespace-nowrap">${dateFmt}</td>
+        <td class="py-md px-md"><span class="inline-flex items-center px-sm py-xs rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border font-label text-label-sm whitespace-nowrap">${cat}</span></td>
+        <td class="py-md px-md"><p class="font-label text-label-sm text-text-primary">${notes}</p></td>
+        <td class="py-md px-md">
+          <div class="flex flex-wrap items-center gap-xs">
+            <span class="inline-flex items-center gap-xs font-label text-label-sm text-text-primary whitespace-nowrap">
+              <span class="w-2.5 h-2.5 rounded-full ${dotColor} shrink-0" aria-hidden="true"></span>
+              <span>${hall}</span>
+            </span>
+            ${contractHtml}
+          </div>
+        </td>
+        <td class="py-md px-md font-body text-body-md text-text-secondary whitespace-nowrap">Karim Mansouri</td>
+        <td class="py-md px-md text-end"><span dir="ltr" class="font-mono text-mono-md font-semibold text-text-primary tabular-nums whitespace-nowrap inline-block">${formatTND(amount)}</span></td>
+        <td class="py-md px-md text-end">
+          <div class="inline-flex items-center gap-xs">
+            <button type="button" onclick="openExpenseModal()" aria-label="Modifier" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted"><i class="ph ph-pencil-simple text-[16px]"></i></button>
+            <button type="button" onclick="deleteExpenseRow(this)" aria-label="Supprimer" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface border border-border-default text-text-muted hover:text-danger hover:bg-muted"><i class="ph ph-trash text-[16px]"></i></button>
+          </div>
+        </td>
+      `;
+      document.getElementById('expenses-tbody').prepend(tr);
+      document.getElementById('exp-amount').value = '';
+      document.getElementById('exp-contract').value = '';
+      document.getElementById('exp-notes').value = '';
+      closeExpenseModal();
+      applyFilters();
+    }
+
+    const i18n = {
+      fr: {
+        page_title: 'Dépenses & Charges',
+        btn_export: 'Exporter CSV',
+        btn_add: '+ Ajouter une Dépense',
+        kpi_total: 'Total Dépenses (Juillet)',
+        kpi_total_sub: '18% du CA mensuel',
+        kpi_staff: 'Personnel & Sécurité',
+        kpi_clean: 'Nettoyage & Entretien',
+        kpi_utils: 'Électricité, Eau & Sous-traitance',
+        table_title: 'Registre des Dépenses & Charges',
+        table_sub: 'Imputation analytique par salle ou contrat pour le calcul de la marge nette.'
+      },
+      ar: {
+        page_title: 'المصاريف والتكاليف',
+        btn_export: 'تصدير CSV',
+        btn_add: '+ إضافة مصروف',
+        kpi_total: 'إجمالي المصاريف (جويلية)',
+        kpi_total_sub: '18% من رقم المعاملات الشهري',
+        kpi_staff: 'الموظفون والأمن',
+        kpi_clean: 'التنظيف والصيانة',
+        kpi_utils: 'الكهرباء والماء والمقاولة',
+        table_title: 'سجل المصاريف والتكاليف',
+        table_sub: 'توزيع التكاليف حسب القاعة أو العقد لحساب الهامش الصافي.'
+      }
+    };
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.getElementById('lang-fr').className = lang === 'fr'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      document.getElementById('lang-ar').className = lang === 'ar'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

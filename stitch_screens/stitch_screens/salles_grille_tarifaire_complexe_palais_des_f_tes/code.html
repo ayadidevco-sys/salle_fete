@@ -1,0 +1,644 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salles &amp; Grille Tarifaire — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+    .font-amiri { font-family: "Amiri", "Cormorant Garamond", serif; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="../planning-des-salles/PlanningDesSalles.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="../reservations-et-contrats/ReservationsEtContrats.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="../clients-crm/ClientsCRM.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="../comptabilite-cheques/ComptabiliteCheques.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="#salles" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-buildings text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Salles &amp; Tarifs</span>
+            </a>
+            <a href="#parametres" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-gear text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap" data-i18n="page_title">Salles &amp; Grille Tarifaire</h1>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Toggle: Afficher archivées -->
+          <label class="inline-flex items-center gap-xs px-sm py-xs min-h-10 rounded-sm bg-surface border border-border-default cursor-pointer select-none">
+            <input type="checkbox" id="toggle-archived" onchange="renderHalls()" class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary whitespace-nowrap" data-i18n="lbl_archived">Afficher archivées</span>
+          </label>
+
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+
+          <!-- Primary CTA: + Ajouter une Salle -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openDrawer(null)" class="inline-flex items-center justify-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="cta_add_hall">Ajouter une Salle</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main 2-Column Hall Cards Grid -->
+      <main class="flex-1 p-lg max-w-[1440px] w-full mx-auto">
+        <div id="halls-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-stretch">
+          <!-- Hall cards rendered via JS -->
+        </div>
+      </main>
+    </div>
+
+    <!-- Add / Edit Hall Slide-Over Drawer -->
+    <div id="hall-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title" class="fixed inset-0 z-40 bg-sidebar/50 flex justify-end">
+      <div class="bg-surface border-s border-border-default max-w-xl w-full h-full overflow-y-auto shadow-xl flex flex-col justify-between">
+        <div class="p-lg flex flex-col gap-md">
+          <!-- Drawer Header -->
+          <div class="flex items-center justify-between gap-sm pb-md border-b border-border-subtle">
+            <h2 id="drawer-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">Modifier la Salle</h2>
+            <button type="button" onclick="closeDrawer()" aria-label="Fermer" class="inline-flex items-center justify-center w-10 h-10 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted">
+              <i class="ph ph-x text-[18px]" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <!-- Bilingual Name & Description -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+            <div>
+              <label for="dr-name-fr" class="block mb-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Nom de la salle (FR) *</span>
+              </label>
+              <input id="dr-name-fr" type="text" value="Grande Salle Impériale" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+            <div>
+              <label for="dr-name-ar" class="block mb-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">اسم القاعة (AR) *</span>
+              </label>
+              <input id="dr-name-ar" type="text" dir="rtl" value="القاعة الكبرى الإمبراطورية" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="dr-desc-fr" class="block mb-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Description courte (FR / AR)</span>
+              </label>
+              <textarea id="dr-desc-fr" rows="2" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">Salle de réception prestigieuse avec lustre en cristal et scène modulable.</textarea>
+            </div>
+          </div>
+
+          <!-- Capacity & 8-Swatch Visual Color Picker -->
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-start">
+            <div class="sm:col-span-4">
+              <label for="dr-capacity" class="block mb-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Capacité (invités)</span>
+              </label>
+              <input id="dr-capacity" type="number" dir="ltr" value="1000" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md tabular-nums focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+            </div>
+            <div class="sm:col-span-8">
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-secondary mb-xs">Couleur d&#39;identification (8 nuances)</span>
+              <div class="flex flex-wrap items-center gap-sm" id="swatch-picker">
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-brass&#39;)" class="w-8 h-8 rounded-full bg-hall-brass ring-2 ring-offset-2 ring-text-primary" aria-label="Or Antique"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-navy&#39;)" class="w-8 h-8 rounded-full bg-hall-navy" aria-label="Bleu Méditerranée"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-emerald&#39;)" class="w-8 h-8 rounded-full bg-hall-emerald" aria-label="Émeraude"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-burgundy&#39;)" class="w-8 h-8 rounded-full bg-hall-burgundy" aria-label="Bordeaux"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-plum&#39;)" class="w-8 h-8 rounded-full bg-hall-plum" aria-label="Prune"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-terracotta&#39;)" class="w-8 h-8 rounded-full bg-hall-terracotta" aria-label="Terre Cuite"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-olive&#39;)" class="w-8 h-8 rounded-full bg-hall-olive" aria-label="Olive"></button>
+                <button type="button" onclick="pickSwatch(&#39;bg-hall-slate&#39;)" class="w-8 h-8 rounded-full bg-hall-slate" aria-label="Ardoise"></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 4x3 Numeric TND Rate Matrix -->
+          <div>
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-secondary mb-xs">Grille Tarifaire 4×3 (TND)</span>
+            <div class="border border-border-default rounded-sm overflow-hidden">
+              <table class="w-full text-start border-collapse">
+                <thead>
+                  <tr class="bg-muted border-b border-border-default">
+                    <th class="py-xs px-sm text-start font-label text-label-sm text-text-muted">Saison / Jour</th>
+                    <th class="py-xs px-xs text-end font-label text-label-sm text-text-muted">Journée</th>
+                    <th class="py-xs px-xs text-end font-label text-label-sm text-text-muted">Nuit</th>
+                    <th class="py-xs px-xs text-end font-label text-label-sm text-text-muted">Complète</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border-subtle">
+                  <tr>
+                    <td class="py-xs px-sm font-label text-label-sm text-text-primary">Semaine</td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="3800" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="4900" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="6800" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                  </tr>
+                  <tr>
+                    <td class="py-xs px-sm font-label text-label-sm text-text-primary">Week-end</td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="4500" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="5800" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="7900" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                  </tr>
+                  <tr>
+                    <td class="py-xs px-sm font-label text-label-sm text-text-primary">Haute Saison</td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="4900" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="6500" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="8900" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                  </tr>
+                  <tr>
+                    <td class="py-xs px-sm font-label text-label-sm text-text-primary">Jour Férié</td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="5200" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="6900" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                    <td class="py-xs px-xs"><input type="number" dir="ltr" value="9400" class="w-full px-xs py-xs text-end rounded-sm border border-border-default font-mono text-label-sm tabular-nums"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2-Column Amenities Checklist + Custom Input -->
+          <div>
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-text-secondary mb-xs">Équipements &amp; Services inclus</span>
+            <div class="grid grid-cols-2 gap-xs mb-sm">
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" checked class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Climatisation centrale</span></label>
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" checked class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Scène &amp; Sonorisation</span></label>
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" checked class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Parking privé 180 pl.</span></label>
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" checked class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Suite Mariés</span></label>
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" checked class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Cuisine traiteur équipée</span></label>
+              <label class="inline-flex items-center gap-xs text-body-md text-text-primary"><input type="checkbox" class="rounded-sm border-border-default text-accent-gold focus:ring-accent-gold"><span>Groupe électrogène</span></label>
+            </div>
+            <div class="flex items-center gap-xs">
+              <input type="text" placeholder="Ajouter un équipement personnalisé..." class="flex-1 px-3 py-xs rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              <button type="button" class="px-md py-xs min-h-10 rounded-sm bg-muted border border-border-default text-text-primary font-label text-label-sm hover:bg-surface">+ Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drawer Footer -->
+        <div class="p-lg border-t border-border-subtle bg-canvas flex items-center justify-end gap-sm">
+          <button type="button" onclick="closeDrawer()" class="px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-primary hover:bg-muted font-label text-label-sm">Annuler</button>
+          <button type="button" onclick="closeDrawer()" class="px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm">Enregistrer la Salle</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const halls = [
+      {
+        id: 'imperiale',
+        nameFr: 'Grande Salle Impériale',
+        nameAr: 'القاعة الكبرى الإمبراطورية',
+        colorClass: 'bg-hall-brass',
+        capacity: '1 000 invités',
+        active: true,
+        rates: [
+          ['Semaine', '3 800 TND', '4 900 TND', '6 800 TND'],
+          ['Week-end', '4 500 TND', '5 800 TND', '7 900 TND'],
+          ['Haute Saison', '4 900 TND', '6 500 TND', '8 900 TND'],
+          ['Jour Férié', '5 200 TND', '6 900 TND', '9 400 TND']
+        ],
+        amenities: ['Climatisation', 'Scène & Son', 'Parking VIP', 'Suite Mariés', 'Cuisine Traiteur'],
+        extraCount: 4
+      },
+      {
+        id: 'carthage',
+        nameFr: 'Palais Les Carthage',
+        nameAr: 'قصر قرطاج',
+        colorClass: 'bg-hall-navy',
+        capacity: '650 invités',
+        active: true,
+        rates: [
+          ['Semaine', '3 100 TND', '4 200 TND', '5 900 TND'],
+          ['Week-end', '3 600 TND', '4 800 TND', '6 700 TND'],
+          ['Haute Saison', '4 000 TND', '5 200 TND', '7 400 TND'],
+          ['Jour Férié', '4 300 TND', '5 600 TND', '7 900 TND']
+        ],
+        amenities: ['Climatisation', 'Éclairage LED', 'Parking 120 pl.', 'Loge Artiste', 'Sécurité'],
+        extraCount: 3
+      },
+      {
+        id: 'elyssa',
+        nameFr: 'Espace Elyssa',
+        nameAr: 'فضاء عليسة',
+        colorClass: 'bg-hall-emerald',
+        capacity: '380 invités',
+        active: true,
+        rates: [
+          ['Semaine', '2 200 TND', '2 900 TND', '4 100 TND'],
+          ['Week-end', '2 600 TND', '3 400 TND', '4 800 TND'],
+          ['Haute Saison', '2 900 TND', '3 800 TND', '5 400 TND'],
+          ['Jour Férié', '3 100 TND', '4 100 TND', '5 800 TND']
+        ],
+        amenities: ['Terrasse Jardin', 'Climatisation', 'Sonorisation', 'Cuisine', 'Wi-Fi Fibre'],
+        extraCount: 2
+      },
+      {
+        id: 'royal',
+        nameFr: 'Salon Royal',
+        nameAr: 'الصالون الملكي',
+        colorClass: 'bg-hall-burgundy',
+        capacity: '220 invités',
+        active: true,
+        rates: [
+          ['Semaine', '1 600 TND', '2 100 TND', '3 000 TND'],
+          ['Week-end', '1 900 TND', '2 500 TND', '3 600 TND'],
+          ['Haute Saison', '2 200 TND', '2 900 TND', '4 100 TND'],
+          ['Jour Férié', '2 400 TND', '3 200 TND', '4 500 TND']
+        ],
+        amenities: ['Salon Privé', 'Climatisation', 'Écran 4K', 'Service Thé', 'Parking'],
+        extraCount: 2
+      },
+      {
+        id: 'jardin',
+        nameFr: 'Pavillon Jardin (Hiver)',
+        nameAr: 'جناح الحديقة',
+        colorClass: 'bg-hall-olive',
+        capacity: '300 invités',
+        active: false,
+        rates: [
+          ['Semaine', '1 800 TND', '2 400 TND', '3 400 TND'],
+          ['Week-end', '2 100 TND', '2 800 TND', '3 900 TND'],
+          ['Haute Saison', '2 400 TND', '3 200 TND', '4 500 TND'],
+          ['Jour Férié', '2 600 TND', '3 500 TND', '4 900 TND']
+        ],
+        amenities: ['Plein Air', 'Chapiteau', 'Éclairage Jardin', 'Parking', 'Groupe Élec.'],
+        extraCount: 1
+      }
+    ];
+
+    function renderHalls() {
+      const showArchived = document.getElementById('toggle-archived').checked;
+      const grid = document.getElementById('halls-grid');
+      grid.innerHTML = '';
+
+      halls.filter(h => showArchived || h.active).forEach(h => {
+        const card = document.createElement('article');
+        card.className = 'bg-surface border border-border-default rounded-md overflow-hidden flex flex-col justify-between shadow-[0_1px_2px_rgba(12,10,9,0.04)]';
+
+        const rateRows = h.rates.map(r => `
+          <tr>
+            <td class="py-xs px-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">${r[0]}</span>
+            </td>
+            <td class="py-xs px-sm text-end">
+              <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">${r[1]}</span>
+            </td>
+            <td class="py-xs px-sm text-end">
+              <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">${r[2]}</span>
+            </td>
+            <td class="py-xs px-sm text-end">
+              <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-primary inline-block tabular-nums whitespace-nowrap">${r[3]}</span>
+            </td>
+          </tr>
+        `).join('');
+
+        const amenityChips = h.amenities.map(a => `
+          <span class="px-sm py-xs rounded-sm bg-muted text-text-secondary border border-border-subtle font-label text-label-sm whitespace-nowrap">${a}</span>
+        `).join('');
+
+        const statusBadge = h.active
+          ? `<span class="inline-flex items-center px-sm py-xs rounded-full bg-success-soft text-success border border-success-border font-label text-label-sm whitespace-nowrap">Active</span>`
+          : `<span class="inline-flex items-center px-sm py-xs rounded-full bg-muted text-text-muted border border-border-default font-label text-label-sm whitespace-nowrap">Archivée</span>`;
+
+        card.innerHTML = `
+          <div>
+            <!-- Top 4px Color Accent Strip -->
+            <div class="h-1 w-full ${h.colorClass}" aria-hidden="true"></div>
+
+            <div class="p-lg flex flex-col gap-md">
+              <!-- Card Header -->
+              <div class="flex items-start justify-between gap-sm">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-sm flex-wrap">
+                    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">${h.nameFr}</h2>
+                    ${statusBadge}
+                  </div>
+                  <p dir="rtl" class="font-amiri text-body-md text-text-muted text-start">${h.nameAr}</p>
+                </div>
+
+                <div class="flex items-center gap-xs shrink-0">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-canvas border border-border-default font-mono text-label-sm text-text-primary tabular-nums whitespace-nowrap">
+                    <i class="ph ph-users text-[14px] text-accent-gold" aria-hidden="true"></i>
+                    <span>${h.capacity}</span>
+                  </span>
+                  <button type="button" onclick="openDrawer('${h.id}')" aria-label="Modifier ${h.nameFr}" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted hover:text-text-primary">
+                    <i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" onclick="toggleArchive('${h.id}')" aria-label="Archiver ${h.nameFr}" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-border-default bg-surface text-text-secondary hover:bg-muted hover:text-text-primary">
+                    <i class="ph ph-archive text-[16px]" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Compact 4x3 Rate Card Table -->
+              <div class="border border-border-subtle rounded-sm overflow-hidden">
+                <table class="w-full text-start border-collapse">
+                  <thead>
+                    <tr class="bg-muted border-b border-border-default">
+                      <th class="py-xs px-sm text-start">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted">Tarif</span>
+                      </th>
+                      <th class="py-xs px-sm text-end">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted">Journée</span>
+                      </th>
+                      <th class="py-xs px-sm text-end">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted">Nuit</span>
+                      </th>
+                      <th class="py-xs px-sm text-end">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted">Complète</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-border-subtle">
+                    ${rateRows}
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Clean Amenity Tags Row (Max 5 + "+X autres") -->
+              <div class="flex flex-wrap items-center gap-xs">
+                ${amenityChips}
+                <span class="px-sm py-xs rounded-sm bg-accent-gold-soft text-accent-gold border border-accent-gold-border font-label text-label-sm whitespace-nowrap">+${h.extraCount} autres</span>
+              </div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function toggleArchive(id) {
+      const hall = halls.find(h => h.id === id);
+      if (hall) {
+        hall.active = !hall.active;
+        renderHalls();
+      }
+    }
+
+    function openDrawer(hallId) {
+      const drawer = document.getElementById('hall-drawer');
+      const title = document.getElementById('drawer-title');
+      if (hallId) {
+        const h = halls.find(x => x.id === hallId);
+        title.textContent = 'Modifier : ' + h.nameFr;
+        document.getElementById('dr-name-fr').value = h.nameFr;
+        document.getElementById('dr-name-ar').value = h.nameAr;
+      } else {
+        title.textContent = 'Ajouter une Nouvelle Salle';
+        document.getElementById('dr-name-fr').value = '';
+        document.getElementById('dr-name-ar').value = '';
+      }
+      drawer.removeAttribute('hidden');
+    }
+
+    function closeDrawer() {
+      document.getElementById('hall-drawer').setAttribute('hidden', '');
+    }
+
+    function pickSwatch(cls) {
+      document.querySelectorAll('#swatch-picker button').forEach(btn => {
+        const match = btn.classList.contains(cls);
+        btn.classList.toggle('ring-2', match);
+        btn.classList.toggle('ring-offset-2', match);
+        btn.classList.toggle('ring-text-primary', match);
+      });
+    }
+
+    const i18n = {
+      fr: {
+        page_title: 'Salles & Grille Tarifaire',
+        lbl_archived: 'Afficher archivées',
+        cta_add_hall: 'Ajouter une Salle'
+      },
+      ar: {
+        page_title: 'القاعات وجدول الأسعار',
+        lbl_archived: 'عرض المؤرشفة',
+        cta_add_hall: 'إضافة قاعة'
+      }
+    };
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.getElementById('lang-fr').className = lang === 'fr'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      document.getElementById('lang-ar').className = lang === 'ar'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+    }
+
+    renderHalls();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,109 @@
+{
+  "title": "المحاسبة، الصندوق والشيكات",
+  "actions": {
+    "recordPayment": "تسجيل دفعة",
+    "exportCsv": "تصدير CSV",
+    "viewReceipt": "وصل",
+    "markCleared": "تأكيد الاستخلاص",
+    "markBounced": "تسجيل مرفوض",
+    "markPending": "إعادة للانتظار"
+  },
+  "periods": {
+    "all": "جميع الفترات",
+    "monthLabel": "الفترة"
+  },
+  "kpi": {
+    "netCollected": "صافي الخزينة المقبوضة",
+    "netSubtitle": "دون الشيكات المرفوضة والاسترجاعات",
+    "cash": "نقداً (كاش)",
+    "cashCount_one": "دفعة واحدة مؤكدة",
+    "cashCount_other": "{{count}} دفعات مؤكدة",
+    "cheques": "الشيكات البنكية",
+    "chequesPending": "{{count}} في الانتظار",
+    "chequesDueSoon": "{{amount}} مستحق هذا الشهر",
+    "chequesBouncedNote": "{{count}} مرفوض",
+    "transfers": "التحويلات والبطاقة",
+    "transfersCount_one": "عملية واحدة مؤكدة",
+    "transfersCount_other": "{{count}} عمليات مؤكدة"
+  },
+  "tabs": {
+    "journal": "سجل المقبوضات",
+    "cheques": "جدول استحقاق الشيكات",
+    "refunds": "الاسترجاعات"
+  },
+  "filters": {
+    "searchPlaceholder": "الحريف، REC-، CTR-، رقم الشيك، البنك...",
+    "allMethods": "جميع الطرق",
+    "allChequeStatuses": "جميع حالات الشيك",
+    "methodAria": "طريقة الدفع",
+    "chequeStatusAria": "حالة الشيك"
+  },
+  "table": {
+    "receipt": "وصل رقم",
+    "date": "التاريخ",
+    "clientContract": "الحريف والعقد",
+    "type": "النوع",
+    "method": "الطريقة",
+    "chequeStatus": "الشيك والحالة",
+    "dueDate": "تاريخ الاستحقاق",
+    "bankRef": "البنك ورقم الشيك",
+    "amount": "المبلغ",
+    "actions": "إجراءات",
+    "txPayment": "قبض",
+    "txRefund": "استرجاع",
+    "validated": "مؤكد",
+    "duePrefix": "استحقاق",
+    "emptyTitle": "لا توجد عمليات",
+    "emptyDescription": "لا توجد دفعات أو شيكات مطابقة للفلاتر الحالية.",
+    "emptyChequesTitle": "لا توجد شيكات مسجلة",
+    "emptyChequesDescription": "ستظهر الشيكات البنكية وتواريخ استحقاقها هنا.",
+    "emptyRefundsTitle": "لا توجد استرجاعات",
+    "emptyRefundsDescription": "لم يتم تسجيل أي استرجاع خلال هذه الفترة."
+  },
+  "modal": {
+    "title": "تسجيل دفعة / استرجاع",
+    "txTypeAria": "نوع العملية",
+    "txPayment": "دفعة (قبض)",
+    "txRefund": "استرجاع",
+    "contractLabel": "العقد المعني",
+    "contractPlaceholder": "اختر عقداً...",
+    "remainingPill": "الباقي:",
+    "refundablePill": "الحد الأقصى للاسترجاع:",
+    "amountLabel": "المبلغ (د.ت)",
+    "amountPlaceholder": "مثال: 2500 أو 2500,500",
+    "dateLabel": "تاريخ الدفع",
+    "methodLabel": "طريقة الدفع",
+    "chequeBoxTitle": "تفاصيل الشيك",
+    "chequeRegion": "تونس (TN)",
+    "checkNumberLabel": "رقم الشيك",
+    "checkNumberPlaceholder": "مثال: 784920",
+    "bankLabel": "البنك",
+    "bankPlaceholder": "اختر البنك...",
+    "dueDateLabel": "تاريخ الاستحقاق",
+    "checkStatusLabel": "الحالة الأولية",
+    "notesLabel": "السبب / ملاحظات",
+    "notesPlaceholder": "مثال: تسبقة زواج، خلاص العقد...",
+    "submit": "تأكيد وإصدار الوصل",
+    "submitting": "جارٍ التسجيل..."
+  },
+  "validation": {
+    "contractRequired": "يرجى اختيار عقد.",
+    "amountPositive": "يجب أن يكون المبلغ أكبر من 0 د.ت.",
+    "dateRequired": "تاريخ الدفع إجباري.",
+    "checkNumberRequired": "رقم الشيك إجباري.",
+    "bankRequired": "البنك إجباري.",
+    "dueDateRequired": "تاريخ الاستحقاق إجباري."
+  },
+  "errors": {
+    "refundExceedsPaid": "لا يمكن تسجيل هذا الاسترجاع لأنه يتجاوز صافي المبلغ المقبوض على هذا العقد.",
+    "saveFailed": "تعذر تسجيل العملية المالية."
+  },
+  "toasts": {
+    "created": "تم تسجيل العملية {{ref}} بنجاح.",
+    "chequeUpdated": "تم تحديث حالة الشيك {{ref}}.",
+    "csvExported": "تم تنزيل ملف CSV."
+  },
+  "csv": {
+    "filename": "comptabilite-paiements"
+  }
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" class="w-full min-w-[520px] h-auto" role="img" aria-label="Graphique des revenus, encaissements et dépenses sur 6 mois">
+                <!-- Horizontal Gridlines -->
+                <line x1="56" y1="24" x2="660" y2="24" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="48" y="28" text-anchor="end" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11">60k</text>
+
+                <line x1="56" y1="74" x2="660" y2="74" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="48" y="78" text-anchor="end" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11">45k</text>
+
+                <line x1="56" y1="124" x2="660" y2="124" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="48" y="128" text-anchor="end" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11">30k</text>
+
+                <line x1="56" y1="174" x2="660" y2="174" stroke="#E7E5E4" stroke-width="1"></line>
+                <text x="48" y="178" text-anchor="end" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="11">15k</text>
+
+                <line x1="56" y1="208" x2="660" y2="208" stroke="#D6D3D1" stroke-width="1"></line>
+
+                <!-- Fév -->
+                <g transform="translate(80,0)">
+                  <rect x="0" y="114" width="16" height="94" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="132" width="16" height="76" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="172" width="16" height="36" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">Fév</text>
+                </g>
+
+                <!-- Mar -->
+                <g transform="translate(178,0)">
+                  <rect x="0" y="100" width="16" height="108" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="118" width="16" height="90" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="168" width="16" height="40" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">Mar</text>
+                </g>
+
+                <!-- Avr -->
+                <g transform="translate(276,0)">
+                  <rect x="0" y="88" width="16" height="120" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="108" width="16" height="100" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="164" width="16" height="44" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">Avr</text>
+                </g>
+
+                <!-- Mai -->
+                <g transform="translate(374,0)">
+                  <rect x="0" y="72" width="16" height="136" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="96" width="16" height="112" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="158" width="16" height="50" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">Mai</text>
+                </g>
+
+                <!-- Juin -->
+                <g transform="translate(472,0)">
+                  <rect x="0" y="58" width="16" height="150" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="84" width="16" height="124" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="152" width="16" height="56" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">Juin</text>
+                </g>
+
+                <!-- Juil (Active Month) -->
+                <g transform="translate(570,0)">
+                  <rect x="0" y="42" width="16" height="166" rx="3" fill="#1E3A8A"></rect>
+                  <rect x="20" y="84" width="16" height="124" rx="3" fill="#15803D"></rect>
+                  <rect x="40" y="148" width="16" height="60" rx="3" fill="#A8A29E"></rect>
+                  <text x="28" y="228" text-anchor="middle" fill="#0C0A09" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700">Juil</text>
+                </g>
+              </svg>

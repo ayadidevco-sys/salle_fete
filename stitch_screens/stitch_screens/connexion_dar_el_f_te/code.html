@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion — Dar El Fête</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Brand Panel (45% width, Obsidian Stone) -->
+    <aside class="w-full lg:w-[45%] bg-sidebar text-on-sidebar relative overflow-hidden flex flex-col justify-between p-lg lg:p-xl min-h-[300px] lg:min-h-[1024px] shrink-0" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <!-- Editorial Architectural Reception Hall Photography -->
+      <img src="images/image_1.png" alt="Architecture intérieure d&#39;une salle de réception Dar El Fête" class="absolute inset-0 w-full h-full object-cover opacity-35">
+      <!-- Warm Charcoal Vignette -->
+      <div class="absolute inset-0 bg-gradient-to-t from-sidebar via-sidebar/75 to-sidebar/85" aria-hidden="true"></div>
+      <!-- Subtle Architectural Geometric Gold Accent Lines -->
+      <div class="absolute inset-6 border border-accent-gold/30 rounded-md pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Top Gold Line Emblem & Brand Mark -->
+      <div class="relative z-10 p-sm flex items-center gap-md">
+        <div class="w-11 h-11 rounded-sm border border-accent-gold/60 bg-sidebar/80 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 32 32" class="w-6 h-6" fill="none" aria-hidden="true">
+            <path d="M7 26V14C7 9.02944 11.0294 5 16 5C20.9706 5 25 9.02944 25 14V26" stroke="#A16207" stroke-width="1.5"></path>
+            <path d="M11 26V15C11 12.2386 13.2386 10 16 10C18.7614 10 21 12.2386 21 15V26" stroke="#FDE68A" stroke-width="1.2"></path>
+            <path d="M16 14L18 16L16 18L14 16L16 14Z" fill="#A16207"></path>
+          </svg>
+        </div>
+        <div>
+          <span id="brand-mark" data-design-text-token="headline-md" class="font-display text-headline-lg text-on-sidebar tracking-wide">Dar El Fête</span>
+        </div>
+      </div>
+
+      <!-- Editorial Headline & Subtitle -->
+      <div class="relative z-10 p-sm my-auto py-lg flex flex-col gap-md max-w-md">
+        <div class="w-12 h-0.5 bg-accent-gold" aria-hidden="true"></div>
+        <h1 id="brand-title" data-design-text-token="display-lg" class="font-display text-display-lg text-on-sidebar leading-tight">
+          Dar El Fête
+        </h1>
+        <p id="brand-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-border-default leading-relaxed">
+          Gestion des Salles de Réception, Contrats &amp; Trésorerie
+        </p>
+      </div>
+
+      <!-- Quiet Footer -->
+      <div class="relative z-10 p-sm border-t border-text-secondary/60 pt-md flex items-center gap-sm">
+        <i class="ph ph-shield-check text-[16px] text-accent-gold-border shrink-0" aria-hidden="true"></i>
+        <p id="brand-footer" data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">
+          Accès réservé à l&#39;équipe autorisée
+        </p>
+      </div>
+    </aside>
+
+    <!-- Right Sign-In Workspace (55% width, Warm Alabaster) -->
+    <main class="w-full lg:w-[55%] bg-canvas flex flex-col justify-between p-lg lg:p-xl lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <!-- Top-Right Language Switcher -->
+      <header class="flex items-center justify-end">
+        <div class="inline-flex items-center gap-sm">
+          <i class="ph ph-globe text-[16px] text-text-muted" aria-hidden="true"></i>
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Centered Login Card (max-width 420px, 32px padding) -->
+      <section aria-label="Authentification" class="my-auto py-lg flex items-center justify-center">
+        <!-- COMPONENT: card-elevated -->
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-[420px] bg-surface border border-border-default rounded-md p-xl shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-lg">
+          <!-- Heading & Helper Subtitle -->
+          <div class="flex flex-col gap-xs">
+            <h2 id="form-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">
+              Connexion Espace Gestion
+            </h2>
+            <p id="form-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-text-muted">
+              Identifiez-vous avec votre compte professionnel
+            </p>
+          </div>
+
+          <!-- Email & Password Form -->
+          <form onsubmit="event.preventDefault()" class="flex flex-col gap-md">
+            <!-- Email Input -->
+            <div class="flex flex-col gap-xs">
+              <label for="email-input" id="email-label" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+                Adresse email professionnelle
+              </label>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="absolute start-md text-text-muted pointer-events-none flex items-center">
+                  <i class="ph ph-envelope-simple text-[16px]"></i>
+                </span>
+                <input id="email-input" type="email" dir="ltr" autocomplete="email" placeholder="direction@darelfete.tn" required class="w-full min-h-10 ps-10 pe-md py-sm rounded-sm bg-surface text-text-primary placeholder:text-text-muted border border-border-default hover:border-text-muted focus:border-accent-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold font-body text-body-md text-start transition-colors duration-state-change ease-state-change">
+              </div>
+            </div>
+
+            <!-- Password Input with Visibility Toggle -->
+            <div class="flex flex-col gap-xs">
+              <label for="password-input" id="password-label" data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">
+                Mot de passe
+              </label>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="absolute start-md text-text-muted pointer-events-none flex items-center">
+                  <i class="ph ph-lock-simple text-[16px]"></i>
+                </span>
+                <input id="password-input" type="password" autocomplete="current-password" placeholder="••••••••••••" required class="w-full min-h-10 ps-10 pe-10 py-sm rounded-sm bg-surface text-text-primary placeholder:text-text-muted border border-border-default hover:border-text-muted focus:border-accent-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <button type="button" id="toggle-password" onclick="togglePassword()" aria-label="Afficher le mot de passe" class="absolute end-xs inline-flex items-center justify-center w-8 h-8 rounded-sm text-text-muted hover:text-text-primary hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+                  <i id="toggle-password-icon" class="ph ph-eye text-[16px]" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Remember Me & Forgot Password Row -->
+            <div class="flex items-center justify-between gap-sm pt-xs">
+              <label class="inline-flex items-center gap-sm cursor-pointer select-none">
+                <input type="checkbox" checked class="w-4 h-4 rounded-xs border-border-default text-accent-gold focus:ring-accent-gold">
+                <span id="remember-label" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">
+                  Rester connecté
+                </span>
+              </label>
+
+              <a href="#mot-de-passe-oublie" id="forgot-link" data-design-text-token="label-sm" class="font-label text-label-sm text-accent-gold hover:text-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-xs">
+                Mot de passe oublié ?
+              </a>
+            </div>
+
+            <!-- Primary CTA Button -->
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="mt-sm w-full inline-flex items-center justify-center gap-sm px-lg py-sm min-h-11 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span id="submit-label" data-design-text-token="label-sm" class="font-label text-label-sm">Se connecter</span>
+              <i class="ph ph-arrow-right text-[16px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+            </button>
+          </form>
+
+          <!-- Subtle Security Footer -->
+          <div class="pt-md border-t border-border-subtle flex items-start gap-sm">
+            <i class="ph ph-lock text-[16px] text-text-muted shrink-0 mt-0.5" aria-hidden="true"></i>
+            <p id="security-note" data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted leading-relaxed">
+              Session chiffrée Firebase • Rôles : Direction, Réception, Comptabilité
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiet Workspace Footer -->
+      <footer class="text-center">
+        <p id="workspace-footer" data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">
+          Dar El Fête · Plateforme de gestion hôtelière &amp; événementielle
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function togglePassword() {
+      const input = document.getElementById('password-input');
+      const icon = document.getElementById('toggle-password-icon');
+      const btn = document.getElementById('toggle-password');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.className = 'ph ph-eye-slash text-[16px]';
+        btn.setAttribute('aria-label', 'Masquer le mot de passe');
+      } else {
+        input.type = 'password';
+        icon.className = 'ph ph-eye text-[16px]';
+        btn.setAttribute('aria-label', 'Afficher le mot de passe');
+      }
+    }
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      const frBtn = document.getElementById('lang-fr');
+      const arBtn = document.getElementById('lang-ar');
+
+      const copy = {
+        fr: {
+          brandTitle: 'Dar El Fête',
+          brandSubtitle: 'Gestion des Salles de Réception, Contrats & Trésorerie',
+          brandFooter: "Accès réservé à l'équipe autorisée",
+          formHeading: 'Connexion Espace Gestion',
+          formSubtitle: 'Identifiez-vous avec votre compte professionnel',
+          emailLabel: 'Adresse email professionnelle',
+          passwordLabel: 'Mot de passe',
+          rememberLabel: 'Rester connecté',
+          forgotLink: 'Mot de passe oublié ?',
+          submitLabel: 'Se connecter',
+          securityNote: 'Session chiffrée Firebase • Rôles : Direction, Réception, Comptabilité',
+          workspaceFooter: 'Dar El Fête · Plateforme de gestion hôtelière & événementielle'
+        },
+        ar: {
+          brandTitle: 'دار الحفلات',
+          brandSubtitle: 'إدارة قاعات الأفراح، العقود والخزينة',
+          brandFooter: 'الدخول مخصص للفريق المصرح له فقط',
+          formHeading: 'تسجيل الدخول إلى فضاء الإدارة',
+          formSubtitle: 'يرجى التعريف بحسابك المهني للمتابعة',
+          emailLabel: 'البريد الإلكتروني المهني',
+          passwordLabel: 'كلمة المرور',
+          rememberLabel: 'البقاء متصلاً',
+          forgotLink: 'نسيت كلمة المرور؟',
+          submitLabel: 'تسجيل الدخول',
+          securityNote: 'جلسة مشفرة عبر Firebase • الأدوار: الإدارة، الاستقبال، المحاسبة',
+          workspaceFooter: 'دار الحفلات · منصة إدارة القاعات والمناسبات'
+        }
+      };
+
+      const t = copy[lang];
+      if (lang === 'ar') {
+        html.setAttribute('lang', 'ar');
+        html.setAttribute('dir', 'rtl');
+        arBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        frBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      } else {
+        html.setAttribute('lang', 'fr');
+        html.setAttribute('dir', 'ltr');
+        frBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        arBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      }
+
+      document.getElementById('brand-title').textContent = t.brandTitle;
+      document.getElementById('brand-subtitle').textContent = t.brandSubtitle;
+      document.getElementById('brand-footer').textContent = t.brandFooter;
+      document.getElementById('form-heading').textContent = t.formHeading;
+      document.getElementById('form-subtitle').textContent = t.formSubtitle;
+      document.getElementById('email-label').textContent = t.emailLabel;
+      document.getElementById('password-label').textContent = t.passwordLabel;
+      document.getElementById('remember-label').textContent = t.rememberLabel;
+      document.getElementById('forgot-link').textContent = t.forgotLink;
+      document.getElementById('submit-label').textContent = t.submitLabel;
+      document.getElementById('security-note').textContent = t.securityNote;
+      document.getElementById('workspace-footer').textContent = t.workspaceFooter;
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,52 @@
+{
+  "title": "Tableau de bord",
+  "newContract": "Nouveau Contrat",
+  "monthLabel": "Mois",
+  "kpi": {
+    "revenue": "Chiffre d'Affaires Contrats",
+    "revenueCount": "{{count}} contrat(s) actif(s)",
+    "collected": "Cash & Acomptes Encaissés",
+    "collectedPct": "{{pct}}% encaissé",
+    "balanceDue": "Solde Restant à Percevoir",
+    "unpaidCount": "{{count}} contrat(s) avec solde",
+    "occupancy": "Taux d'Occupation Créneaux",
+    "occupancySlots": "{{used}} / {{total}} créneaux réservés",
+    "expensesLabel": "Dépenses du mois"
+  },
+  "charts": {
+    "cashflowTitle": "Revenus, Encaissements & Dépenses (6 mois)",
+    "cashflowSubtitle": "Suivi mensuel consolidé en Dinars Tunisiens",
+    "seriesRevenue": "Revenus Contrats",
+    "seriesCollected": "Encaissements",
+    "seriesExpenses": "Dépenses",
+    "hallsTitle": "Répartition par Salle",
+    "hallsSubtitle": "Part du CA contrats sur la période",
+    "noData": "Aucune donnée pour cette période.",
+    "noCashflowData": "Aucun mouvement sur ces 6 mois.",
+    "netCashflow": "Trésorerie nette",
+    "totalLabel": "Total CA",
+    "toggleSeriesHint": "Cliquez pour filtrer une série"
+  },
+  "upcoming": {
+    "title": "Prochaines Fêtes & Soldes",
+    "subtitle": "Événements à venir et état d'encaissement",
+    "viewAll": "Tout voir",
+    "colDate": "Date & Créneau",
+    "colClientHall": "Client & Salle",
+    "colType": "Type",
+    "colAmounts": "Total / Reste",
+    "colStatus": "Statut",
+    "remainingPrefix": "Reste :",
+    "settled": "Soldé",
+    "empty": "Aucune fête planifiée prochainement."
+  },
+  "alerts": {
+    "title": "Alertes Trésorerie & Chèques",
+    "subtitle": "Chèques à échéance (7 jours), impayés et soldes dus",
+    "viewCheques": "Voir chèques",
+    "bouncedLabel": "Chèque impayé",
+    "dueSoonLabel": "Échéance proche",
+    "unpaidBooking": "Solde à encaisser",
+    "allClear": "Aucune alerte critique en attente."
+  }
+}

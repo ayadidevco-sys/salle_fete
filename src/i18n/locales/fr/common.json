@@ -1,0 +1,101 @@
+{
+  "app": {
+    "name": "Dar El Fête",
+    "subtitle": "Gestion des Salles de Réception",
+    "switchToArabic": "العربية",
+    "switchToFrench": "FR"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "exportCsv": "Exporter CSV",
+    "print": "Imprimer",
+    "add": "Ajouter",
+    "back": "Retour",
+    "retry": "Réessayer",
+    "loading": "Chargement..."
+  },
+  "nav": {
+    "operations": "Opérations",
+    "finances": "Finances",
+    "configuration": "Configuration",
+    "dashboard": "Tableau de bord",
+    "calendar": "Planning des Salles",
+    "bookings": "Réservations & Contrats",
+    "clients": "Clients CRM",
+    "payments": "Comptabilité & Chèques",
+    "expenses": "Dépenses",
+    "halls": "Salles & Tarifs",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "roles": {
+    "admin": "Admin",
+    "reception": "Réception",
+    "accountant": "Comptable"
+  },
+  "timeSlots": {
+    "DAY": "Journée",
+    "NIGHT": "Nuit",
+    "FULL_DAY": "Journée Complète"
+  },
+  "rateTiers": {
+    "NORMAL": "Semaine",
+    "WEEKEND": "Week-end",
+    "HIGH_SEASON": "Haute Saison",
+    "HOLIDAY": "Jour Férié"
+  },
+  "eventTypes": {
+    "WEDDING": "Mariage",
+    "OUTIA": "Outia / Henna",
+    "ENGAGEMENT": "Fiançailles",
+    "BIRTHDAY": "Anniversaire",
+    "SEMINAR": "Séminaire",
+    "GALA": "Gala",
+    "OTHER": "Autre"
+  },
+  "bookingStatuses": {
+    "DRAFT": "Brouillon",
+    "PENDING": "En attente",
+    "CONFIRMED": "Confirmé",
+    "COMPLETED": "Terminé",
+    "CANCELLED": "Annulé"
+  },
+  "paymentMethods": {
+    "CASH": "Espèces",
+    "CHECK": "Chèque",
+    "TRANSFER": "Virement",
+    "CARD": "Carte TPE"
+  },
+  "checkStatuses": {
+    "PENDING": "En attente",
+    "CLEARED": "Encaissé",
+    "BOUNCED": "Impayé"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue. Veuillez réessayer.",
+    "unauthorized": "Accès non autorisé pour votre rôle.",
+    "slotConflict": "Cette salle est déjà réservée sur un créneau incompatible à cette date.",
+    "refundExceedsPaid": "Le remboursement dépasse le montant net encaissé.",
+    "fkRestricted": "Impossible de supprimer cet élément car il est lié à des dossiers existants. Veuillez l'archiver."
+  },
+  "empty": {
+    "title": "Aucune donnée trouvée",
+    "description": "Aucun élément ne correspond à vos critères actuels."
+  },
+  "commandSearch": {
+    "title": "Recherche rapide",
+    "placeholder": "Client, CTR-, +216, CIN ou salle...",
+    "emptyPrompt": "Tapez un nom, téléphone +216, CIN, référence CTR- ou salle.",
+    "noResults": "Aucun résultat trouvé.",
+    "groupClients": "Clients",
+    "groupContracts": "Contrats",
+    "groupHalls": "Salles"
+  }
+}

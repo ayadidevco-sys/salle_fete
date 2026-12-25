@@ -1,0 +1,774 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservations &amp; Contrats — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="#tableau-de-bord" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="#planning" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="#reservations" aria-current="page" class="relative flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <span class="flex items-center gap-md">
+                <i class="ph-fill ph-file-text text-[20px] text-accent-gold" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-muted text-text-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="#clients" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="#comptabilite" class="flex items-center justify-between gap-sm px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="#salles" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </a>
+            <a href="#parametres" class="flex items-center gap-md px-md py-sm min-h-[40px] rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-gear text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap">Réservations &amp; Contrats</h1>
+          <span class="inline-flex items-center px-sm py-xs rounded-full bg-muted text-text-primary border border-border-default font-mono text-label-sm tabular-nums whitespace-nowrap" data-design-text-token="label-sm">42</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+
+          <!-- Secondary Export CSV -->
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-sm px-md py-xs min-h-[40px] rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <i class="ph ph-download-simple text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Exporter CSV</span>
+          </button>
+
+          <!-- Primary CTA -->
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-sm px-md py-xs min-h-[40px] rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <i class="ph ph-plus text-[16px]" aria-hidden="true"></i>
+            <span id="cta-new-contract" data-design-text-token="label-sm" class="font-label text-label-sm">Nouveau Contrat</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-lg lg:p-xl flex flex-col gap-md max-w-[1440px] w-full mx-auto">
+
+        <!-- Status Tabs & Filter Bar -->
+        <section aria-label="Filtres des contrats" class="bg-surface border border-border-default rounded-md p-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+          <!-- Horizontal Status Filter Pills -->
+          <div class="flex flex-wrap items-center gap-xs border-b border-border-subtle pb-md" role="tablist" aria-label="Filtrer par statut">
+            <button type="button" role="tab" aria-selected="true" class="inline-flex items-center gap-xs px-md py-xs min-h-[36px] rounded-full bg-primary text-on-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">Tous (42)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-xs px-md py-xs min-h-[36px] rounded-full bg-muted text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">Confirmés (28)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-xs px-md py-xs min-h-[36px] rounded-full bg-muted text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">En attente (9)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-xs px-md py-xs min-h-[36px] rounded-full bg-muted text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">Solde impayé (11)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-xs px-md py-xs min-h-[36px] rounded-full bg-muted text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">Annulés (5)</span>
+            </button>
+          </div>
+
+          <!-- Clean Filter Row -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-sm items-center">
+            <!-- Search Input -->
+            <label class="md:col-span-4 relative flex items-center">
+              <span class="sr-only">Rechercher client, +216, CIN ou référence</span>
+              <span aria-hidden="true" class="absolute start-md text-text-muted pointer-events-none flex items-center">
+                <i class="ph ph-magnifying-glass text-[16px]"></i>
+              </span>
+              <input type="search" placeholder="Client, +216, CIN, CTR-2026-..." class="w-full min-h-[40px] ps-10 pe-md py-xs rounded-sm bg-canvas text-text-primary placeholder:text-text-muted border border-border-default hover:bg-muted focus:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus:border-accent-gold font-body text-body-md transition-colors duration-state-change ease-state-change">
+            </label>
+
+            <!-- Hall Select -->
+            <div class="md:col-span-3">
+              <label for="filter-hall" class="sr-only">Filtrer par salle</label>
+              <select id="filter-hall" class="w-full min-h-[40px] ps-md pe-9 py-xs rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus:border-accent-gold font-body text-body-md">
+                <option value>Toutes les salles</option>
+                <option value="brass">Grande Salle Impériale</option>
+                <option value="navy">Palais Les Carthage</option>
+                <option value="emerald">Espace Elyssa</option>
+                <option value="burgundy">Salon Royal</option>
+              </select>
+            </div>
+
+            <!-- Event Type Select -->
+            <div class="md:col-span-3">
+              <label for="filter-event" class="sr-only">Filtrer par type d&#39;événement</label>
+              <select id="filter-event" class="w-full min-h-[40px] ps-md pe-9 py-xs rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus:border-accent-gold font-body text-body-md">
+                <option value>Tous les événements</option>
+                <option value="mariage">Mariage</option>
+                <option value="outia">Outia</option>
+                <option value="fiancailles">Fiançailles</option>
+                <option value="circoncision">Circoncision</option>
+              </select>
+            </div>
+
+            <!-- Date Range Select -->
+            <div class="md:col-span-2">
+              <label for="filter-date" class="sr-only">Période</label>
+              <select id="filter-date" class="w-full min-h-[40px] ps-md pe-9 py-xs rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold focus:border-accent-gold font-body text-body-md">
+                <option value="jul-2026">Juillet 2026</option>
+                <option value="aug-2026">Août 2026</option>
+                <option value="q3-2026">T3 2026</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contracts Table Card -->
+        <section aria-label="Liste des contrats" class="bg-surface border border-border-default rounded-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] overflow-hidden flex flex-col">
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+            <table class="w-full border-collapse text-start">
+              <thead class="bg-muted border-b border-border-default">
+                <tr>
+                  <th scope="col" class="px-sm py-sm text-start">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Réf &amp; Date</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-start">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Salle &amp; Fête</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-start">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Client</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-end">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Montant Net</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-start">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Paiement &amp; Solde</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-start">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Statut</span>
+                  </th>
+                  <th scope="col" class="px-sm py-sm text-end">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-text-muted whitespace-nowrap">Actions</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border-subtle">
+
+                <!-- Row 1: Confirmé, Soldé -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">CTR-2026-014</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">11/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">Nuit</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-brass shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">Grande Salle Impériale</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-accent-navy-soft text-accent-navy font-label text-label-sm whitespace-nowrap">Mariage</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">420 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">Amine Ben Salah</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 98 412 309</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 08412904</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">6 500 TND</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success whitespace-nowrap">Remise -5%</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[110px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-full rounded-full bg-success"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-success tabular-nums whitespace-nowrap">Reste : 0 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                      <i class="ph-fill ph-check-circle text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Confirmé</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-014" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-014" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-014" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 2: Confirmé, Partial payment -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">CTR-2026-015</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">12/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">Journée</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-navy shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">Palais Les Carthage</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-accent-navy-soft text-accent-navy font-label text-label-sm whitespace-nowrap">Outia</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">280 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">Salma Trabelsi</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 22 718 940</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 09145210</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">4 200 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[110px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-2/3 rounded-full bg-warning"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-warning tabular-nums whitespace-nowrap">Reste : 1 400 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                      <i class="ph-fill ph-check-circle text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Confirmé</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-015" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-015" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-015" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 3: En attente -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">CTR-2026-016</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">14/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">Nuit</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-emerald shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">Espace Elyssa</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-accent-navy-soft text-accent-navy font-label text-label-sm whitespace-nowrap">Fiançailles</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">210 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">Youssef Gharbi</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 55 309 112</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 07731845</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">3 800 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[110px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-1/3 rounded-full bg-danger"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-danger tabular-nums whitespace-nowrap">Reste : 2 600 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-soft text-warning border border-warning-border whitespace-nowrap">
+                      <i class="ph-fill ph-clock text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">En attente</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-016" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-016" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-016" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 4: Confirmé, Complète -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">CTR-2026-017</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">25/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">Complète</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-navy shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">Palais Les Carthage</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-accent-navy-soft text-accent-navy font-label text-label-sm whitespace-nowrap">Mariage</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">310 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">Sami Bouazizi</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 99 104 552</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 06982311</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">8 900 TND</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success whitespace-nowrap">Remise -400 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[140px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-3/4 rounded-full bg-success"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-warning tabular-nums whitespace-nowrap">Reste : 2 500 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-success border border-success-border whitespace-nowrap">
+                      <i class="ph-fill ph-check-circle text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Confirmé</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-017" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-017" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-017" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 5: Brouillon -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">CTR-2026-018</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">29/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-secondary border border-border-default font-label text-label-sm whitespace-nowrap">Nuit</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-burgundy shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">Salon Royal</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-accent-navy-soft text-accent-navy font-label text-label-sm whitespace-nowrap">Circoncision</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">140 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary whitespace-nowrap">Nadia Khelifi</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 20 841 607</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 08114920</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-primary inline-block tabular-nums whitespace-nowrap">2 900 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[140px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-0 rounded-full bg-text-muted"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">Reste : 2 900 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-muted text-text-muted border border-border-default whitespace-nowrap">
+                      <i class="ph ph-file-dashed text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Brouillon</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-018" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-018" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-018" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 6: Annulé -->
+                <tr class="min-h-[60px] hover:bg-muted transition-colors duration-state-change ease-state-change">
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-muted inline-block tabular-nums whitespace-nowrap">CTR-2026-011</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">08/07/2026</span>
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-muted border border-border-default font-label text-label-sm whitespace-nowrap">Journée</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span class="inline-flex items-center gap-xs whitespace-nowrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-hall-brass shrink-0" aria-hidden="true"></span>
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Grande Salle Impériale</span>
+                      </span>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-sm" class="px-xs py-0.5 rounded-sm bg-muted text-text-muted font-label text-label-sm whitespace-nowrap">Réception</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted whitespace-nowrap">200 inv.</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary whitespace-nowrap">Hichem Dridi</span>
+                      <div class="flex flex-col">
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">+216 92 615 004</span>
+                        <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">· 05490122</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="flex flex-col items-end gap-xs">
+                      <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-muted inline-block tabular-nums whitespace-nowrap">5 100 TND</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <div class="flex flex-col gap-xs min-w-[140px]">
+                      <div class="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div class="h-full w-0 rounded-full bg-danger"></div>
+                      </div>
+                      <span dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted tabular-nums whitespace-nowrap">Remboursé</span>
+                    </div>
+                  </td>
+                  <td class="px-sm py-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface text-danger border border-danger-border whitespace-nowrap">
+                      <i class="ph-fill ph-x-circle text-[16px]" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Annulé</span>
+                    </span>
+                  </td>
+                  <td class="px-sm py-md text-end">
+                    <div class="inline-flex items-center justify-end gap-xs">
+                      <button type="button" aria-label="Voir le contrat CTR-2026-011" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-eye text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Modifier le contrat CTR-2026-011" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-pencil-simple text-[16px]" aria-hidden="true"></i></button>
+                      <button type="button" aria-label="Imprimer A4 CTR-2026-011" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-text-secondary hover:bg-surface hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"><i class="ph ph-printer text-[16px]" aria-hidden="true"></i></button>
+                    </div>
+                  </td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination Footer -->
+          <footer class="px-lg py-md border-t border-border-subtle bg-surface flex flex-wrap items-center justify-between gap-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-muted">
+              Affichage <span dir="ltr" class="font-mono text-text-primary tabular-nums">1–10</span> sur <span dir="ltr" class="font-mono text-text-primary tabular-nums">42</span> contrats
+            </p>
+            <nav aria-label="Pagination" class="flex items-center gap-xs">
+              <button type="button" disabled aria-label="Page précédente" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-muted text-text-muted border border-border-subtle cursor-not-allowed">
+                <i class="ph ph-caret-left text-[16px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+              </button>
+              <button type="button" aria-current="page" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-primary text-on-primary font-mono text-label-sm tabular-nums">1</button>
+              <button type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted font-mono text-label-sm tabular-nums">2</button>
+              <button type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted font-mono text-label-sm tabular-nums">3</button>
+              <span class="px-xs text-text-muted font-mono text-label-sm">…</span>
+              <button type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted font-mono text-label-sm tabular-nums">5</button>
+              <button type="button" aria-label="Page suivante" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface text-text-primary border border-border-default hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+                <i class="ph ph-caret-right text-[16px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+              </button>
+            </nav>
+          </footer>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const html = document.documentElement;
+      const frBtn = document.getElementById('lang-fr');
+      const arBtn = document.getElementById('lang-ar');
+      const title = document.getElementById('page-title');
+      const cta = document.getElementById('cta-new-contract');
+
+      if (lang === 'ar') {
+        html.setAttribute('lang', 'ar');
+        html.setAttribute('dir', 'rtl');
+        arBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        frBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        if (title) title.textContent = 'الحجوزات والعقود';
+        if (cta) cta.textContent = 'عقد جديد';
+      } else {
+        html.setAttribute('lang', 'fr');
+        html.setAttribute('dir', 'ltr');
+        frBtn.className = 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        arBtn.className = 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+        if (title) title.textContent = 'Réservations & Contrats';
+        if (cta) cta.textContent = 'Nouveau Contrat';
+      }
+    }
+  </script>
+
+
+</body></html>

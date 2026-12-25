@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" class="w-full h-full -rotate-90" role="img" aria-label="توزيع رقم المعاملات بين القاعات الأربع">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#F5F5F4" stroke-width="16"></circle>
+                  <!-- القاعة الكبرى الإمبريالية: 38% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#A16207" stroke-width="16" stroke-dasharray="109.8 289.03" stroke-dashoffset="0"></circle>
+                  <!-- قصر قرطاج: 28% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#1E3A8A" stroke-width="16" stroke-dasharray="80.9 289.03" stroke-dashoffset="-109.8"></circle>
+                  <!-- فضاء عليسة وياسمين: 20% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#0F766E" stroke-width="16" stroke-dasharray="57.8 289.03" stroke-dashoffset="-190.7"></circle>
+                  <!-- الصالون الملكي الحمامات: 14% -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#9F1239" stroke-width="16" stroke-dasharray="40.5 289.03" stroke-dashoffset="-248.5"></circle>
+                </svg>

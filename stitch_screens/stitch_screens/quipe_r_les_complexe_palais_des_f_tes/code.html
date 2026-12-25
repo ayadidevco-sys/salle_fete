@@ -1,0 +1,748 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Équipe &amp; Rôles — Complexe Palais des Fêtes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#FAFAF9',
+        'on-canvas': '#0C0A09',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0A09',
+        'muted': '#F5F5F4',
+        'on-muted': '#44403C',
+        'sidebar': '#1C1917',
+        'on-sidebar': '#FFFFFF',
+        'border-default': '#D6D3D1',
+        'border-subtle': '#E7E5E4',
+        'text-primary': '#0C0A09',
+        'text-secondary': '#44403C',
+        'text-muted': '#57534E',
+        'primary': '#1C1917',
+        'on-primary': '#FFFFFF',
+        'accent-gold': '#A16207',
+        'on-accent-gold': '#FFFFFF',
+        'accent-gold-hover': '#854D0E',
+        'accent-gold-soft': '#FEFCE8',
+        'accent-gold-border': '#FDE68A',
+        'accent-navy': '#1E3A8A',
+        'on-accent-navy': '#FFFFFF',
+        'accent-navy-soft': '#EFF6FF',
+        'accent-navy-border': '#BFDBFE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-border': '#BBF7D0',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FEF2F2',
+        'danger-border': '#FECACA',
+        'hall-brass': '#A16207',
+        'hall-navy': '#1E3A8A',
+        'hall-emerald': '#0F766E',
+        'hall-burgundy': '#9F1239',
+        'hall-plum': '#6D28D9',
+        'hall-terracotta': '#C2410C',
+        'hall-olive': '#166534',
+        'hall-slate': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'header-height': '60px',
+        'sidebar-width': '248px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '1.2', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-ar': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '1.3', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-ar': ['14px', { lineHeight: '1.65', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.3', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.4', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'ease-out',
+        'surface-exit': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+    .font-amiri { font-family: "Amiri", "Cormorant Garamond", serif; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Navigation Sidebar (248px, Obsidian Stone) -->
+    <aside class="w-full lg:w-sidebar-width lg:min-h-[1024px] shrink-0 bg-sidebar text-on-sidebar flex flex-col justify-between border-e border-border-default" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col">
+        <!-- Venue Monogram & Title -->
+        <div class="px-lg py-lg border-b border-text-secondary flex items-center gap-md">
+          <div class="w-10 h-10 rounded-sm bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md tracking-tight">PF</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-sidebar leading-tight">Complexe Palais des Fêtes</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-border-default">Gestion &amp; Trésorerie</p>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigation principale" class="px-sm py-lg flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Opérations</span>
+            <a href="../tableau-de-bord/TableauDeBord.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-squares-four text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Tableau de bord</span>
+            </a>
+            <a href="../planning-des-salles/PlanningDesSalles.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-calendar-blank text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Planning des Salles</span>
+            </a>
+            <a href="../reservations-et-contrats/ReservationsEtContrats.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-file-text text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Réservations &amp; Contrats</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-text-secondary text-on-sidebar font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">42</span>
+            </a>
+            <a href="../clients-crm/ClientsCRM.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-users text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Clients CRM</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Finances</span>
+            <a href="../comptabilite-cheques/ComptabiliteCheques.html" class="flex items-center justify-between gap-sm px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-md">
+                <i class="ph ph-bank text-[20px]" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Comptabilité &amp; Chèques</span>
+              </span>
+              <span class="px-sm py-xs rounded-full bg-accent-gold text-on-accent-gold font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="#depenses" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-receipt text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Dépenses</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="px-md font-label text-label-sm text-border-default uppercase tracking-wider">Configuration</span>
+            <a href="../salles-et-tarifs/SallesEtTarifs.html" class="flex items-center gap-md px-md py-sm min-h-10 rounded-sm text-border-default hover:bg-text-secondary hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <i class="ph ph-buildings text-[20px]" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Salles &amp; Tarifs</span>
+            </a>
+            <a href="../parametres/Parametres.html" aria-current="page" class="relative flex items-center gap-md px-md py-sm min-h-10 rounded-sm bg-surface text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+              <span class="absolute start-0 top-xs bottom-xs w-1 rounded-full bg-accent-gold" aria-hidden="true"></span>
+              <i class="ph-fill ph-gear text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Paramètres</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Staff Profile Card -->
+      <div class="p-md border-t border-text-secondary">
+        <div class="flex items-center justify-between gap-sm p-sm rounded-sm bg-text-secondary">
+          <div class="flex items-center gap-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-accent-gold text-on-accent-gold flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">KM</span>
+            </div>
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-sidebar truncate">Karim Mansouri</p>
+              <span class="inline-flex items-center px-xs rounded-sm bg-sidebar text-accent-gold-border font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Se déconnecter" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-border-default hover:bg-sidebar hover:text-on-sidebar focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change shrink-0">
+            <i class="ph ph-sign-out text-[20px] rtl:scale-x-[-1]" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Compact Sticky Top Bar (60px) -->
+      <header class="sticky top-0 z-20 min-h-header-height bg-surface border-b border-border-subtle px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary whitespace-nowrap" data-i18n="page_title">Paramètres &amp; Administration</h1>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <!-- Bilingual Language Switcher Pill -->
+          <div role="group" aria-label="Langue de l&#39;interface" class="inline-flex items-center p-xs rounded-sm bg-muted border border-border-default">
+            <button type="button" id="lang-fr" onclick="setLang(&#39;fr&#39;)" class="px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">FR</span>
+            </button>
+            <button type="button" id="lang-ar" onclick="setLang(&#39;ar&#39;)" class="px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-sm">العربية</span>
+            </button>
+          </div>
+
+          <!-- Primary CTA: + Inviter / Ajouter Membre -->
+          <button type="button" onclick="toggleInviteRow()" class="inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change whitespace-nowrap">
+            <i class="ph ph-user-plus text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="btn_invite">+ Inviter / Ajouter Membre</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-lg max-w-[1440px] w-full mx-auto flex flex-col gap-lg">
+
+        <!-- Horizontal Settings Tabs (matching Parametres & HauteSaisonJoursFeries) -->
+        <nav aria-label="Sections paramètres" class="flex flex-wrap items-center gap-xs border-b border-border-default pb-md" role="tablist">
+          <a href="../parametres/Parametres.html" role="tab" aria-selected="false" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-surface text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-buildings text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" data-i18n="tab_venue">Établissement &amp; Impression</span>
+          </a>
+          <a href="../haute-saison-jours-feries/HauteSaisonJoursFeries.html" role="tab" aria-selected="false" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-surface text-text-secondary hover:text-text-primary border border-border-default font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-calendar-star text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" data-i18n="tab_seasons_holidays">Haute Saison &amp; Jours Fériés (TN)</span>
+          </a>
+          <a href="#sec-team" role="tab" aria-selected="true" class="adm-tab inline-flex items-center gap-xs px-md py-xs min-h-10 rounded-full bg-primary text-on-primary font-label text-label-sm whitespace-nowrap">
+            <i class="ph ph-shield-check text-[16px]" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" data-i18n="tab_team">Équipe &amp; Rôles</span>
+          </a>
+        </nav>
+
+        <!-- Top Security Banner (Compact Info Strip) -->
+        <div role="status" class="flex flex-wrap items-center justify-between gap-sm px-md py-sm rounded-md bg-muted border border-border-default">
+          <div class="flex items-center gap-sm min-w-0">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-surface border border-border-default text-accent-gold shrink-0">
+              <i class="ph ph-shield-check text-[18px]" aria-hidden="true"></i>
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary" data-i18n="security_banner">
+              Authentification Firebase (Email/Mot de passe) • Accès base de données protégé par JWT &amp; RLS (aucun accès anonyme).
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface border border-border-default font-label text-label-sm text-text-primary whitespace-nowrap">
+            <i class="ph ph-lock-simple text-[14px] text-success" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" data-i18n="rls_badge">RLS Actif</span>
+          </span>
+        </div>
+
+        <!-- Inline Invite Member Strip (hidden by default, toggled by + Inviter / Ajouter Membre) -->
+        <section id="invite-strip" hidden aria-label="Inviter un membre" class="bg-surface border border-accent-gold-border rounded-md p-md shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-wrap items-end gap-md">
+          <div class="flex-1 min-w-[200px]">
+            <label for="inv-name" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Nom complet</span></label>
+            <input id="inv-name" type="text" placeholder="ex: Amira Ben Ali" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+          <div class="flex-1 min-w-[220px]">
+            <label for="inv-email" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Email professionnel</span></label>
+            <input id="inv-email" type="email" dir="ltr" placeholder="a.benali@palaisdesfetes.tn" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-mono text-mono-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+          </div>
+          <div class="w-40">
+            <label for="inv-role" class="block mb-xs"><span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Rôle</span></label>
+            <select id="inv-role" class="w-full px-3 py-sm rounded-sm border border-border-default bg-surface text-text-primary font-body text-body-md focus:border-accent-gold focus:ring-1 focus:ring-accent-gold">
+              <option value="Réception">Réception</option>
+              <option value="Comptable">Comptable</option>
+              <option value="Admin">Admin</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-xs">
+            <button type="button" onclick="toggleInviteRow()" class="px-md py-xs min-h-10 rounded-sm bg-surface border border-border-default text-text-secondary hover:bg-muted font-label text-label-sm">Annuler</button>
+            <button type="button" onclick="addMember()" class="px-md py-xs min-h-10 rounded-sm bg-accent-gold text-on-accent-gold hover:bg-accent-gold-hover font-label text-label-sm">Envoyer invitation</button>
+          </div>
+        </section>
+
+        <!-- Staff Members Table Card -->
+        <section aria-labelledby="sec-team" class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+          <header class="flex flex-wrap items-center justify-between gap-sm pb-md border-b border-border-subtle">
+            <div class="flex items-center gap-sm">
+              <i class="ph ph-users-three text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <div>
+                <h2 id="sec-team" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary" data-i18n="staff_title">Comptes Équipe &amp; Accès Firebase</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary" data-i18n="staff_sub">Gérez les comptes authentifiés, les rôles d&#39;accès et les préférences de langue du personnel.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-muted border border-border-default font-mono text-label-sm text-text-secondary tabular-nums" data-design-text-token="label-sm">
+              <span id="active-count">4</span> / <span id="total-count">5</span> actifs
+            </span>
+          </header>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-start border-collapse">
+              <thead>
+                <tr class="bg-muted border-b border-border-default">
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_member">Membre</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_email">Email professionnel</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_role">Rôle</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_lang">Langue préférée</th>
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_status">Statut</th>
+                  <th class="py-sm px-md text-end font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_actions">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="staff-tbody" class="divide-y divide-border-subtle">
+                <!-- Row 1: Karim Mansouri (Admin) -->
+                <tr>
+                  <td class="py-md px-md">
+                    <div class="flex items-center gap-sm">
+                      <span class="w-9 h-9 rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border flex items-center justify-center shrink-0 font-label text-label-sm">KM</span>
+                      <div class="min-w-0">
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Karim Mansouri</p>
+                        <p dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Dernière connexion : Aujourd&#39;hui 09:14</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-md px-md">
+                    <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary inline-block whitespace-nowrap">k.mansouri@palaisdesfetes.tn</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-accent-gold-soft text-accent-gold border border-accent-gold-border font-label text-label-sm whitespace-nowrap">Admin</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-primary">FR</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <button type="button" role="switch" aria-checked="true" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+                      <span class="w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors">
+                        <span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Actif</span>
+                    </button>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+                      <button type="button" disabled class="px-sm py-xs rounded-sm bg-muted border border-border-subtle text-text-muted font-label text-label-sm whitespace-nowrap cursor-not-allowed">Propriétaire</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 2: Ines Jebali (Réception) -->
+                <tr>
+                  <td class="py-md px-md">
+                    <div class="flex items-center gap-sm">
+                      <span class="w-9 h-9 rounded-full bg-success-soft text-hall-emerald border border-success-border flex items-center justify-center shrink-0 font-label text-label-sm">IJ</span>
+                      <div class="min-w-0">
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Ines Jebali</p>
+                        <p dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Dernière connexion : Aujourd&#39;hui 08:42</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-md px-md">
+                    <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary inline-block whitespace-nowrap">i.jebali@palaisdesfetes.tn</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-hall-emerald border border-success-border font-label text-label-sm whitespace-nowrap">Réception</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-primary">FR</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <button type="button" role="switch" aria-checked="true" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+                      <span class="w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors">
+                        <span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Actif</span>
+                    </button>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+                      <button type="button" onclick="deactivateRow(this)" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-danger hover:bg-muted font-label text-label-sm whitespace-nowrap">Désactiver</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 3: Mourad Chaabane (Comptable) -->
+                <tr>
+                  <td class="py-md px-md">
+                    <div class="flex items-center gap-sm">
+                      <span class="w-9 h-9 rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border flex items-center justify-center shrink-0 font-label text-label-sm">MC</span>
+                      <div class="min-w-0">
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Mourad Chaabane</p>
+                        <p dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Dernière connexion : Hier 18:05</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-md px-md">
+                    <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary inline-block whitespace-nowrap">m.chaabane@palaisdesfetes.tn</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap">Comptable</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-primary">FR</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <button type="button" role="switch" aria-checked="true" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+                      <span class="w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors">
+                        <span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Actif</span>
+                    </button>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+                      <button type="button" onclick="deactivateRow(this)" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-danger hover:bg-muted font-label text-label-sm whitespace-nowrap">Désactiver</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 4: Salma Trabelsi (Réception, العربية) -->
+                <tr>
+                  <td class="py-md px-md">
+                    <div class="flex items-center gap-sm">
+                      <span class="w-9 h-9 rounded-full bg-success-soft text-hall-emerald border border-success-border flex items-center justify-center shrink-0 font-label text-label-sm">ST</span>
+                      <div class="min-w-0">
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-primary">Salma Trabelsi</p>
+                        <p dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Dernière connexion : 22/12/2026 16:30</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-md px-md">
+                    <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-secondary inline-block whitespace-nowrap">s.trabelsi@palaisdesfetes.tn</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-soft text-hall-emerald border border-success-border font-label text-label-sm whitespace-nowrap">Réception</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-primary">العربية</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <button type="button" role="switch" aria-checked="true" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+                      <span class="w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors">
+                        <span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Actif</span>
+                    </button>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+                      <button type="button" onclick="deactivateRow(this)" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-danger hover:bg-muted font-label text-label-sm whitespace-nowrap">Désactiver</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Row 5: Youssef Ben Salah (Comptable, Désactivé) -->
+                <tr>
+                  <td class="py-md px-md">
+                    <div class="flex items-center gap-sm">
+                      <span class="w-9 h-9 rounded-full bg-muted text-text-muted border border-border-default flex items-center justify-center shrink-0 font-label text-label-sm">YB</span>
+                      <div class="min-w-0">
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">Youssef Ben Salah</p>
+                        <p dir="ltr" data-design-text-token="label-sm" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Dernière connexion : 04/11/2026 11:20</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-md px-md">
+                    <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-text-muted inline-block whitespace-nowrap">y.bensalah@palaisdesfetes.tn</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-accent-navy-soft text-accent-navy border border-accent-navy-border font-label text-label-sm whitespace-nowrap">Comptable</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-secondary">FR</span>
+                  </td>
+                  <td class="py-md px-md">
+                    <button type="button" role="switch" aria-checked="false" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+                      <span class="w-10 h-6 rounded-full bg-border-default p-0.5 flex items-center justify-start transition-colors">
+                        <span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-muted">Inactif</span>
+                    </button>
+                  </td>
+                  <td class="py-md px-md text-end">
+                    <div class="inline-flex items-center gap-xs">
+                      <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+                      <button type="button" onclick="deactivateRow(this)" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Réactiver</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Role Permissions Matrix Card (Below table) -->
+        <section aria-labelledby="sec-matrix" class="bg-surface border border-border-default rounded-md p-lg shadow-[0_1px_2px_rgba(12,10,9,0.04)] flex flex-col gap-md">
+          <header class="flex flex-wrap items-center justify-between gap-sm pb-md border-b border-border-subtle">
+            <div class="flex items-center gap-sm">
+              <i class="ph ph-lock-simple text-[20px] text-accent-gold" aria-hidden="true"></i>
+              <div>
+                <h2 id="sec-matrix" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary" data-i18n="matrix_title">Matrice des Permissions (RBAC)</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary" data-i18n="matrix_sub">Droits appliqués côté serveur via politiques RLS et jetons Firebase.</p>
+              </div>
+            </div>
+          </header>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-start border-collapse">
+              <thead>
+                <tr class="bg-muted border-b border-border-default">
+                  <th class="py-sm px-md text-start font-label text-label-sm uppercase tracking-wider text-text-muted" data-i18n="col_perm">Permission</th>
+                  <th class="py-sm px-md text-center font-label text-label-sm uppercase tracking-wider text-accent-gold">Admin</th>
+                  <th class="py-sm px-md text-center font-label text-label-sm uppercase tracking-wider text-hall-emerald">Réception</th>
+                  <th class="py-sm px-md text-center font-label text-label-sm uppercase tracking-wider text-accent-navy">Comptable</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border-subtle">
+                <tr>
+                  <td class="py-md px-md font-body text-body-md text-text-primary" data-i18n="perm_contracts">Créer / Modifier Contrats</td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                </tr>
+                <tr>
+                  <td class="py-md px-md font-body text-body-md text-text-primary" data-i18n="perm_payments">Encaisser Acomptes &amp; Chèques</td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                </tr>
+                <tr>
+                  <td class="py-md px-md font-body text-body-md text-text-primary" data-i18n="perm_rates">Modifier Tarifs &amp; Salles</td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                </tr>
+                <tr>
+                  <td class="py-md px-md font-body text-body-md text-text-primary" data-i18n="perm_delete">Supprimer Contrats</td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                </tr>
+                <tr>
+                  <td class="py-md px-md font-body text-body-md text-text-primary" data-i18n="perm_audit">Journal d&#39;Audit &amp; Paramètres</td>
+                  <td class="py-md px-md text-center text-success"><i class="ph ph-check text-[18px]" aria-label="Autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                  <td class="py-md px-md text-center text-text-muted"><i class="ph ph-minus text-[18px]" aria-label="Non autorisé"></i></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleInviteRow() {
+      const strip = document.getElementById('invite-strip');
+      if (strip.hasAttribute('hidden')) {
+        strip.removeAttribute('hidden');
+        document.getElementById('inv-name').focus();
+      } else {
+        strip.setAttribute('hidden', '');
+      }
+    }
+
+    function updateCounts() {
+      const switches = document.querySelectorAll('#staff-tbody button[role="switch"]');
+      let active = 0;
+      switches.forEach(s => {
+        if (s.getAttribute('aria-checked') === 'true') active++;
+      });
+      document.getElementById('active-count').textContent = active;
+      document.getElementById('total-count').textContent = switches.length;
+    }
+
+    function toggleStatus(btn) {
+      const isChecked = btn.getAttribute('aria-checked') === 'true';
+      const next = !isChecked;
+      btn.setAttribute('aria-checked', next ? 'true' : 'false');
+      const track = btn.children[0];
+      const label = btn.children[1];
+      if (next) {
+        track.className = 'w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors';
+        label.className = 'font-label text-label-sm text-success';
+        label.textContent = document.documentElement.lang === 'ar' ? 'نشط' : 'Actif';
+      } else {
+        track.className = 'w-10 h-6 rounded-full bg-border-default p-0.5 flex items-center justify-start transition-colors';
+        label.className = 'font-label text-label-sm text-text-muted';
+        label.textContent = document.documentElement.lang === 'ar' ? 'معطل' : 'Inactif';
+      }
+      updateCounts();
+    }
+
+    function deactivateRow(actionBtn) {
+      const row = actionBtn.closest('tr');
+      const switchBtn = row.querySelector('button[role="switch"]');
+      if (switchBtn) toggleStatus(switchBtn);
+      const nowActive = switchBtn && switchBtn.getAttribute('aria-checked') === 'true';
+      actionBtn.textContent = nowActive ? 'Désactiver' : 'Réactiver';
+      actionBtn.className = nowActive
+        ? 'px-sm py-xs rounded-sm bg-surface border border-border-default text-danger hover:bg-muted font-label text-label-sm whitespace-nowrap'
+        : 'px-sm py-xs rounded-sm bg-surface border border-border-default text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap';
+    }
+
+    function addMember() {
+      const name = document.getElementById('inv-name').value.trim();
+      const email = document.getElementById('inv-email').value.trim();
+      const role = document.getElementById('inv-role').value;
+      if (!name || !email) return;
+
+      const initials = name.split(/\s+/).slice(0, 2).map(p => p[0].toUpperCase()).join('');
+      const badgeClass = role === 'Admin'
+        ? 'bg-accent-gold-soft text-accent-gold border border-accent-gold-border'
+        : role === 'Réception'
+          ? 'bg-success-soft text-hall-emerald border border-success-border'
+          : 'bg-accent-navy-soft text-accent-navy border border-accent-navy-border';
+
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="py-md px-md">
+          <div class="flex items-center gap-sm">
+            <span class="w-9 h-9 rounded-full ${badgeClass} flex items-center justify-center shrink-0 font-label text-label-sm">${initials}</span>
+            <div class="min-w-0">
+              <p class="font-label text-label-sm text-text-primary">${name}</p>
+              <p dir="ltr" class="font-mono text-label-sm text-text-muted inline-block tabular-nums">Invitation envoyée</p>
+            </div>
+          </div>
+        </td>
+        <td class="py-md px-md"><span dir="ltr" class="font-mono text-mono-md text-text-secondary inline-block whitespace-nowrap">${email}</span></td>
+        <td class="py-md px-md"><span class="inline-flex items-center gap-xs px-sm py-xs rounded-full ${badgeClass} font-label text-label-sm whitespace-nowrap">${role}</span></td>
+        <td class="py-md px-md"><span class="inline-flex items-center px-sm py-xs rounded-sm bg-muted border border-border-default font-label text-label-sm text-text-primary">FR</span></td>
+        <td class="py-md px-md">
+          <button type="button" role="switch" aria-checked="true" onclick="toggleStatus(this)" class="inline-flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold rounded-full">
+            <span class="w-10 h-6 rounded-full bg-accent-gold p-0.5 flex items-center justify-end transition-colors"><span class="w-5 h-5 rounded-full bg-surface shadow-sm"></span></span>
+            <span class="font-label text-label-sm text-success">Actif</span>
+          </button>
+        </td>
+        <td class="py-md px-md text-end">
+          <div class="inline-flex items-center gap-xs">
+            <button type="button" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-text-secondary hover:text-text-primary hover:bg-muted font-label text-label-sm whitespace-nowrap">Modifier rôle</button>
+            <button type="button" onclick="deactivateRow(this)" class="px-sm py-xs rounded-sm bg-surface border border-border-default text-danger hover:bg-muted font-label text-label-sm whitespace-nowrap">Désactiver</button>
+          </div>
+        </td>
+      `;
+      document.getElementById('staff-tbody').appendChild(tr);
+      document.getElementById('inv-name').value = '';
+      document.getElementById('inv-email').value = '';
+      toggleInviteRow();
+      updateCounts();
+    }
+
+    const i18n = {
+      fr: {
+        page_title: 'Paramètres & Administration',
+        btn_invite: '+ Inviter / Ajouter Membre',
+        tab_venue: 'Établissement & Impression',
+        tab_seasons_holidays: 'Haute Saison & Jours Fériés (TN)',
+        tab_team: 'Équipe & Rôles',
+        security_banner: 'Authentification Firebase (Email/Mot de passe) • Accès base de données protégé par JWT & RLS (aucun accès anonyme).',
+        rls_badge: 'RLS Actif',
+        staff_title: 'Comptes Équipe & Accès Firebase',
+        staff_sub: 'Gérez les comptes authentifiés, les rôles d\'accès et les préférences de langue du personnel.',
+        col_member: 'Membre',
+        col_email: 'Email professionnel',
+        col_role: 'Rôle',
+        col_lang: 'Langue préférée',
+        col_status: 'Statut',
+        col_actions: 'Actions',
+        matrix_title: 'Matrice des Permissions (RBAC)',
+        matrix_sub: 'Droits appliqués côté serveur via politiques RLS et jetons Firebase.',
+        col_perm: 'Permission',
+        perm_contracts: 'Créer / Modifier Contrats',
+        perm_payments: 'Encaisser Acomptes & Chèques',
+        perm_rates: 'Modifier Tarifs & Salles',
+        perm_delete: 'Supprimer Contrats',
+        perm_audit: 'Journal d\'Audit & Paramètres'
+      },
+      ar: {
+        page_title: 'الإعدادات والإدارة',
+        btn_invite: '+ دعوة / إضافة عضو',
+        tab_venue: 'المؤسسة والطباعة',
+        tab_seasons_holidays: 'موسم الذروة والعطل الرسمية',
+        tab_team: 'الفريق والصلاحيات',
+        security_banner: 'مصادقة Firebase (البريد الإلكتروني/كلمة المرور) • قاعدة البيانات محمية بـ JWT و RLS (دون وصول مجهول).',
+        rls_badge: 'RLS مفعل',
+        staff_title: 'حسابات الفريق والوصول',
+        staff_sub: 'إدارة الحسابات المصادق عليها وأدوار الوصول وتفضيلات اللغة للموظفين.',
+        col_member: 'العضو',
+        col_email: 'البريد المهني',
+        col_role: 'الدور',
+        col_lang: 'اللغة المفضلة',
+        col_status: 'الحالة',
+        col_actions: 'الإجراءات',
+        matrix_title: 'مصفوفة الصلاحيات (RBAC)',
+        matrix_sub: 'صلاحيات مطبقة على الخادم عبر سياسات RLS ورموز Firebase.',
+        col_perm: 'الصلاحية',
+        perm_contracts: 'إنشاء / تعديل العقود',
+        perm_payments: 'تحصيل العربون والشيكات',
+        perm_rates: 'تعديل الأسعار والقاعات',
+        perm_delete: 'حذف العقود',
+        perm_audit: 'سجل التدقيق والإعدادات'
+      }
+    };
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.getElementById('lang-fr').className = lang === 'fr'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+      document.getElementById('lang-ar').className = lang === 'ar'
+        ? 'px-sm py-xs rounded-sm bg-surface text-text-primary shadow-[0_1px_2px_rgba(12,10,9,0.04)] font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold'
+        : 'px-sm py-xs rounded-sm text-text-secondary hover:text-text-primary font-label text-label-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+    }
+  </script>
+
+
+</body></html>
